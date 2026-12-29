@@ -1,5 +1,490 @@
 [
   {
+    "date": "2026-12-29",
+    "segments": [
+      {
+        "mode": "compare",
+        "label": "世界と日本のメディア比較",
+        "iaId": "news-pickup-2026-12-29-compare",
+        "audioUrl": "https://archive.org/download/news-pickup-2026-12-29-compare/compare_yukkuri.m4a",
+        "markdown": "<h1>世界と日本のメディア比較 2026年12月29日</h1>\n<h2>オープニング：2026年12月29日 — 世界と日本のメディア比較</h2>\n<ul>\n<li>2026年12月29日（日本時間）。比較対象は米国・英国・フランス・中国・ロシア・インド・アルゼンチン</li>\n<li>取得: フィードは 12/29 05:11、サイト別検索は 05:19 前後と 05:28。国内は NHK・朝日・産経・読売・日経・東京・赤旗 各12件、毎日10件（海外対日本の照合用は6媒体 各12件）。掲載の判定は見出し単位で、網羅ではない</li>\n<li>前半: 米軍のキューバ攻撃、プーチン氏がミサイル侵入を認める、タイ上院の職務停止、海外が見た日本（死刑執行）、各国固有ニュース</li>\n<li>後半: 関文科相の辞任、政府職員らの個人情報6.1万件、継続特集は浅草の平和パレード、各紙独自ニュース</li>\n</ul>\n<h2>前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」</h2>\n<ul>\n<li>12/28 未明、米軍がハバナの海軍造船所を攻撃。戦闘機が爆弾32発（トランプ氏が Fox News に説明）</li>\n<li>トランプ氏の説明: フロリダと航路を脅かす「無人機とミサイル」の破壊。差し迫った脅威の証拠はないと認めた（Buenos Aires Times）</li>\n<li>キューバ側: ディアスカネル大統領は小さな火災と負傷者1人と説明。ロドリゲス外相は攻撃用兵器の取得・開発と、米国との協議を否定。外務省は断交を発表</li>\n<li>米国内: 共和党のマイク・リー上院議員が、必要性と議会承認を求めなかった点を疑問視（RT）</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>国</th>\n<th>媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>米国</td>\n<td>NPR</td>\n<td>「Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history」</td>\n</tr>\n<tr>\n<td>英国</td>\n<td>The Guardian（見出しのみ）</td>\n<td>「Trump claims Cuban drones posed a threat to the US. Not everyone is convinced」</td>\n</tr>\n<tr>\n<td>フランス</td>\n<td>France 24（要約のみ）</td>\n<td>「Trump gives shifting justifications for Cuba strikes」</td>\n</tr>\n<tr>\n<td>中国</td>\n<td>Global Times（見出しのみ）</td>\n<td>「China strongly condemns US strike on Cuba, urges immediate halt to military operations」</td>\n</tr>\n<tr>\n<td>ロシア</td>\n<td>RT</td>\n<td>「The West and Latin America split over US attack on Cuba: reactions」</td>\n</tr>\n<tr>\n<td>ロシア</td>\n<td>TASS</td>\n<td>「US President Trump says ready for talks with Havana」</td>\n</tr>\n<tr>\n<td>インド</td>\n<td>NDTV（要約のみ）</td>\n<td>「61 New Polymarket Accounts Bet On US Striking Cuba Before Attack: Report」</td>\n</tr>\n<tr>\n<td>アルゼンチン</td>\n<td>Buenos Aires Times</td>\n<td>「Argentina says it supports Cubans' 'freedom' and Trump strikes」</td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th>中南米の反応</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ブラジル</td>\n<td>政府が「in the strongest possible terms」で非難。ギマラエス政府関係担当相「中南米全体の主権への攻撃」</td>\n</tr>\n<tr>\n<td>メキシコ</td>\n<td>シェインバウム大統領「force cannot replace the law」</td>\n</tr>\n<tr>\n<td>コロンビア</td>\n<td>デラエスプリエジャ大統領は称賛。ペトロ前大統領はトランプ氏らへの制裁を米議会に要求</td>\n</tr>\n<tr>\n<td>アルゼンチン</td>\n<td>ミレイ大統領がXに「Excellent」。外務省も米国の目標を共有すると声明</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>日本6媒体: 6媒体すべてに記事。毎日「評価避けた高市首相」、日経社説「秩序壊すルール無視の愚行を非難する」（いずれも見出しのみ）</li>\n<li><strong>根拠の扱い</strong>: France 24 は説明の変化、The Guardian は納得しない人の存在、NPR はモンロー主義の歴史を見出しに。</li>\n<li><strong>主語の差</strong>: RT は割れた各国、TASS は協議の用意があるとするトランプ氏、Buenos Aires Times は攻撃を支持する自国政府。</li>\n<li><strong>別の角度</strong>: NDTV は攻撃前に賭けサイトで開かれた61口座。1つは攻撃の2時間足らず前に作成。</li>\n</ul>\n<h2>前半 世界: プーチン氏がミサイル侵入を認める — CBCは「謝罪」、タス通信のこの記事に謝罪の語なし</h2>\n<ul>\n<li>12/23 にフィンランドが撃墜した物体を、プーチン大統領がロシアの巡航ミサイルと認めた。12/28 のストゥブ大統領との電話、約45分</li>\n<li>フィンランド大統領府: 電話はプーチン氏の側から。「entered Finnish airspace due to a technical malfunction」。ストゥブ氏はロシアの責任と危険を強調し、経緯の全面的な説明を要求</li>\n<li>ストゥブ氏「意図的な行為とみる根拠は現時点でない」「フィンランドは軍事的な脅威を受けていない」。プーチン氏は再発防止に「力の及ぶ限りのこと」をすると説明（いずれも Al Jazeera）</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>国</th>\n<th>媒体</th>\n<th>見出し・内容</th>\n<th>謝罪の記述</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>カナダ（補足）</td>\n<td>CBC（見出しのみ）</td>\n<td>「Putin apologizes to Finland president for Russian missile incursion, blames technical fault」</td>\n<td>見出しにあり</td>\n</tr>\n<tr>\n<td>フィンランド（補足）</td>\n<td>大統領府</td>\n<td>電話会談の発表文</td>\n<td>見当たらず</td>\n</tr>\n<tr>\n<td>ロシア</td>\n<td>TASS</td>\n<td>「Finnish president describes call with Putin as serious, professional — newspaper」</td>\n<td>見当たらず</td>\n</tr>\n<tr>\n<td>フランス</td>\n<td>France 24（見出しのみ）</td>\n<td>「Putin blames 'malfunction', accepts 'responsibility'...」</td>\n<td>見出しは「責任」</td>\n</tr>\n<tr>\n<td>カタール（補足）</td>\n<td>Al Jazeera</td>\n<td>「Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland」</td>\n<td>見当たらず</td>\n</tr>\n<tr>\n<td>米国・英国・中国・インド・アルゼンチン</td>\n<td>—</td>\n<td>取得分では確認できず</td>\n<td>—</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>日本6媒体: 6媒体中1媒体（日経）。残りはサイト別検索で確認できず</li>\n<li><strong>謝罪の有無</strong>: CBC は見出しで謝罪とし、大統領府の発表文と TASS のこの記事の本文には謝罪の語が見当たらない。</li>\n<li><strong>誰の評価か</strong>: TASS は、フィンランド大統領が電話を「真剣でプロフェッショナル」と評したことを見出しに。</li>\n<li><strong>順番</strong>: Al Jazeera はウクライナの死者8人が先、フィンランドは後。</li>\n</ul>\n<h2>前半 世界: タイ上院の25人が職務停止 — アルジャジーラは77人の申し立てと「国民が投票しない」選び方</h2>\n<ul>\n<li>12/28、タイ最高裁が2024年上院選の談合疑いで、選挙管理委員会による77人への申し立てを受理。うち現職25人は職務停止</li>\n<li>上院は定数200、任期5年。20分野の代表を多段階の投票で選び、国民は直接参加しない</li>\n<li>9月、捜査側は与党タイの誇り党につながるネットワークの関与を指摘。党首のアヌティン首相は否定</li>\n<li>有罪なら失職、10年間の立候補禁止、1件につき最長10年の禁錮、20万バーツの罰金</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>国</th>\n<th>媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>カタール（補足）</td>\n<td>Al Jazeera</td>\n<td>「Thailand's Supreme Court suspends 25 senators in alleged vote-rigging case」</td>\n</tr>\n<tr>\n<td>日本</td>\n<td>毎日（見出しのみ）</td>\n<td>「タイ上院議員25人が職務停止 上院選巡る談合疑惑で最高裁」</td>\n</tr>\n<tr>\n<td>米国・英国・フランス・中国・ロシア・インド・アルゼンチン</td>\n<td>—</td>\n<td>取得分では確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>日本6媒体: 6媒体中1媒体（毎日）</li>\n<li><strong>規模</strong>: Al Jazeera は訴えられた77人と現職25人を分けて示した。</li>\n<li><strong>制度</strong>: 上院は選挙管理委員会のトップの任命権も持つ。その委員会が今回の申し立てをした。</li>\n<li><strong>次の動き</strong>: 裁判所は、12/24 の申し立てから30日以内に証拠を調べる審理の日程を決める。</li>\n</ul>\n<h2>前半 世界: 海外が見た日本 — 死刑執行、APは「秘密主義」、アルジャジーラはG7で日米だけ</h2>\n<ul>\n<li>12/28、日本で2人の死刑を執行。1人は2016年に相模原市の障害者施設で19人を殺害した植松聖死刑囚</li>\n<li>山下法相は、公表のやり方を変える考えはないと説明</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>前に出した点</th>\n<th>再審を求めている人（97人中）</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>AP（Mari Yamaguchi 記者、ABC7 掲載）</td>\n<td>「Secrecy shrouds Japan's executions」</td>\n<td>42人</td>\n</tr>\n<tr>\n<td>Al Jazeera</td>\n<td>本人への告知は当日の朝、G7で死刑があるのは日本と米国だけ、2024年の政府調査で83%が「やむを得ない」</td>\n<td>47人</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>違和感</strong>: AP は執行の秘密主義、Al Jazeera は当日朝という本人への告知の時期を伝えた。</li>\n<li><strong>国内の世論</strong>: Al Jazeera は国際比較と並べて、日本の調査で支持が多いことも紹介した。</li>\n<li><strong>数の食い違い</strong>: 再審請求中の人数は両者で異なる。</li>\n<li>日本側（見出しのみ）: 朝日「過程や選定は『ブラックボックス』」「『美帆は戻ってこない』『遅かった』 植松聖死刑囚の死刑執行に遺族」。サイト別検索で6媒体すべてに記事</li>\n</ul>\n<h2>前半 世界: 各国固有ニュース</h2>\n<ul>\n<li><strong>米国（NPR）</strong>: 犯罪率の低下が4年連続。減少を保つ方法を研究者が調査（要約）</li>\n<li><strong>英国（BBC）</strong>: イングランドで60歳超のアルコール性肝疾患の治療が、パンデミック前から3分の1超増（要約）</li>\n<li><strong>フランス（RFI 仏語版）</strong>: 2027年大統領選の世論調査で、ルペン氏とメランション氏が先行（見出しのみ）</li>\n<li><strong>中国（中国政府網）</strong>: 2027年1月1日から936品目に低い暫定税率。抹茶・一体型スマートトイレ・ナトリウムイオン電池の税目を新設</li>\n<li><strong>ロシア（TASS）</strong>: プーチン氏が安全保障会議の常任メンバーと会合。中銀総裁は年末のインフレ率を8%近くと見通し</li>\n<li><strong>インド（UNI）</strong>: 12/27 朝、カシミールのクプワラにある前線の陣地を雪崩が襲い、兵士4人が死亡</li>\n<li><strong>アルゼンチン（Buenos Aires Times）</strong>: ミレイ大統領がトランプ氏の邸宅での夕食会へ。二国間会談の予定はなし</li>\n</ul>\n<h2>後半 国内: 関文科相の辞任 — 日経は首相の「辞意固かった」、読売は「事実上更迭」、東京は「説明拒み続け」</h2>\n<ul>\n<li>12/28、関芳弘文部科学相が辞任。改造内閣で2人目。後任は高階恵美子氏</li>\n<li>時事: 2024年3月と6月のパーティーに経産省・厚労省の職員を講師で出席させた。会費9万円、一部は衆院の内規に反し議員会館で開催</li>\n<li>高市首相は「辞意がとても固く受け入れた」、任命責任は「重く受け止めている」。「過去にあったことをもって一切国政の場で活躍の場が与えられないということであってはならない」とも発言（日経）</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>NHK</td>\n<td>「関前文科相辞任 政府与党“態勢立て直す” 野党“一斉に批判”」</td>\n</tr>\n<tr>\n<td>朝日（見出しのみ）</td>\n<td>「関文科相が辞任、政治資金パーティーで事実上の更迭 政権運営に影響」</td>\n</tr>\n<tr>\n<td>毎日</td>\n<td>取得分では確認できず</td>\n</tr>\n<tr>\n<td>東京（見出しのみ）</td>\n<td>「関文科相辞任…のどこが『一つの区切り』なのか 『政治とカネ』の疑惑に最後まで説明拒み続け」</td>\n</tr>\n<tr>\n<td>赤旗</td>\n<td>取得分では確認できず</td>\n</tr>\n<tr>\n<td>産経（見出しのみ）</td>\n<td>「『辞任のハードル下がる』 ドミノ警戒、文科相交代遅らせた首相 国会審議への影響懸念」</td>\n</tr>\n<tr>\n<td>読売（見出しのみ）</td>\n<td>「首相 年内幕引き図る 関文科相 事実上更迭…『自発的辞任』固執 対応後手」</td>\n</tr>\n<tr>\n<td>日経</td>\n<td>「高市首相『関芳弘氏の辞意固かった』 文科相辞任、任命責任に言及」</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>辞任か更迭か</strong>: 日経は首相の「辞意固かった」、朝日と読売は「事実上」の更迭。</li>\n<li><strong>影響の向き</strong>: 産経は辞任の連鎖と国会審議、朝日は政権運営。</li>\n<li><strong>説明責任</strong>: 東京は、疑惑の説明を最後まで拒んだ点を見出しに。</li>\n</ul>\n<h2>後半 国内: 政府職員らの個人情報6.1万件 — 東京と毎日は「今度は」、読売は「機密性2」</h2>\n<ul>\n<li>12/28、デジタル庁が発表。政府共通基盤（GSS）のファイル共有サービスから約6.1万件が漏えいした可能性</li>\n<li>内訳（重複あり）: 氏名約4.1万件、住所約1.5万件、電話番号約1.5万件、メールアドレス約5,000件</li>\n<li>問題のアクセスがあった期間は 7/30〜11/12。11/12 に検知し、サービスを停止。二次被害は現時点で確認されていない</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>見出し（見出しのみ）</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>NHK</td>\n<td>サイト別検索では確認できず</td>\n</tr>\n<tr>\n<td>朝日</td>\n<td>「政府の内部資料や個人情報6万件流出か　政府システムに不正アクセス」</td>\n</tr>\n<tr>\n<td>毎日</td>\n<td>「今度は政府職員らの個人情報6万件漏えいか デジタル庁」</td>\n</tr>\n<tr>\n<td>東京</td>\n<td>「今度は政府職員ら６万件漏えいか デジ庁、マイナで３０万人に続き」</td>\n</tr>\n<tr>\n<td>赤旗</td>\n<td>取得分では確認できず</td>\n</tr>\n<tr>\n<td>産経</td>\n<td>「個人情報約6万1000件漏洩か 政府職員らの氏名や住所」</td>\n</tr>\n<tr>\n<td>読売</td>\n<td>「政府職員の氏名など６・１万件漏えいか、国民の権利侵害する恐れがある『機密性２』ファイルも…デジタル庁」</td>\n</tr>\n<tr>\n<td>日経</td>\n<td>「国家公務員らの個人情報6万件超漏洩か 政府資料が不正アクセス被害」</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>続きとして見るか</strong>: 毎日と東京は「今度は」。東京はマイナポータルの30万人分と並べた。</li>\n<li><strong>情報の重さ</strong>: 読売は「機密性2」、朝日と日経は政府の資料にも触れた。</li>\n<li><strong>前回との違い</strong>: 12/28 は学校・配送会社と年間の総数。今回は政府自身のシステム。</li>\n</ul>\n<h2>後半 国内: 継続特集 — 浅草で人形の平和パレード、赤旗は「憲法九条」、東京は「ノーモア・ヒロシマ」も</h2>\n<ul>\n<li>12/27、東京・浅草で腹話術の愛好家らが人形を手に平和を訴えるパレード。呼びかけは腹話術師のしろたにまもるさん（86歳）</li>\n<li>参加者（30歳）「無関心な人にも、何かが起きているんだと興味を持ってもらえたらうれしい」（赤旗）</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>掲載・見出し</th>\n<th>人数</th>\n<th>伝えた訴え</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>赤旗</td>\n<td>「人形だって『戦争反対』」</td>\n<td>約30人</td>\n<td>「憲法九条は世界の宝」「戦争放棄」</td>\n</tr>\n<tr>\n<td>東京（冒頭のみ）</td>\n<td>「『人形も黙ってはいられない』 腹話術愛好家ら平和を訴え浅草でパレード」</td>\n<td>25人</td>\n<td>「憲法9条を守りましょう」「ノーモア・ヒロシマ」</td>\n</tr>\n<tr>\n<td>NHK・朝日・毎日・産経・読売・日経</td>\n<td>12/29 05:28 のサイト別検索で確認できず</td>\n<td>—</td>\n<td>—</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>見出しの主語</strong>: 赤旗は人形、東京は人形の言葉と腹話術の愛好家。</li>\n<li><strong>引用の相手</strong>: 赤旗は30歳の参加者と、観光客へのアピールを語る呼びかけ人。</li>\n<li><strong>論点</strong>: 両紙とも憲法9条を伝えた。抑止力や防衛費への言及は、読めた範囲では確認できず。</li>\n<li><strong>海外</strong>: このパレードへの海外報道は確認できず。</li>\n</ul>\n<h2>後半 国内: 各紙独自ニュース</h2>\n<ul>\n<li><strong>NHK</strong>: 2026年の食料品値上げが2年連続で2万品目超。中東情勢の悪化による原材料価格の上昇などが背景（冒頭のみ）</li>\n<li><strong>朝日</strong>: SNSで在日コリアンの名誉を毀損、市議への賠償命令が最高裁で確定（見出しのみ）</li>\n<li><strong>毎日</strong>: 円安進行、一時162円台後半。キューバ攻撃で有事のドル買い（見出しのみ）</li>\n<li><strong>東京</strong>: 国旗損壊罪、アウト・セーフの判断基準は？ 高市政権は疑問に答えぬまま（見出しのみ）</li>\n<li><strong>赤旗</strong>: 主張「拡大する捜査権限 危機にさらされる自由と人権」（見出しのみ）</li>\n<li><strong>産経</strong>: ホッキョクグマは国内に28頭、引っ越しが相次ぐ理由（見出しのみ）</li>\n<li><strong>読売</strong>: 外国人の「日本語・生活学習プログラム」導入へ、政府有識者会議の報告書。在留資格審査の判断材料に（見出しのみ）</li>\n<li><strong>日経</strong>: 日銀12月会合の意見、利上げ継続に意欲「引き締めまで相当な距離」（見出しのみ）</li>\n</ul>\n<h2>まとめ</h2>\n<ul>\n<li>ご視聴ありがとうございました。また明日お会いしましょう</li>\n</ul>\n<h2>参考ソース</h2>\n<ul>\n<li>NPR（モンロー主義、要約のみ）: https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine</li>\n<li>The Guardian（キューバ攻撃の根拠、見出しのみ）: https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis</li>\n<li>France 24（変わる正当化、要約のみ）: https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes</li>\n<li>France 24（未明の攻撃、要約のみ）: https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture</li>\n<li>RT（各国の反応）: https://rt-english.com/news/650705-world-reacts-us-cuba-attack/</li>\n<li>TASS（協議の用意）: https://tass.com/world/2242477</li>\n<li>NDTV（賭けサイトの61口座、要約のみ）: https://www.ndtv.com/world-news/61-new-polymarket-accounts-bet-on-us-striking-cuba-before-attack-report-12523692</li>\n<li>Buenos Aires Times（攻撃の概要）: https://www.batimes.com.ar/news/world/trump-bombs-cuba-warns-leaders-us-could-go-all-the-way.phtml</li>\n<li>Buenos Aires Times（アルゼンチン政府の支持）: https://www.batimes.com.ar/news/argentina/argentina-says-it-supports-cubans-freedom-and-trump-strikes.phtml</li>\n<li>毎日（評価避けた高市首相、見出しのみ）: https://mainichi.jp/articles/20261228/k00/00m/030/354000c</li>\n<li>フィンランド大統領府（電話会談）: https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/</li>\n<li>CBC（謝罪、見出しのみ）: https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785</li>\n<li>TASS（フィンランド大統領の評価）: https://tass.com/world/2242479</li>\n<li>France 24（プーチン氏の説明、見出しのみ）: https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says</li>\n<li>Al Jazeera（ウクライナの死者とフィンランド）: https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland</li>\n<li>Al Jazeera（タイ上院）: https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case</li>\n<li>AP（ABC7 掲載、死刑執行）: https://abc7ny.com/post/japan-executes-2-death-row-inmates-including-2016-care-home-killer-satoshi-uematsu-shozo-nishiyama/20201875/</li>\n<li>Al Jazeera（死刑執行）: https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report</li>\n<li>朝日（遺族の言葉、見出しのみ）: http://www.asahi.com/articles/ASVDX0HRJVDXUTIL004M.html</li>\n<li>朝日（ブラックボックス、見出しのみ）: http://www.asahi.com/articles/ASVDX2H52VDXUTIL00QM.html</li>\n<li>NPR（犯罪の減少、要約のみ）: https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines</li>\n<li>BBC（アルコール性肝疾患、要約のみ）: https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o</li>\n<li>中国政府網（関税の見直し）: https://english.www.gov.cn/news/202612/28/content_WS6b32577cc6d00ca5f9a0f1e1.html</li>\n<li>TASS（安全保障会議）: https://tass.com/politics/2242441</li>\n<li>UNI（カシミールの雪崩）: https://uniindia.com/north-india/lead-avalanche-jk-machil-bodies-recovered/292619</li>\n<li>Buenos Aires Times（ミレイ大統領の訪米）: https://www.batimes.com.ar/news/world/milei-heads-to-trumps-residence-in-floria-after-backing-us-military-strikes-on-cuba.phtml</li>\n<li>NHK（文科相の辞任、後任）: https://news.web.nhk/newsweb/na/nd-20261228de98720</li>\n<li>NHK（与野党の反応）: https://news.web.nhk/newsweb/na/nd-20261229de99143</li>\n<li>朝日（文科相の辞任、見出しのみ）: https://news.yahoo.co.jp/articles/a56ec780d1dbe0f434f26030e682d9ac36fc8f1e</li>\n<li>日経（首相の発言）: https://www.nikkei.com/article/DGXZQOUA280ZG0Y6A221C2000000/</li>\n<li>時事（辞任の経緯）: https://www.jiji.com/jc/article?k=2026122800189&amp;g=pol</li>\n<li>デジタル庁（12/28 の続報）: https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315</li>\n<li>朝日（政府の内部資料、見出しのみ）: http://www.asahi.com/articles/ASVDX32K3VDXULFA01PM.html</li>\n<li>赤旗（人形のパレード）: https://www.jcp.or.jp/akahata/aik26/2026-12-28/2026122801_01_0.php</li>\n<li>東京（人形のパレード、冒頭のみ）: https://www.tokyo-np.co.jp/article/537815</li>\n<li>NHK（食料品の値上げ）: https://news.web.nhk/newsweb/na/nd-20261228de99079</li>\n<li>朝日（賠償命令の確定、見出しのみ）: http://www.asahi.com/articles/ASVDX2QV6VDXUTIL01SM.html</li>\n<li>毎日（円安、見出しのみ）: https://mainichi.jp/articles/20261228/k00/00m/020/327000c</li>\n<li>URL未取得（見出しのみ）: Global Times「China strongly condemns US strike on Cuba」、RFI 仏語版（大統領選の世論調査）、日経社説（キューバ攻撃）、毎日（タイ上院）、産経・読売・東京（文科相の辞任）、毎日・東京・産経・読売・日経（政府職員らの個人情報）、東京・赤旗・産経・読売・日経（各紙独自）</li>\n</ul>",
+        "title": "キューバ攻撃で中南米が割れた、プーチン氏は「謝罪」したのか【7カ国メディア比較 2026/12/29】",
+        "markdownSource": "# 世界と日本のメディア比較 2026年12月29日\n\n## オープニング：2026年12月29日 — 世界と日本のメディア比較\n\n- 2026年12月29日（日本時間）。比較対象は米国・英国・フランス・中国・ロシア・インド・アルゼンチン\n- 取得: フィードは 12/29 05:11、サイト別検索は 05:19 前後と 05:28。国内は NHK・朝日・産経・読売・日経・東京・赤旗 各12件、毎日10件（海外対日本の照合用は6媒体 各12件）。掲載の判定は見出し単位で、網羅ではない\n- 前半: 米軍のキューバ攻撃、プーチン氏がミサイル侵入を認める、タイ上院の職務停止、海外が見た日本（死刑執行）、各国固有ニュース\n- 後半: 関文科相の辞任、政府職員らの個人情報6.1万件、継続特集は浅草の平和パレード、各紙独自ニュース\n\n## 前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」\n\n- 12/28 未明、米軍がハバナの海軍造船所を攻撃。戦闘機が爆弾32発（トランプ氏が Fox News に説明）\n- トランプ氏の説明: フロリダと航路を脅かす「無人機とミサイル」の破壊。差し迫った脅威の証拠はないと認めた（Buenos Aires Times）\n- キューバ側: ディアスカネル大統領は小さな火災と負傷者1人と説明。ロドリゲス外相は攻撃用兵器の取得・開発と、米国との協議を否定。外務省は断交を発表\n- 米国内: 共和党のマイク・リー上院議員が、必要性と議会承認を求めなかった点を疑問視（RT）\n\n| 国 | 媒体 | 見出し |\n|---|---|---|\n| 米国 | NPR | 「Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history」 |\n| 英国 | The Guardian（見出しのみ） | 「Trump claims Cuban drones posed a threat to the US. Not everyone is convinced」 |\n| フランス | France 24（要約のみ） | 「Trump gives shifting justifications for Cuba strikes」 |\n| 中国 | Global Times（見出しのみ） | 「China strongly condemns US strike on Cuba, urges immediate halt to military operations」 |\n| ロシア | RT | 「The West and Latin America split over US attack on Cuba: reactions」 |\n| ロシア | TASS | 「US President Trump says ready for talks with Havana」 |\n| インド | NDTV（要約のみ） | 「61 New Polymarket Accounts Bet On US Striking Cuba Before Attack: Report」 |\n| アルゼンチン | Buenos Aires Times | 「Argentina says it supports Cubans' 'freedom' and Trump strikes」 |\n\n| 中南米の反応 | 内容 |\n|---|---|\n| ブラジル | 政府が「in the strongest possible terms」で非難。ギマラエス政府関係担当相「中南米全体の主権への攻撃」 |\n| メキシコ | シェインバウム大統領「force cannot replace the law」 |\n| コロンビア | デラエスプリエジャ大統領は称賛。ペトロ前大統領はトランプ氏らへの制裁を米議会に要求 |\n| アルゼンチン | ミレイ大統領がXに「Excellent」。外務省も米国の目標を共有すると声明 |\n\n- 日本6媒体: 6媒体すべてに記事。毎日「評価避けた高市首相」、日経社説「秩序壊すルール無視の愚行を非難する」（いずれも見出しのみ）\n- **根拠の扱い**: France 24 は説明の変化、The Guardian は納得しない人の存在、NPR はモンロー主義の歴史を見出しに。\n- **主語の差**: RT は割れた各国、TASS は協議の用意があるとするトランプ氏、Buenos Aires Times は攻撃を支持する自国政府。\n- **別の角度**: NDTV は攻撃前に賭けサイトで開かれた61口座。1つは攻撃の2時間足らず前に作成。\n\n## 前半 世界: プーチン氏がミサイル侵入を認める — CBCは「謝罪」、タス通信のこの記事に謝罪の語なし\n\n- 12/23 にフィンランドが撃墜した物体を、プーチン大統領がロシアの巡航ミサイルと認めた。12/28 のストゥブ大統領との電話、約45分\n- フィンランド大統領府: 電話はプーチン氏の側から。「entered Finnish airspace due to a technical malfunction」。ストゥブ氏はロシアの責任と危険を強調し、経緯の全面的な説明を要求\n- ストゥブ氏「意図的な行為とみる根拠は現時点でない」「フィンランドは軍事的な脅威を受けていない」。プーチン氏は再発防止に「力の及ぶ限りのこと」をすると説明（いずれも Al Jazeera）\n\n| 国 | 媒体 | 見出し・内容 | 謝罪の記述 |\n|---|---|---|---|\n| カナダ（補足） | CBC（見出しのみ） | 「Putin apologizes to Finland president for Russian missile incursion, blames technical fault」 | 見出しにあり |\n| フィンランド（補足） | 大統領府 | 電話会談の発表文 | 見当たらず |\n| ロシア | TASS | 「Finnish president describes call with Putin as serious, professional — newspaper」 | 見当たらず |\n| フランス | France 24（見出しのみ） | 「Putin blames 'malfunction', accepts 'responsibility'...」 | 見出しは「責任」 |\n| カタール（補足） | Al Jazeera | 「Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland」 | 見当たらず |\n| 米国・英国・中国・インド・アルゼンチン | — | 取得分では確認できず | — |\n\n- 日本6媒体: 6媒体中1媒体（日経）。残りはサイト別検索で確認できず\n- **謝罪の有無**: CBC は見出しで謝罪とし、大統領府の発表文と TASS のこの記事の本文には謝罪の語が見当たらない。\n- **誰の評価か**: TASS は、フィンランド大統領が電話を「真剣でプロフェッショナル」と評したことを見出しに。\n- **順番**: Al Jazeera はウクライナの死者8人が先、フィンランドは後。\n\n## 前半 世界: タイ上院の25人が職務停止 — アルジャジーラは77人の申し立てと「国民が投票しない」選び方\n\n- 12/28、タイ最高裁が2024年上院選の談合疑いで、選挙管理委員会による77人への申し立てを受理。うち現職25人は職務停止\n- 上院は定数200、任期5年。20分野の代表を多段階の投票で選び、国民は直接参加しない\n- 9月、捜査側は与党タイの誇り党につながるネットワークの関与を指摘。党首のアヌティン首相は否定\n- 有罪なら失職、10年間の立候補禁止、1件につき最長10年の禁錮、20万バーツの罰金\n\n| 国 | 媒体 | 見出し |\n|---|---|---|\n| カタール（補足） | Al Jazeera | 「Thailand's Supreme Court suspends 25 senators in alleged vote-rigging case」 |\n| 日本 | 毎日（見出しのみ） | 「タイ上院議員25人が職務停止 上院選巡る談合疑惑で最高裁」 |\n| 米国・英国・フランス・中国・ロシア・インド・アルゼンチン | — | 取得分では確認できず |\n\n- 日本6媒体: 6媒体中1媒体（毎日）\n- **規模**: Al Jazeera は訴えられた77人と現職25人を分けて示した。\n- **制度**: 上院は選挙管理委員会のトップの任命権も持つ。その委員会が今回の申し立てをした。\n- **次の動き**: 裁判所は、12/24 の申し立てから30日以内に証拠を調べる審理の日程を決める。\n\n## 前半 世界: 海外が見た日本 — 死刑執行、APは「秘密主義」、アルジャジーラはG7で日米だけ\n\n- 12/28、日本で2人の死刑を執行。1人は2016年に相模原市の障害者施設で19人を殺害した植松聖死刑囚\n- 山下法相は、公表のやり方を変える考えはないと説明\n\n| 媒体 | 前に出した点 | 再審を求めている人（97人中） |\n|---|---|---|\n| AP（Mari Yamaguchi 記者、ABC7 掲載） | 「Secrecy shrouds Japan's executions」 | 42人 |\n| Al Jazeera | 本人への告知は当日の朝、G7で死刑があるのは日本と米国だけ、2024年の政府調査で83%が「やむを得ない」 | 47人 |\n\n- **違和感**: AP は執行の秘密主義、Al Jazeera は当日朝という本人への告知の時期を伝えた。\n- **国内の世論**: Al Jazeera は国際比較と並べて、日本の調査で支持が多いことも紹介した。\n- **数の食い違い**: 再審請求中の人数は両者で異なる。\n- 日本側（見出しのみ）: 朝日「過程や選定は『ブラックボックス』」「『美帆は戻ってこない』『遅かった』 植松聖死刑囚の死刑執行に遺族」。サイト別検索で6媒体すべてに記事\n\n## 前半 世界: 各国固有ニュース\n\n- **米国（NPR）**: 犯罪率の低下が4年連続。減少を保つ方法を研究者が調査（要約）\n- **英国（BBC）**: イングランドで60歳超のアルコール性肝疾患の治療が、パンデミック前から3分の1超増（要約）\n- **フランス（RFI 仏語版）**: 2027年大統領選の世論調査で、ルペン氏とメランション氏が先行（見出しのみ）\n- **中国（中国政府網）**: 2027年1月1日から936品目に低い暫定税率。抹茶・一体型スマートトイレ・ナトリウムイオン電池の税目を新設\n- **ロシア（TASS）**: プーチン氏が安全保障会議の常任メンバーと会合。中銀総裁は年末のインフレ率を8%近くと見通し\n- **インド（UNI）**: 12/27 朝、カシミールのクプワラにある前線の陣地を雪崩が襲い、兵士4人が死亡\n- **アルゼンチン（Buenos Aires Times）**: ミレイ大統領がトランプ氏の邸宅での夕食会へ。二国間会談の予定はなし\n\n## 後半 国内: 関文科相の辞任 — 日経は首相の「辞意固かった」、読売は「事実上更迭」、東京は「説明拒み続け」\n\n- 12/28、関芳弘文部科学相が辞任。改造内閣で2人目。後任は高階恵美子氏\n- 時事: 2024年3月と6月のパーティーに経産省・厚労省の職員を講師で出席させた。会費9万円、一部は衆院の内規に反し議員会館で開催\n- 高市首相は「辞意がとても固く受け入れた」、任命責任は「重く受け止めている」。「過去にあったことをもって一切国政の場で活躍の場が与えられないということであってはならない」とも発言（日経）\n\n| 媒体 | 見出し |\n|---|---|\n| NHK | 「関前文科相辞任 政府与党“態勢立て直す” 野党“一斉に批判”」 |\n| 朝日（見出しのみ） | 「関文科相が辞任、政治資金パーティーで事実上の更迭 政権運営に影響」 |\n| 毎日 | 取得分では確認できず |\n| 東京（見出しのみ） | 「関文科相辞任…のどこが『一つの区切り』なのか 『政治とカネ』の疑惑に最後まで説明拒み続け」 |\n| 赤旗 | 取得分では確認できず |\n| 産経（見出しのみ） | 「『辞任のハードル下がる』 ドミノ警戒、文科相交代遅らせた首相 国会審議への影響懸念」 |\n| 読売（見出しのみ） | 「首相 年内幕引き図る 関文科相 事実上更迭…『自発的辞任』固執 対応後手」 |\n| 日経 | 「高市首相『関芳弘氏の辞意固かった』 文科相辞任、任命責任に言及」 |\n\n- **辞任か更迭か**: 日経は首相の「辞意固かった」、朝日と読売は「事実上」の更迭。\n- **影響の向き**: 産経は辞任の連鎖と国会審議、朝日は政権運営。\n- **説明責任**: 東京は、疑惑の説明を最後まで拒んだ点を見出しに。\n\n## 後半 国内: 政府職員らの個人情報6.1万件 — 東京と毎日は「今度は」、読売は「機密性2」\n\n- 12/28、デジタル庁が発表。政府共通基盤（GSS）のファイル共有サービスから約6.1万件が漏えいした可能性\n- 内訳（重複あり）: 氏名約4.1万件、住所約1.5万件、電話番号約1.5万件、メールアドレス約5,000件\n- 問題のアクセスがあった期間は 7/30〜11/12。11/12 に検知し、サービスを停止。二次被害は現時点で確認されていない\n\n| 媒体 | 見出し（見出しのみ） |\n|---|---|\n| NHK | サイト別検索では確認できず |\n| 朝日 | 「政府の内部資料や個人情報6万件流出か　政府システムに不正アクセス」 |\n| 毎日 | 「今度は政府職員らの個人情報6万件漏えいか デジタル庁」 |\n| 東京 | 「今度は政府職員ら６万件漏えいか デジ庁、マイナで３０万人に続き」 |\n| 赤旗 | 取得分では確認できず |\n| 産経 | 「個人情報約6万1000件漏洩か 政府職員らの氏名や住所」 |\n| 読売 | 「政府職員の氏名など６・１万件漏えいか、国民の権利侵害する恐れがある『機密性２』ファイルも…デジタル庁」 |\n| 日経 | 「国家公務員らの個人情報6万件超漏洩か 政府資料が不正アクセス被害」 |\n\n- **続きとして見るか**: 毎日と東京は「今度は」。東京はマイナポータルの30万人分と並べた。\n- **情報の重さ**: 読売は「機密性2」、朝日と日経は政府の資料にも触れた。\n- **前回との違い**: 12/28 は学校・配送会社と年間の総数。今回は政府自身のシステム。\n\n## 後半 国内: 継続特集 — 浅草で人形の平和パレード、赤旗は「憲法九条」、東京は「ノーモア・ヒロシマ」も\n\n- 12/27、東京・浅草で腹話術の愛好家らが人形を手に平和を訴えるパレード。呼びかけは腹話術師のしろたにまもるさん（86歳）\n- 参加者（30歳）「無関心な人にも、何かが起きているんだと興味を持ってもらえたらうれしい」（赤旗）\n\n| 媒体 | 掲載・見出し | 人数 | 伝えた訴え |\n|---|---|---|---|\n| 赤旗 | 「人形だって『戦争反対』」 | 約30人 | 「憲法九条は世界の宝」「戦争放棄」 |\n| 東京（冒頭のみ） | 「『人形も黙ってはいられない』 腹話術愛好家ら平和を訴え浅草でパレード」 | 25人 | 「憲法9条を守りましょう」「ノーモア・ヒロシマ」 |\n| NHK・朝日・毎日・産経・読売・日経 | 12/29 05:28 のサイト別検索で確認できず | — | — |\n\n- **見出しの主語**: 赤旗は人形、東京は人形の言葉と腹話術の愛好家。\n- **引用の相手**: 赤旗は30歳の参加者と、観光客へのアピールを語る呼びかけ人。\n- **論点**: 両紙とも憲法9条を伝えた。抑止力や防衛費への言及は、読めた範囲では確認できず。\n- **海外**: このパレードへの海外報道は確認できず。\n\n## 後半 国内: 各紙独自ニュース\n\n- **NHK**: 2026年の食料品値上げが2年連続で2万品目超。中東情勢の悪化による原材料価格の上昇などが背景（冒頭のみ）\n- **朝日**: SNSで在日コリアンの名誉を毀損、市議への賠償命令が最高裁で確定（見出しのみ）\n- **毎日**: 円安進行、一時162円台後半。キューバ攻撃で有事のドル買い（見出しのみ）\n- **東京**: 国旗損壊罪、アウト・セーフの判断基準は？ 高市政権は疑問に答えぬまま（見出しのみ）\n- **赤旗**: 主張「拡大する捜査権限 危機にさらされる自由と人権」（見出しのみ）\n- **産経**: ホッキョクグマは国内に28頭、引っ越しが相次ぐ理由（見出しのみ）\n- **読売**: 外国人の「日本語・生活学習プログラム」導入へ、政府有識者会議の報告書。在留資格審査の判断材料に（見出しのみ）\n- **日経**: 日銀12月会合の意見、利上げ継続に意欲「引き締めまで相当な距離」（見出しのみ）\n\n## まとめ\n\n- ご視聴ありがとうございました。また明日お会いしましょう\n\n## 参考ソース\n\n- NPR（モンロー主義、要約のみ）: https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine\n- The Guardian（キューバ攻撃の根拠、見出しのみ）: https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis\n- France 24（変わる正当化、要約のみ）: https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes\n- France 24（未明の攻撃、要約のみ）: https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture\n- RT（各国の反応）: https://rt-english.com/news/650705-world-reacts-us-cuba-attack/\n- TASS（協議の用意）: https://tass.com/world/2242477\n- NDTV（賭けサイトの61口座、要約のみ）: https://www.ndtv.com/world-news/61-new-polymarket-accounts-bet-on-us-striking-cuba-before-attack-report-12523692\n- Buenos Aires Times（攻撃の概要）: https://www.batimes.com.ar/news/world/trump-bombs-cuba-warns-leaders-us-could-go-all-the-way.phtml\n- Buenos Aires Times（アルゼンチン政府の支持）: https://www.batimes.com.ar/news/argentina/argentina-says-it-supports-cubans-freedom-and-trump-strikes.phtml\n- 毎日（評価避けた高市首相、見出しのみ）: https://mainichi.jp/articles/20261228/k00/00m/030/354000c\n- フィンランド大統領府（電話会談）: https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/\n- CBC（謝罪、見出しのみ）: https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785\n- TASS（フィンランド大統領の評価）: https://tass.com/world/2242479\n- France 24（プーチン氏の説明、見出しのみ）: https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says\n- Al Jazeera（ウクライナの死者とフィンランド）: https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland\n- Al Jazeera（タイ上院）: https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case\n- AP（ABC7 掲載、死刑執行）: https://abc7ny.com/post/japan-executes-2-death-row-inmates-including-2016-care-home-killer-satoshi-uematsu-shozo-nishiyama/20201875/\n- Al Jazeera（死刑執行）: https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report\n- 朝日（遺族の言葉、見出しのみ）: http://www.asahi.com/articles/ASVDX0HRJVDXUTIL004M.html\n- 朝日（ブラックボックス、見出しのみ）: http://www.asahi.com/articles/ASVDX2H52VDXUTIL00QM.html\n- NPR（犯罪の減少、要約のみ）: https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines\n- BBC（アルコール性肝疾患、要約のみ）: https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o\n- 中国政府網（関税の見直し）: https://english.www.gov.cn/news/202612/28/content_WS6b32577cc6d00ca5f9a0f1e1.html\n- TASS（安全保障会議）: https://tass.com/politics/2242441\n- UNI（カシミールの雪崩）: https://uniindia.com/north-india/lead-avalanche-jk-machil-bodies-recovered/292619\n- Buenos Aires Times（ミレイ大統領の訪米）: https://www.batimes.com.ar/news/world/milei-heads-to-trumps-residence-in-floria-after-backing-us-military-strikes-on-cuba.phtml\n- NHK（文科相の辞任、後任）: https://news.web.nhk/newsweb/na/nd-20261228de98720\n- NHK（与野党の反応）: https://news.web.nhk/newsweb/na/nd-20261229de99143\n- 朝日（文科相の辞任、見出しのみ）: https://news.yahoo.co.jp/articles/a56ec780d1dbe0f434f26030e682d9ac36fc8f1e\n- 日経（首相の発言）: https://www.nikkei.com/article/DGXZQOUA280ZG0Y6A221C2000000/\n- 時事（辞任の経緯）: https://www.jiji.com/jc/article?k=2026122800189&g=pol\n- デジタル庁（12/28 の続報）: https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315\n- 朝日（政府の内部資料、見出しのみ）: http://www.asahi.com/articles/ASVDX32K3VDXULFA01PM.html\n- 赤旗（人形のパレード）: https://www.jcp.or.jp/akahata/aik26/2026-12-28/2026122801_01_0.php\n- 東京（人形のパレード、冒頭のみ）: https://www.tokyo-np.co.jp/article/537815\n- NHK（食料品の値上げ）: https://news.web.nhk/newsweb/na/nd-20261228de99079\n- 朝日（賠償命令の確定、見出しのみ）: http://www.asahi.com/articles/ASVDX2QV6VDXUTIL01SM.html\n- 毎日（円安、見出しのみ）: https://mainichi.jp/articles/20261228/k00/00m/020/327000c\n- URL未取得（見出しのみ）: Global Times「China strongly condemns US strike on Cuba」、RFI 仏語版（大統領選の世論調査）、日経社説（キューバ攻撃）、毎日（タイ上院）、産経・読売・東京（文科相の辞任）、毎日・東京・産経・読売・日経（政府職員らの個人情報）、東京・赤旗・産経・読売・日経（各紙独自）\n",
+        "timeline": {
+          "version": 1,
+          "source": "tts_voicevox",
+          "fps": 30,
+          "totalFrames": 23997,
+          "audioDurationSec": 799.912667,
+          "cues": [
+            {
+              "speaker": "A",
+              "text": "2026年12月29日の「世界と日本のメディア比較」なのだ。米軍がキューバの首都を攻撃して、キューバはアメリカとの国交を断つと発表したのだ。",
+              "section": "オープニング：2026年12月29日 — 世界と日本のメディア比較",
+              "startFrame": 18,
+              "endFrame": 418
+            },
+            {
+              "speaker": "B",
+              "text": "攻撃の根拠はどう説明されたのか、中南米はなぜ割れたのか。プーチン大統領がフィンランドへのミサイル侵入を認めた話も扱うわ。",
+              "section": "オープニング：2026年12月29日 — 世界と日本のメディア比較",
+              "startFrame": 425,
+              "endFrame": 724
+            },
+            {
+              "speaker": "A",
+              "text": "後半は、関文部科学大臣の辞任と、政府職員らの個人情報6.1万件なのだ。",
+              "section": "オープニング：2026年12月29日 — 世界と日本のメディア比較",
+              "startFrame": 732,
+              "endFrame": 977
+            },
+            {
+              "speaker": "A",
+              "text": "米軍は28日の未明、ハバナの海軍造船所を攻撃したのだ。トランプ大統領は、フロリダを脅かす無人機とミサイルを壊すためだったと説明したのだ。",
+              "section": "前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」",
+              "startFrame": 995,
+              "endFrame": 1387
+            },
+            {
+              "speaker": "B",
+              "text": "アルゼンチンのブエノスアイレス・タイムズによると、投下した爆弾は32発よ。ただ大統領は、差し迫った脅威の証拠はないと認めたというの。",
+              "section": "前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」",
+              "startFrame": 1395,
+              "endFrame": 1716
+            },
+            {
+              "speaker": "A",
+              "text": "証拠がないと認めながら32発とは、驚きなのだ。この説明を、各媒体はどう見出しにしたのだ？",
+              "section": "前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」",
+              "startFrame": 1724,
+              "endFrame": 1988
+            },
+            {
+              "speaker": "B",
+              "text": "フランス24は「変わる正当化」、イギリスのガーディアンは「誰もが納得しているわけではない」よ。NPRは、攻撃の正当化に使われたモンロー主義の歴史を見出しにしたわ。",
+              "section": "前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」",
+              "startFrame": 1996,
+              "endFrame": 2401
+            },
+            {
+              "speaker": "A",
+              "text": "キューバのロドリゲス外相は、アメリカを攻撃する兵器は手に入れても造ってもいないと否定したのだ。被害は小さな火災と負傷者1人だと、ディアスカネル大統領が話しているのだ。",
+              "section": "前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」",
+              "startFrame": 2409,
+              "endFrame": 2826
+            },
+            {
+              "speaker": "B",
+              "text": "ロシアのRTは、攻撃への反応が割れたことを見出しにしたの。ブラジル政府は「可能な限り最も強い言葉で」非難し、閣僚は中南米全体の主権への攻撃だと投稿したわ。",
+              "section": "前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」",
+              "startFrame": 2833,
+              "endFrame": 3242
+            },
+            {
+              "speaker": "A",
+              "text": "メキシコのシェインバウム大統領も「力は法の代わりにならない」と批判したのだ。ところが、アルゼンチンのミレイ大統領はXに「素晴らしい」と書いたのだ。",
+              "section": "前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」",
+              "startFrame": 3250,
+              "endFrame": 3638
+            },
+            {
+              "speaker": "B",
+              "text": "コロンビアは国の中でも正反対よ。今の大統領は攻撃をたたえ、ペトロ前大統領は、トランプ氏らに制裁を科すようアメリカ議会に求めたの。",
+              "section": "前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」",
+              "startFrame": 3645,
+              "endFrame": 3967
+            },
+            {
+              "speaker": "A",
+              "text": "アメリカの中にも異論があるのだ。RTによると、与党共和党のリー上院議員は、必要性と、議会に承認を求めなかった点を疑問視したのだ。",
+              "section": "前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」",
+              "startFrame": 3975,
+              "endFrame": 4355
+            },
+            {
+              "speaker": "B",
+              "text": "タス通信の見出しは、トランプ氏が「協議の用意がある」と述べた点よ。でもキューバの外相は、協議が進んでいること自体を否定しているの。",
+              "section": "前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」",
+              "startFrame": 4363,
+              "endFrame": 4667
+            },
+            {
+              "speaker": "A",
+              "text": "インドのNDTVは、賭けサイトに注目したのだ。攻撃の前に61の新しい口座が攻撃に賭けていて、1つは2時間足らず前に作られたというのだ。",
+              "section": "前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」",
+              "startFrame": 4674,
+              "endFrame": 5058
+            },
+            {
+              "speaker": "B",
+              "text": "日本は6媒体すべてに記事があるわ。毎日の見出しは「評価避けた高市首相」、日経は社説で「ルール無視の愚行」と非難したの。",
+              "section": "前半 世界: 米軍のキューバ攻撃 — フランス24は「変わる正当化」、RTは「割れた反応」",
+              "startFrame": 5066,
+              "endFrame": 5373
+            },
+            {
+              "speaker": "B",
+              "text": "フィンランドが23日に撃ち落とした物体について、プーチン大統領がロシアの巡航ミサイルだと認めたわ。28日に、フィンランドの大統領と電話で話したときのことよ。",
+              "section": "前半 世界: プーチン氏がミサイル侵入を認める — CBCは「謝罪」、タス通信のこの記事に謝罪の語なし",
+              "startFrame": 5391,
+              "endFrame": 5760
+            },
+            {
+              "speaker": "A",
+              "text": "フィンランド大統領府の発表には、電話はプーチン氏からかけてきたと書いてあるのだ。原因は「技術的な不具合」という説明なのだ。",
+              "section": "前半 世界: プーチン氏がミサイル侵入を認める — CBCは「謝罪」、タス通信のこの記事に謝罪の語なし",
+              "startFrame": 5768,
+              "endFrame": 6102
+            },
+            {
+              "speaker": "B",
+              "text": "カナダのCBCは、見出しで「プーチン氏が謝罪」としたの。ところが、大統領府の発表文にも、ロシアのタス通信のこの記事の本文にも、謝罪の言葉は見当たらないわ。",
+              "section": "前半 世界: プーチン氏がミサイル侵入を認める — CBCは「謝罪」、タス通信のこの記事に謝罪の語なし",
+              "startFrame": 6110,
+              "endFrame": 6497
+            },
+            {
+              "speaker": "A",
+              "text": "謝ったかどうかは、外交ではとても重い違いなのだ。タス通信は、代わりに何を前に出したのだ？",
+              "section": "前半 世界: プーチン氏がミサイル侵入を認める — CBCは「謝罪」、タス通信のこの記事に謝罪の語なし",
+              "startFrame": 6505,
+              "endFrame": 6756
+            },
+            {
+              "speaker": "B",
+              "text": "電話は「真剣でプロフェッショナル」だったという、フィンランド大統領の評価よ。本文では、ミサイルの件は偶然だったと伝えているわ。",
+              "section": "前半 世界: プーチン氏がミサイル侵入を認める — CBCは「謝罪」、タス通信のこの記事に謝罪の語なし",
+              "startFrame": 6764,
+              "endFrame": 7059
+            },
+            {
+              "speaker": "A",
+              "text": "大統領府は、ロシアの責任と危険を強調して、経緯をすべて説明するよう求めたと書いたのだ。同じ45分の電話とは思えない温度差なのだ。",
+              "section": "前半 世界: プーチン氏がミサイル侵入を認める — CBCは「謝罪」、タス通信のこの記事に謝罪の語なし",
+              "startFrame": 7066,
+              "endFrame": 7437
+            },
+            {
+              "speaker": "B",
+              "text": "フィンランドの大統領は、自分の国を狙った意図的な行為とみる根拠は今のところないとも話しているわ。軍事的な脅威は受けていない、という説明よ。",
+              "section": "前半 世界: プーチン氏がミサイル侵入を認める — CBCは「謝罪」、タス通信のこの記事に謝罪の語なし",
+              "startFrame": 7444,
+              "endFrame": 7763
+            },
+            {
+              "speaker": "A",
+              "text": "プーチン氏も、再発を防ぐために力の及ぶ限りのことをすると述べたのだ。フランス24の見出しは「責任」で、「謝罪」とは受ける印象がまるで違うのだ。",
+              "section": "前半 世界: プーチン氏がミサイル侵入を認める — CBCは「謝罪」、タス通信のこの記事に謝罪の語なし",
+              "startFrame": 7770,
+              "endFrame": 8185
+            },
+            {
+              "speaker": "B",
+              "text": "アルジャジーラの見出しは、ウクライナで8人が亡くなったロシアの攻撃が先で、フィンランドはその後ろよ。日本の6媒体で記事を確認できたのは、日経だけだったの。",
+              "section": "前半 世界: プーチン氏がミサイル侵入を認める — CBCは「謝罪」、タス通信のこの記事に謝罪の語なし",
+              "startFrame": 8193,
+              "endFrame": 8541
+            },
+            {
+              "speaker": "A",
+              "text": "タイの最高裁が、上院議員25人の職務を止めたのだ。定数は200人だから、8人に1人が一度に職務から外れたのだ。",
+              "section": "前半 世界: タイ上院の25人が職務停止 — アルジャジーラは77人の申し立てと「国民が投票しない」選び方",
+              "startFrame": 8559,
+              "endFrame": 8888
+            },
+            {
+              "speaker": "B",
+              "text": "疑われているのは、2024年の上院選での談合よ。アルジャジーラによると、選挙管理委員会は、この25人を含む77人を訴えたわ。",
+              "section": "前半 世界: タイ上院の25人が職務停止 — アルジャジーラは77人の申し立てと「国民が投票しない」選び方",
+              "startFrame": 8895,
+              "endFrame": 9237
+            },
+            {
+              "speaker": "A",
+              "text": "タイの上院は、20の分野の代表を、何段階もの投票で選ぶのだ。国民が直接投票する日本の参議院とは、まるで違うのだ。",
+              "section": "前半 世界: タイ上院の25人が職務停止 — アルジャジーラは77人の申し立てと「国民が投票しない」選び方",
+              "startFrame": 9245,
+              "endFrame": 9599
+            },
+            {
+              "speaker": "B",
+              "text": "捜査側は9月、与党のタイの誇り党につながるネットワークが関わったと指摘したの。党首のアヌティン首相は、関与を否定しているわ。",
+              "section": "前半 世界: タイ上院の25人が職務停止 — アルジャジーラは77人の申し立てと「国民が投票しない」選び方",
+              "startFrame": 9606,
+              "endFrame": 9888
+            },
+            {
+              "speaker": "A",
+              "text": "上院には、選挙管理委員会のトップを任命する権限もあるのだ。任命する立場の議員が、任命される委員会に訴えられた形なのだ。",
+              "section": "前半 世界: タイ上院の25人が職務停止 — アルジャジーラは77人の申し立てと「国民が投票しない」選び方",
+              "startFrame": 9895,
+              "endFrame": 10248
+            },
+            {
+              "speaker": "B",
+              "text": "有罪なら失職して、10年間は立候補できないわ。1件につき最長10年の禁錮もあるの。日本の6媒体では、毎日の見出しだけを確認できたわ。",
+              "section": "前半 世界: タイ上院の25人が職務停止 — アルジャジーラは77人の申し立てと「国民が投票しない」選び方",
+              "startFrame": 10256,
+              "endFrame": 10598
+            },
+            {
+              "speaker": "B",
+              "text": "日本で28日、2人の死刑が執行されたわ。1人は2016年に相模原市の障害者施設で19人の命を奪った、植松聖死刑囚よ。",
+              "section": "前半 世界: 海外が見た日本 — 死刑執行、APは「秘密主義」、アルジャジーラはG7で日米だけ",
+              "startFrame": 10616,
+              "endFrame": 10968
+            },
+            {
+              "speaker": "A",
+              "text": "AP通信は、日本の執行が「秘密に包まれている」と書いたのだ。アルジャジーラは、本人への告知が当日の朝だと伝えているのだ。",
+              "section": "前半 世界: 海外が見た日本 — 死刑執行、APは「秘密主義」、アルジャジーラはG7で日米だけ",
+              "startFrame": 10975,
+              "endFrame": 11327
+            },
+            {
+              "speaker": "B",
+              "text": "山下法務大臣は、公表のしかたを変える考えはないと述べたわ。詳しく公表すれば、死刑囚の心の安定を乱すという理由なの。",
+              "section": "前半 世界: 海外が見た日本 — 死刑執行、APは「秘密主義」、アルジャジーラはG7で日米だけ",
+              "startFrame": 11335,
+              "endFrame": 11630
+            },
+            {
+              "speaker": "A",
+              "text": "アルジャジーラはさらに、G7で死刑があるのは日本とアメリカだけだと指摘したのだ。日本の国民は、制度をどう考えているのだ？",
+              "section": "前半 世界: 海外が見た日本 — 死刑執行、APは「秘密主義」、アルジャジーラはG7で日米だけ",
+              "startFrame": 11638,
+              "endFrame": 11968
+            },
+            {
+              "speaker": "B",
+              "text": "同じ記事が2024年の政府の調査を引いて、83%が「やむを得ない」と答えたと紹介したわ。海外の目と国内の世論の両方を載せたのね。",
+              "section": "前半 世界: 海外が見た日本 — 死刑執行、APは「秘密主義」、アルジャジーラはG7で日米だけ",
+              "startFrame": 11975,
+              "endFrame": 12324
+            },
+            {
+              "speaker": "A",
+              "text": "残る死刑囚は97人なのだ。そのうち再審を求めている人は、APが42人、アルジャジーラは47人と、数が食い違っているのだ。",
+              "section": "前半 世界: 海外が見た日本 — 死刑執行、APは「秘密主義」、アルジャジーラはG7で日米だけ",
+              "startFrame": 12331,
+              "endFrame": 12712
+            },
+            {
+              "speaker": "B",
+              "text": "朝日も、執行の過程や選び方は「ブラックボックス」だと見出しにしたわ。遺族の「美帆は戻ってこない」という言葉も、別の記事の見出しで伝えているの。",
+              "section": "前半 世界: 海外が見た日本 — 死刑執行、APは「秘密主義」、アルジャジーラはG7で日米だけ",
+              "startFrame": 12720,
+              "endFrame": 13063
+            },
+            {
+              "speaker": "A",
+              "text": "中国政府は、2027年の関税の見直しを発表したのだ。品目の分類に、抹茶と一体型のスマートトイレを新しく加えるのだ。日本でもなじみの品が並んでいて、びっくりなのだ。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 13081,
+              "endFrame": 13567
+            },
+            {
+              "speaker": "B",
+              "text": "アメリカのNPRは、犯罪の減少が4年続いていると伝えたわ。イギリスのBBCは、イングランドで60歳を超える人のアルコール性の肝臓病の治療が、コロナ禍の前より3分の1超増えたという話よ。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 13574,
+              "endFrame": 14031
+            },
+            {
+              "speaker": "A",
+              "text": "フランスのRFIは、来年の大統領選の世論調査なのだ。右のルペン氏と左のメランション氏が先行していると、見出しで伝えたのだ。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 14039,
+              "endFrame": 14377
+            },
+            {
+              "speaker": "B",
+              "text": "インドの通信社UNIによると、カシミール地方の前線の陣地を27日の朝に雪崩が襲って、兵士4人が亡くなったわ。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 14385,
+              "endFrame": 14665
+            },
+            {
+              "speaker": "A",
+              "text": "ロシアのタス通信は、プーチン大統領と安全保障会議のメンバーの会合なのだ。中央銀行の総裁は、年末の物価上昇率が8%近くになると見通したのだ。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 14672,
+              "endFrame": 15101
+            },
+            {
+              "speaker": "A",
+              "text": "ここからは国内なのだ。関芳弘文部科学大臣が28日に辞任したのだ。自分の政治資金パーティーをめぐる「政治とカネ」の問題なのだ。",
+              "section": "後半 国内: 関文科相の辞任 — 日経は首相の「辞意固かった」、読売は「事実上更迭」、東京は「説明拒み続け」",
+              "startFrame": 15119,
+              "endFrame": 15491
+            },
+            {
+              "speaker": "B",
+              "text": "時事通信によると、2024年のパーティーに、経産省と厚労省の職員を講師として出席させていたの。会費は9万円で、衆議院の内規に反して議員会館を会場にした会もあったわ。",
+              "section": "後半 国内: 関文科相の辞任 — 日経は首相の「辞意固かった」、読売は「事実上更迭」、東京は「説明拒み続け」",
+              "startFrame": 15498,
+              "endFrame": 15936
+            },
+            {
+              "speaker": "A",
+              "text": "役所の職員が講師で会費9万円とは、ずいぶん高い勉強会なのだ。この辞任を、各紙はどう呼んだのだ？",
+              "section": "後半 国内: 関文科相の辞任 — 日経は首相の「辞意固かった」、読売は「事実上更迭」、東京は「説明拒み続け」",
+              "startFrame": 15943,
+              "endFrame": 16225
+            },
+            {
+              "speaker": "B",
+              "text": "日経の見出しは、首相の「辞意固かった」という説明よ。朝日と読売は事実上の更迭と書き、読売は、自発的な辞任にこだわって対応が後手に回ったとしたわ。",
+              "section": "後半 国内: 関文科相の辞任 — 日経は首相の「辞意固かった」、読売は「事実上更迭」、東京は「説明拒み続け」",
+              "startFrame": 16233,
+              "endFrame": 16616
+            },
+            {
+              "speaker": "A",
+              "text": "産経は「辞任のハードル下がる」と、辞任の連鎖への警戒を見出しにしたのだ。東京は、疑惑の説明を最後まで拒み続けたと批判したのだ。",
+              "section": "後半 国内: 関文科相の辞任 — 日経は首相の「辞意固かった」、読売は「事実上更迭」、東京は「説明拒み続け」",
+              "startFrame": 16624,
+              "endFrame": 16999
+            },
+            {
+              "speaker": "B",
+              "text": "NHKによると、改造内閣で閣僚の辞任は2人目よ。後任は高階恵美子氏で、野党は一斉に批判しているの。",
+              "section": "後半 国内: 関文科相の辞任 — 日経は首相の「辞意固かった」、読売は「事実上更迭」、東京は「説明拒み続け」",
+              "startFrame": 17007,
+              "endFrame": 17282
+            },
+            {
+              "speaker": "A",
+              "text": "高市首相は、任命責任を「重く受け止めている」と述べたのだ。過去のことだけで、国政で活躍する場が一切なくなるのはおかしい、とも話したのだ。",
+              "section": "後半 国内: 関文科相の辞任 — 日経は首相の「辞意固かった」、読売は「事実上更迭」、東京は「説明拒み続け」",
+              "startFrame": 17289,
+              "endFrame": 17681
+            },
+            {
+              "speaker": "B",
+              "text": "デジタル庁は28日、政府のファイル共有サービスから、個人情報およそ6.1万件が漏れた可能性があると発表したわ。氏名が約4.1万件、住所と電話番号が約1.5万件ずつよ。",
+              "section": "後半 国内: 政府職員らの個人情報6.1万件 — 東京と毎日は「今度は」、読売は「機密性2」",
+              "startFrame": 17699,
+              "endFrame": 18156
+            },
+            {
+              "speaker": "A",
+              "text": "問題のアクセスがあった期間は、7月30日から11月12日までなのだ。気づくまで3か月以上なんて、ぞっとするのだ。",
+              "section": "後半 国内: 政府職員らの個人情報6.1万件 — 東京と毎日は「今度は」、読売は「機密性2」",
+              "startFrame": 18163,
+              "endFrame": 18484
+            },
+            {
+              "speaker": "B",
+              "text": "悪用などの被害は、今のところ確認されていないというの。サービスは、不審なアクセスに気づいた11月12日に止めたわ。",
+              "section": "後半 国内: 政府職員らの個人情報6.1万件 — 東京と毎日は「今度は」、読売は「機密性2」",
+              "startFrame": 18491,
+              "endFrame": 18765
+            },
+            {
+              "speaker": "A",
+              "text": "毎日と東京の見出しは「今度は」で始まるのだ。東京は、マイナポータルの30万人分に続く問題だと並べたのだ。",
+              "section": "後半 国内: 政府職員らの個人情報6.1万件 — 東京と毎日は「今度は」、読売は「機密性2」",
+              "startFrame": 18772,
+              "endFrame": 19084
+            },
+            {
+              "speaker": "B",
+              "text": "読売は、国民の権利を侵害する恐れがある「機密性2」のファイルが含まれる点を、見出しに入れたわ。朝日は、個人情報に加えて政府の内部資料を前に出したの。",
+              "section": "後半 国内: 政府職員らの個人情報6.1万件 — 東京と毎日は「今度は」、読売は「機密性2」",
+              "startFrame": 19091,
+              "endFrame": 19474
+            },
+            {
+              "speaker": "A",
+              "text": "東京の浅草で27日、腹話術の人形を手にした人たちが平和を訴えて歩いたのだ。呼びかけたのは、86歳の腹話術師、しろたにまもるさんなのだ。",
+              "section": "後半 国内: 継続特集 — 浅草で人形の平和パレード、赤旗は「憲法九条」、東京は「ノーモア・ヒロシマ」も",
+              "startFrame": 19492,
+              "endFrame": 19906
+            },
+            {
+              "speaker": "B",
+              "text": "赤旗が伝えた訴えは「戦争反対、人形も黙ってはいられない」よ。プラカードには「憲法九条は世界の宝」と書かれていたわ。",
+              "section": "後半 国内: 継続特集 — 浅草で人形の平和パレード、赤旗は「憲法九条」、東京は「ノーモア・ヒロシマ」も",
+              "startFrame": 19914,
+              "endFrame": 20242
+            },
+            {
+              "speaker": "A",
+              "text": "東京新聞は「ノーモア・ヒロシマ」の訴えも伝えたのだ。パンダやヒツジの人形もいて、赤旗によると、人形と写真を撮る外国人観光客もいたのだ。",
+              "section": "後半 国内: 継続特集 — 浅草で人形の平和パレード、赤旗は「憲法九条」、東京は「ノーモア・ヒロシマ」も",
+              "startFrame": 20250,
+              "endFrame": 20653
+            },
+            {
+              "speaker": "B",
+              "text": "人数は赤旗が約30人、東京が25人よ。赤旗に、30歳の参加者は「無関心な人にも、何かが起きているんだと興味を持ってもらえたらうれしい」と話しているの。",
+              "section": "後半 国内: 継続特集 — 浅草で人形の平和パレード、赤旗は「憲法九条」、東京は「ノーモア・ヒロシマ」も",
+              "startFrame": 20660,
+              "endFrame": 21068
+            },
+            {
+              "speaker": "A",
+              "text": "しろたにさんは、いつもより観光客が多くて、そのぶん多くアピールできたと話したのだ。国内8媒体のうち、記事を確認できたのはこの2紙なのだ。",
+              "section": "後半 国内: 継続特集 — 浅草で人形の平和パレード、赤旗は「憲法九条」、東京は「ノーモア・ヒロシマ」も",
+              "startFrame": 21076,
+              "endFrame": 21443
+            },
+            {
+              "speaker": "B",
+              "text": "NHKは、今年の食料品の値上げが2年続けて2万品目を超えたと伝えたわ。背景は、中東情勢の悪化による原材料価格の上昇よ。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 21461,
+              "endFrame": 21787
+            },
+            {
+              "speaker": "A",
+              "text": "毎日は、円相場が一時162円台後半まで下がった話なのだ。キューバ攻撃で「有事のドル買い」が起きたという見出しで、遠い島の攻撃が日本の財布にもつながるのだ。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 21795,
+              "endFrame": 22254
+            },
+            {
+              "speaker": "B",
+              "text": "読売は、外国人向けの「日本語・生活学習プログラム」よ。政府の有識者会議が報告書をまとめ、在留資格の審査の判断材料にするというの。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 22262,
+              "endFrame": 22644
+            },
+            {
+              "speaker": "A",
+              "text": "産経は、国内に28頭のホッキョクグマなのだ。引っ越しが相次ぐ理由を追っているのだ。東京は、国旗損壊罪の判断基準を問い、政権が疑問に答えていないと見出しにしたのだ。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 22651,
+              "endFrame": 23106
+            },
+            {
+              "speaker": "B",
+              "text": "朝日は、SNSで在日コリアンの名誉を傷つけた市議への賠償命令が、最高裁で確定したと伝えたわ。赤旗は社説で、広がる捜査権限と人権を取り上げたの。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 23114,
+              "endFrame": 23493
+            },
+            {
+              "speaker": "A",
+              "text": "日経は、日銀の12月の会合で出た意見なのだ。引き締めまで「相当な距離」があるとして、利上げの継続に意欲を示したのだ。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 23500,
+              "endFrame": 23843
+            },
+            {
+              "speaker": "B",
+              "text": "聞いてくださって、ありがとうございました。また明日お会いしましょう。",
+              "section": "まとめ",
+              "startFrame": 23861,
+              "endFrame": 23997
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "segments": [
       {
