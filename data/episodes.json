@@ -3,6 +3,556 @@
     "date": "2027-01-01",
     "segments": [
       {
+        "mode": "compare",
+        "label": "世界と日本のメディア比較",
+        "iaId": "news-pickup-2027-01-01-compare",
+        "audioUrl": "https://archive.org/download/news-pickup-2027-01-01-compare/compare_yukkuri.m4a",
+        "markdown": "<h1>世界と日本のメディア比較 2027年1月1日</h1>\n<h2>オープニング：2027年1月1日 — 世界と日本のメディア比較</h2>\n<ul>\n<li>2027年1月1日（日本時間）。比較対象は米国・英国・フランス・中国・ロシア・インド・アルゼンチン</li>\n<li>取得: 1/1 05:00。海外は7カ国枠 各12件（アルゼンチン枠は6件で、中身は Al Jazeera のため Buenos Aires Times を個別に取得）、国内は8媒体 各12件、海外対日本の照合用は6媒体 各12件と直近5日の見出し検索。掲載の判定は見出し単位で、網羅ではない</li>\n<li>前半: 国連の暫定事務総長、ニジェールの退去命令、米国の無関税制度、カシミールの雪崩、日中の総領事人事、動物カフェと温泉、各国固有ニュース</li>\n<li>後半: 元日社説、能登半島地震3年、継続特集は憲法施行80年、各紙独自ニュース</li>\n</ul>\n<h2>前半 世界: 国連、暫定の事務総長で新年へ — PBSは「1961年以来」、CGTNは「初の女性」</h2>\n<ul>\n<li>キャサリン・ポラード氏（ガイアナ、国連の管理担当の事務次長）。任期は 1/1〜2/28</li>\n<li>安保理は夏から11回の非公式投票。5常任理事国すべての支持を得た候補はなし</li>\n<li>12月の投票: グリンスパン氏（コスタリカ）賛成10・常任理事国の反対2、ヌセイベ氏（UAE）8・1、グロッシ氏（アルゼンチン）8・3</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>国</th>\n<th>媒体・見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>米国</td>\n<td>PBS「United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961」</td>\n</tr>\n<tr>\n<td>英国</td>\n<td>確認できず</td>\n</tr>\n<tr>\n<td>フランス</td>\n<td>France 24「Guyana's Catherine Pollard sworn in as caretaker UN secretary-general」</td>\n</tr>\n<tr>\n<td>中国</td>\n<td>CGTN「Catherine Pollard set to become first woman to lead UN as caretaker secretary-general」（見出しのみ）</td>\n</tr>\n<tr>\n<td>ロシア</td>\n<td>TASS「Press review: Germany holds anti-Russian course as Pollard becomes first woman to head UN」（見出しのみ）</td>\n</tr>\n<tr>\n<td>インド</td>\n<td>The Hindu「A caretaker for the United Nations in a time of chaos」（見出しのみ）</td>\n</tr>\n<tr>\n<td>アルゼンチン</td>\n<td>確認できず</td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th>日本の媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>NHK</td>\n<td>「グテーレス事務総長が国連をあとに 正式な後任決まらぬまま」</td>\n</tr>\n<tr>\n<td>朝日・毎日・産経・読売・日経</td>\n<td>確認できず</td>\n</tr>\n<tr>\n<td>東京（6媒体の外、12/29 社説）</td>\n<td>「国連総長の不在 存在意義損なう身勝手」</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>見出しの軸</strong>: PBS は選べなかった異例さ、CGTN と TASS は初の女性。</li>\n<li><strong>期限つき</strong>: 安保理は、ポラード氏を正式な後任の候補と見なさないと明言（PBS）。</li>\n<li><strong>日本の主語</strong>: NHK は去るグテーレス氏、東京の社説は常任理事国に、自国優先の姿勢を改めて後任を早く選ぶよう求めた。</li>\n</ul>\n<h2>前半 世界: ニジェール、アラブ系住民に退去命令 — ガーディアンは「違法」の指摘、アルジャジーラは国境の町の声</h2>\n<ul>\n<li>対象はマハミドと呼ばれるアラブ系住民。期限は12月末。内相が4月に追放を発表（The Guardian）</li>\n<li>当局はチャド湖周辺の武装勢力とのつながりを主張、マハミド側は否定</li>\n<li>ナイジェリアは一部の検問所の閉鎖を発表。全面閉鎖ではないと説明</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>国</th>\n<th>媒体・見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>英国</td>\n<td>The Guardian「Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order」（要約のみ）</td>\n</tr>\n<tr>\n<td>カタール（補足）</td>\n<td>Al Jazeera: 国境の町の住民の声「Border closure is not the solution」「Our borders have been porous for years」</td>\n</tr>\n<tr>\n<td>米国・フランス・中国・ロシア・インド・アルゼンチン</td>\n<td>直近の見出しは確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>日本6媒体: 直近5日の見出しでは確認できず</li>\n<li><strong>命令への評価</strong>: The Guardian は、違法で無国籍の人を生みかねないという人権団体の指摘を入れた。</li>\n<li><strong>受け入れる側</strong>: Al Jazeera はナイジェリア側の住民に取材。閉鎖は解決にならないという声と、国境は何年も穴だらけだという声の両方。</li>\n<li><strong>暮らしへの影響</strong>: カナンマでは検問所が終日閉まり、食べ物の売り手や食堂が客を失った。</li>\n</ul>\n<h2>前半 世界: 米国の無関税制度から南アフリカとルワンダを除外 — ニュース24は「追い出された」</h2>\n<ul>\n<li>制度は AGOA。1/1 から2か国を除外。ほかの対象国は2028年末まで延長</li>\n<li>南アフリカの利用輸出は2025年に約17億ドルで最大。自動車部品・ワイン・かんきつ類</li>\n<li>米国は適格要件を満たさないと説明</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>国</th>\n<th>媒体・見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>米国</td>\n<td>Bloomberg「Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact」（見出しのみ）</td>\n</tr>\n<tr>\n<td>英国</td>\n<td>Reuters「Trump removes South Africa, Rwanda from duty-free trade program」（見出しのみ）</td>\n</tr>\n<tr>\n<td>フランス</td>\n<td>RFI「US ends preferential trade access for South Africa and Rwanda from January」（要約のみ）</td>\n</tr>\n<tr>\n<td>南アフリカ（補足）</td>\n<td>News24（Reuters 配信）「It's official: SA has been kicked out of AGOA」</td>\n</tr>\n<tr>\n<td>中国・ロシア・インド・アルゼンチン</td>\n<td>確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>日本6媒体: 確認できず</li>\n<li><strong>主語の差</strong>: Reuters と Bloomberg はトランプ氏、News24 は追い出された南アフリカ。</li>\n<li><strong>争点</strong>: 米政権は南アフリカ政府が白人を迫害していると主張し、南アフリカは否定。</li>\n<li><strong>ルワンダ</strong>: 米国は10月、武装勢力 M23 の支援の疑いで国防省などを制裁。ルワンダは否定。</li>\n</ul>\n<h2>前半 世界: カシミールの雪崩 — NPRは「65人」、BBCは「31人」</h2>\n<ul>\n<li>12/27、インドが統治するカシミールのグレズ渓谷で雪崩が村を襲った</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>国</th>\n<th>媒体・見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>米国</td>\n<td>NPR「India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir」（要約のみ）</td>\n</tr>\n<tr>\n<td>英国</td>\n<td>BBC「At least 31 dead and dozens missing after avalanche buries Kashmir village」（要約のみ）</td>\n</tr>\n<tr>\n<td>フランス</td>\n<td>France 24「Indian Kashmir: Protesters demand evacuation after avalanche kills 65」（要約のみ）</td>\n</tr>\n<tr>\n<td>中国</td>\n<td>Xinhua「Over 65 killed as massive avalanche struck Indian-controlled Kashmir」（見出しのみ）</td>\n</tr>\n<tr>\n<td>ロシア</td>\n<td>TASS「Avalanche death toll in North India climbs to 28 — authorities」（見出しのみ）</td>\n</tr>\n<tr>\n<td>インド</td>\n<td>The Times of India「31 dead as December 27 avalanche buries Gurez village along LoC, J&amp;K-Ladakh snow toll 60」（要約のみ）</td>\n</tr>\n<tr>\n<td>アルゼンチン</td>\n<td>確認できず</td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th>日本の媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>NHK</td>\n<td>「カシミール地方のインド直轄地で雪崩 28人死亡60人不明」</td>\n</tr>\n<tr>\n<td>日経（見出しのみ）</td>\n<td>31人死亡、数十人不明</td>\n</tr>\n<tr>\n<td>朝日・毎日・産経・読売</td>\n<td>確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>数字の出どころ</strong>: NPR の65人はインドの閣僚の発表、The Times of India の31は村で収容された遺体の数（ほかに25人が不明）。</li>\n<li><strong>数える範囲</strong>: The Times of India の60人は、12/26 以降のジャム・カシミールとラダック全体の雪の被害による死者。NHK（12/31 夜）の60人は行方不明の数。</li>\n<li><strong>人の動き</strong>: France 24 は、救助を急ぐよう求める住民の抗議を伝えた。</li>\n</ul>\n<h2>前半 世界: 日本が関わる国際ニュース — 大阪と重慶の総領事、日中が互いに承認せず</h2>\n<table>\n<thead>\n<tr>\n<th>国・地域</th>\n<th>媒体</th>\n<th>見出し・内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>日本</td>\n<td>日経（12/29、見出しのみ）</td>\n<td>「中国の大阪総領事承認を留保 日本政府、重慶の後任巡る措置に対抗」</td>\n</tr>\n<tr>\n<td>香港</td>\n<td>South China Morning Post（見出しのみ）</td>\n<td>「China and Japan locked in stand-off over Osaka, Chongqing consular appointments」</td>\n</tr>\n<tr>\n<td>米国（中国語紙）</td>\n<td>世界新聞網（見出しのみ）</td>\n<td>「誰先讓步？中國不批准重慶總領事 日本就擋大阪人選上任」</td>\n</tr>\n<tr>\n<td>中国</td>\n<td>中国外務省（12/30 会見）</td>\n<td>外交ルートを通じて意思疎通を保っている</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>前の駐大阪総領事は11月末に離任。重慶の日本総領事は8月から代理</li>\n<li><strong>見出しの差</strong>: SCMP は「にらみ合い」、世界新聞網は「どちらが先に譲る？」、日経は日本政府の「対抗」。</li>\n</ul>\n<h2>前半 世界: 海外が見た日本 — AFPは動物カフェに監視の目、デザインブームは温泉の「平等」</h2>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>立場</th>\n<th>見たもの</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>AFP（東京発、France 24 掲載）</td>\n<td>記者の取材。環境省、研究者、店主、観光客</td>\n<td>フクロウやカワウソなどの動物カフェ</td>\n</tr>\n<tr>\n<td>Designboom（デザイン誌）</td>\n<td>建築家ユヴァル・ゾハル氏のインタビュー</td>\n<td>15年で200か所超の温泉・公衆浴場</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>違和感</strong>: 2023年の研究で約140店・約4000匹。国は種類・数・飼い方を把握しておらず、環境省が3月までに調査。カワウソの一部にタイの野生からの違法捕獲の可能性</li>\n<li><strong>別の声</strong>: シマリスカフェの店主は「知識は実際の体験でしか得られない」。ドイツの25歳の観光客はカピバラとの体験を評価</li>\n<li><strong>良さ</strong>: 「温泉の共同の湯では誰もが平等」。道後温泉は「人々に尽くす建物の、最も真実な表現」</li>\n<li><strong>心配</strong>: 銭湯は1964年の約2万3000軒から約2600軒へ（ゾハル氏の推計）。家の風呂と大型施設の両方へ分かれる</li>\n<li>日本6媒体: どちらも確認できず</li>\n</ul>\n<h2>前半 世界: 各国固有ニュース</h2>\n<ul>\n<li><strong>フランス（France 24）</strong>: 身分証・旅券の手続きサイトを12/31に予防的に停止、月曜まで。2026年で2度目の情報流出で、4月は約1200万人分と報じられた</li>\n<li><strong>英国（BBC、要約のみ）</strong>: 俳優が「Grand Theft Auto 6」の登場人物は自分に似ていると提訴</li>\n<li><strong>ロシア（Interfax）</strong>: 最低賃金が 1/1 に月2万7093ルーブルから2万8935ルーブルへ</li>\n<li><strong>インド（The Times of India、要約のみ）</strong>: デリー〜ハウラーを19時間余りで結ぶ毎日運行の列車を計画。運賃は特急 Rajdhani のほぼ3分の1</li>\n<li><strong>アルゼンチン（Buenos Aires Times）</strong>: 投資による市民権の価格を35万ドルから50万ドルに引き上げ</li>\n<li>米国・中国は比較節のみ</li>\n</ul>\n<h2>後半 国内: 元日社説 — 読売は「複合危機」、毎日はAI時代、日経は「自らの殻」、赤旗は「政治は変えられる」</h2>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>読売（見出しのみ）</td>\n<td>「複合危機の克服へ決意と知恵 総合的な国力と強靱性高めたい」</td>\n</tr>\n<tr>\n<td>毎日（見出しのみ）</td>\n<td>「AI時代の民主社会 人の尊厳守る仕組みこそ」</td>\n</tr>\n<tr>\n<td>日経</td>\n<td>「不確実性の世界で 次なる時代へ自らの殻を破ろう」</td>\n</tr>\n<tr>\n<td>赤旗（主張）</td>\n<td>「2027年の幕開け 政治は変えられる 力を示そう」</td>\n</tr>\n<tr>\n<td>朝日・産経</td>\n<td>継続特集で紹介</td>\n</tr>\n<tr>\n<td>東京</td>\n<td>元日社説は確認できず</td>\n</tr>\n<tr>\n<td>NHK</td>\n<td>社説の枠なし</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>見出しの言葉</strong>: 読売は国力と強靱性、毎日は人の尊厳、赤旗は「政治は変えられる」。</li>\n<li><strong>日経の現状認識</strong>: 1人当たり名目 GDP は G7 最下位。「戦後の日本がよって立つ土台は揺らいでいる」。</li>\n<li><strong>具体的な要求</strong>: 赤旗は消費税を一律5%にするよう訴えた。</li>\n</ul>\n<h2>後半 国内: 能登半島地震3年 — 毎日は犠牲者770人、朝日は復興住宅の完成5%</h2>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>毎日（見出しのみ）</td>\n<td>「能登半島地震3年 犠牲者770人、石川では仮設住宅に1.2万人」</td>\n</tr>\n<tr>\n<td>朝日（見出しのみ）</td>\n<td>「仮設に1万3千人、復興住宅は完成5%で入居長期化へ 能登地震3年」</td>\n</tr>\n<tr>\n<td>産経（見出しのみ）</td>\n<td>「能登半島地震から元日で3年、追悼式で犠牲者に黙禱 二重被災の爪痕深く」</td>\n</tr>\n<tr>\n<td>赤旗</td>\n<td>「能登半島地震きょう3年」</td>\n</tr>\n<tr>\n<td>日経（12/30 社説）</td>\n<td>「半島の復興支援は息長く」</td>\n</tr>\n<tr>\n<td>NHK・東京・読売</td>\n<td>取得分で確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>犠牲者770人のうち、災害関連死は542人（日経）</li>\n<li><strong>数字の差</strong>: 仮設住宅の人数は毎日1.2万人、朝日1万3千人、日経は1万人超。</li>\n<li><strong>人の声</strong>: 赤旗は、101歳の母と仮設で暮らす77歳の女性「母が歩けるうちに必ず再建させたい」、65歳の女性「復活した朝市通りに店を出すことが最大の望みです」。</li>\n<li><strong>次の備え</strong>: 日経は、南海トラフの地震に備える伊豆半島などにも能登の経験を生かすよう求めた。和倉温泉は半数ほどの旅館・ホテルが再開。</li>\n</ul>\n<h2>後半 国内: 継続特集 — 憲法施行80年の年、朝日は「歴史の鏡」、産経は「能動的に平和をつくる」</h2>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>見出し・内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>朝日（社説、見出しのみ）</td>\n<td>「憲法施行80年、歴史の鏡磨いて 忘却の年にしてはならない」</td>\n</tr>\n<tr>\n<td>産経（論説委員長、見出しのみ）</td>\n<td>「＜年のはじめに＞能動的に平和をつくる日本へ」</td>\n</tr>\n<tr>\n<td>赤旗（主張）</td>\n<td>5兆円規模だった軍事費が5年で13兆円になると批判。「紛争を戦争にしない外交力」を求めた</td>\n</tr>\n<tr>\n<td>日経（社説）</td>\n<td>消費税減税・成長投資・防衛費の増額で、財政規律と市場の信認が試されると指摘</td>\n</tr>\n<tr>\n<td>毎日（見出しのみ）</td>\n<td>「『平和な世界築くため、対話が大切』 天皇陛下、年頭の感想全文」</td>\n</tr>\n<tr>\n<td>朝日（見出しのみ）</td>\n<td>「『幸多く、希望持って歩める年に』 天皇陛下、新年の感想を公表」</td>\n</tr>\n<tr>\n<td>読売（社説、見出しのみ）</td>\n<td>「複合危機の克服へ決意と知恵」（元日社説の節で紹介）</td>\n</tr>\n<tr>\n<td>NHK・東京</td>\n<td>取得分で確認できず</td>\n</tr>\n<tr>\n<td>中国 Global Times（12/31、見出しのみ）</td>\n<td>「日本の右翼勢力」に軍国主義を復活させる野心があるとする見出し</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>憲法の施行80年は2027年5月3日</li>\n<li><strong>動詞の差</strong>: 朝日は「忘却の年にしてはならない」、産経は平和を「つくる」。</li>\n<li><strong>抑止と外交</strong>: 赤旗は軍事費の増額を批判し、外交力を求めた。</li>\n<li><strong>前回との違い</strong>: 12/30 は憲法審査会の経過、12/31 は国旗損壊罪法。今回は元日付の論説の言葉。</li>\n</ul>\n<h2>後半 国内: 各紙独自ニュース</h2>\n<ul>\n<li><strong>読売</strong>: 郵便料金を10月にも値上げ、はがき120円・封書140円（見出しのみ）</li>\n<li><strong>NHK</strong>: 出産無償化の新たな仕組みが2028年2月に開始、すべての妊婦に現金2万円（冒頭のみ）</li>\n<li><strong>朝日</strong>: 「帰郷できない無念さ思い除夜の鐘つく」ハンセン病療養所の星塚敬愛園（見出しのみ）</li>\n<li><strong>毎日</strong>: 福岡県議会の「非公表」の海外視察4件（見出しのみ）</li>\n<li><strong>日経</strong>: 配偶者ビザの審査に120日、コロナ前の1.7倍（見出しのみ）</li>\n<li><strong>東京</strong>: 都市鉱山、茨城に拠点集積（見出しのみ）</li>\n<li><strong>産経</strong>: 産経抄「命（メェ）運の開ける令和9年に」（見出しのみ）</li>\n<li><strong>赤旗</strong>: 約20年ぶりのストをした結核予防会の労組（ストは2025年3月）</li>\n</ul>\n<h2>まとめ</h2>\n<ul>\n<li>元日からご視聴ありがとうございました。今年もよろしくお願いします</li>\n</ul>\n<h2>参考ソース</h2>\n<ul>\n<li>PBS（国連）: https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961</li>\n<li>France 24（国連）: https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general</li>\n<li>Al Jazeera（国連の非公式投票）: https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general</li>\n<li>TASS（国連、見出しのみ）: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qbm5kUjNaLWF4UWJEemFWVHNxaUdhVW1WZFN2cmwzdGdYRFNHZU05LUQ0XzYxMjFNY1RsaEJ1OEl4eUxRMFhLS1FpclrSAVJBVV95cUxQTWtQbTVKNmE5eTNyYXh4V1puaVpZbGR6enNKWVVTSkxnWm9Fc3lkamg5dDZXdkNJWko0VU1sYkd0LUlubVIzUjhMRmtEa0htUTZn?oc=5</li>\n<li>The Hindu（国連、見出しのみ）: https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2VpRXhxSFFEaGhFUG8yc0p6TTVJbXpFLWFLVEVkMTgzM1B2cFdYT1NndHBiT3JuU3FoTTdWRHhmWjlkYjhCbm15SE9qS2s0WmFZQ1RkLUoxekpJRW5yVjJpYTlMcWJBN215b2FkV0RzLTBZVnc0R2xhNG9SM0RHcW5CVm45cHJqY3dobUtKQUVNQ0h5RzBmYzFBc2swcEp6NDJ0M1duREFwbDlnSXNFaU9n0gG4AUFVX3lxTE1yXzZ2dG1aVFlhWjgyU0ZjUHpXU2JMZzEwSjhaUW9HYm85U2lDYllPMGdlZjVwVEczS0lDQk5yQ0gyY29ORVBGaDM5N0xYX0RsQlpGbXQxN0xPd0VJUHF6bjFWYTNzMHVQX1hISVNrdE9QMjU3SWFnTEZBT3pPbmdCWmFjZ3FxeU92OUdfaUtHMVc4MmZaR2pqa1RVanNUM2FpU2ZuUkNqRlJaaTM0Y1RPV0p6cFZrNHE?oc=5</li>\n<li>NHK（グテーレス氏）: https://news.web.nhk/newsweb/na/nd-20261231de99638</li>\n<li>東京（国連、社説）: https://www.tokyo-np.co.jp/article/538119</li>\n<li>The Guardian（ニジェール、要約のみ）: https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order</li>\n<li>Al Jazeera（ニジェール）: https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border</li>\n<li>News24（AGOA）: https://www.news24.com/business/economy/its-official-sa-has-been-kicked-out-of-agoa-20261231/</li>\n<li>RFI（AGOA、要約のみ）: https://www.rfi.fr/en/africa/20261231-us-ends-preferential-trade-access-for-south-africa-and-rwanda-from-january</li>\n<li>allAfrica（AGOA、ルワンダ）: https://allafrica.com/stories/202612310433.html</li>\n<li>Reuters（AGOA、見出しのみ）: https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWtEcWx4Q0k5XzJDNWM1UWdoZW9FTHh2VDNBd2hzblVIb2lXRWpzQ0M5X3RNWi1nS2RqRzcwUGRMSExqVU1oYjhKLWhzQjBMemF0Qmd3d1VEajhUckJBTGNyYkZGMVhiZzJlVG1Bbm9JVWRGVHplanFKaG0zUWNseVdCUTM0dEphUHhpaklLRHZWeXlOdFZOWXFmTmM0aS1vZjNrMV9icHZUYVFyMTNjLTZ1bzN5QQ?oc=5</li>\n<li>Bloomberg（AGOA、見出しのみ）: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdU0tQWdoamg3aDVYcElZNGUzXzVoQjh3S29pei1rTjRJNHpzc2ozdnRTRWR4aXpIdXV0QUtxX3pIY3lmZDA0eUswek11dmFrYVJSVWNwSGthQXF2M0V0VXM1dFowRm1KakxHQXh1RnJSa1dENTFkbUdWN2VMYWRnZkV3QTUxV3lVNlFHYjhCeFI4VU9YT0hGM2JmTUU3RkM4UVZwXzdxaDJYbFk?oc=5</li>\n<li>NPR（雪崩、要約のみ）: https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir</li>\n<li>BBC（雪崩、要約のみ）: https://www.bbc.co.uk/news/articles/cwlyy8dexke3o</li>\n<li>France 24（雪崩、要約のみ）: https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65</li>\n<li>Xinhua（雪崩、見出しのみ）: https://news.google.com/rss/articles/CBMijAFBVV95cUxNSThOMkJHVmxzaVZVVUtmelNMU1VBeG1xMDc2aUY2TmtHckEwRVhfOEdXRzRsdmdPdDB0RndhTkJrbWlFR3hZd2pnOGdoaUdJRVM4dktTWnNWTkhJbjNMU0hjZmxfc1EtbUk5REwzS2hPcW9CNUxRbTRrS3RGVjJMLWVXUU4wV1pUcFpHVQ?oc=5</li>\n<li>TASS（雪崩、見出しのみ）: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NSVJYX1dqVWtmUTdWLXZZWTBaTkZPeE9XX1VJUE1WQk04RkhyVDVXdFFLSVlqcXg3MHR2RHRtSmh6ajhQQ01rR3NSY3fSAVJBVV95cUxQcnVwcnJtUk54NlVjdm5abm1xNHhISkVpenhoNjZhS3dUeGVZZnY2RGR5eDNtRktLSEFTVTNja2FVdXJfS1pfeU9DalVtYWMxYVln?oc=5</li>\n<li>The Times of India（雪崩、要約のみ）: https://timesofindia.indiatimes.com/india/31-dead-as-december-27-avalanche-buries-gurez-village-along-loc-jk-ladakh-snow-toll-60/articleshow/137209517.cms</li>\n<li>NHK（雪崩）: https://news.web.nhk/newsweb/na/nd-20261231de99786</li>\n<li>日経（総領事、12/29、見出しのみ）: https://news.google.com/rss/articles/CBMibEFVX3lxTE9uQW0zNy02djc0dThTei04U1A2Sy0zZlhZOVNOX3JDYl85d0Q4YVZPSmhJR2QxZGRsTHM4RElEUG1lakU5U0lMOFFYQTMtZHBuaUY5VzkxUkxWTnpyVG1mbkxHODNpVXY2UHpWRg?oc=5</li>\n<li>日経（総領事、12/30、冒頭のみ）: https://www.nikkei.com/article/DGXZQOGM302390Q6A231C2000000/</li>\n<li>中国外務省（12/30 会見）: https://www.fmprc.gov.cn/fyrbt_673021/202612/t20261230_12088687.shtml</li>\n<li>South China Morning Post（総領事、見出しのみ）: https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments</li>\n<li>AFP／France 24（動物カフェ）: https://www.france24.com/en/live-news/20261230-cafes-with-animals-from-otters-to-owls-under-scrutiny-in-japan</li>\n<li>Designboom（温泉）: https://www.designboom.com/architecture/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview/</li>\n<li>France 24（身分証サイト）: https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach</li>\n<li>BBC（ゲームの提訴、要約のみ）: https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go</li>\n<li>Interfax（最低賃金）: https://interfax.com/newsroom/top-stories/120089/</li>\n<li>The Times of India（列車、要約のみ）: https://timesofindia.indiatimes.com/business/india-business/rajdhani-like-speed-at-less-than-half-the-fare-daily-amrit-bharat-to-connect-delhi-howrah/articleshow/137209838.cms</li>\n<li>Buenos Aires Times（市民権）: https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml</li>\n<li>読売（元日社説、見出しのみ）: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2cGwzN3lwMHFhYzVjc3VMU1hDb0oyS1Z4emRCZFNfUEJDbTQ2dG0tVjQxbEU3OTBiQTVrREhVeTBkQmpINkhZU2h3TWRDSkRiRkJVWVBTXzF3TldNUjljMmlGRTFlTEk?oc=5</li>\n<li>毎日（元日社説、見出しのみ）: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwQ25LQVJrYWktUEZMZzA5QkNkWDM0RE1rVFJ1c1lYVk43TEk1M2tNNHhCemZWNl9fTExLLS1MdHdSY1UyVUwzUmFOdkNTaVNqZ2pZME0zWWtRaV9TYm1XX3hzSjk3RnVU?oc=5</li>\n<li>日経（元日社説）: https://www.nikkei.com/article/DGXZQODK241BK0U6A221C2000000/</li>\n<li>赤旗（元日の主張）: https://www.jcp.or.jp/akahata/aik26/2027-01-01/2027010102_01_0.php</li>\n<li>朝日（憲法施行80年、見出しのみ）: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55LWhFLVdLajdCSmh3Wm96ZUllc2pvYVVKd2djWVdaSHc2VW9vX2NoRk5PVS1BZHhJM2g0UEhXb0FhVHhwcnZZcTZ1d1VmVlJtV0NZckpFUjh5ODdYdTlxU3dqNU1PUms?oc=5</li>\n<li>産経（年のはじめに、見出しのみ）: https://news.google.com/rss/articles/CBMidkFVX3lxTE5ScDV4YjM2SlBQbTVjcElLVkhhS3ZWOGJVcGZlRFRFa3g4LVdPUDQ5MzAweW9GOEtMX2FnQi14YlBKSVNGQzg2eWFaM2g3RENnUXFaUHpkVmt0WHA3MnFjekJTaER3VlhKLWpTQkxfamgtZkg1QlE?oc=5</li>\n<li>毎日（能登、見出しのみ）: https://mainichi.jp/articles/20261230/k00/00m/040/142000c</li>\n<li>朝日（能登、見出しのみ）: http://www.asahi.com/articles/ASVDY04CXVDYPQIP00GM.html</li>\n<li>産経（能登、見出しのみ）: https://news.google.com/rss/articles/CBMidkFVX3lxTE5seTVBQWl5d3ludGtmSElhajhkTW43OW1Cc0dvazhmRkNqQUFLeHF4cFRuNktLbENwZlN5Z283MkZTdUxwRllhQmpla3M0cy0zN3NydnBiLXEteDFyd2tjczZiYmtKQWZ5dTNhZHUwMkRkNlB1R1E?oc=5</li>\n<li>赤旗（能登）: https://www.jcp.or.jp/akahata/aik26/2027-01-01/2027010101_02_0.php</li>\n<li>日経（能登、社説）: https://www.nikkei.com/article/DGXZQODK300YC0Q6A231C2000000/</li>\n<li>毎日（年頭の感想、見出しのみ）: https://mainichi.jp/articles/20261231/k00/00m/040/061000c</li>\n<li>朝日（新年の感想、見出しのみ）: http://www.asahi.com/articles/ASVDX2T4VVDXUTIL034M.html</li>\n<li>Global Times（見出しのみ）: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NcUY0ZUxmdlp3bEJFWk9oMVN1MW9FVVh3clo0anZ4LUhSdXFURnVfM0REUEVCWmRKRVptcDliSXJSZUtWVXdFVG1TdmZQVDhOSXVSTEZISmlwSC1PYU5OUnN3?oc=5</li>\n<li>読売（郵便料金、見出しのみ）: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ESVQtWnAyQWVDaGZIbFdBb2Z1enVtOEItUVVpY29pQ1NSNWo3YklzcjBMak1RdU9FaHpxQjhkSkQtckpQTy1kUVBJR3Q1SVRzMW9PUldON3VfdWNQNmlLemVKOGVzQQ?oc=5</li>\n<li>NHK（出産無償化）: https://news.web.nhk/newsweb/na/nd-20261231de99619</li>\n<li>朝日（除夜の鐘、見出しのみ）: http://www.asahi.com/articles/ASVD031XDVD0TLTB00JM.html</li>\n<li>毎日（福岡県議会、見出しのみ）: https://mainichi.jp/articles/20261231/k00/00m/010/099000c</li>\n<li>日経（配偶者ビザ、見出しのみ）: https://news.google.com/rss/articles/CBMibEFVX3lxTE9PMGhKRUR5MmcyY0ZiZ0tIQnNpcV9IS3BOS1VoS182bVlGbU1hb2lJamhKQjk5VnpvN1NYcXhwRUJacmY3MEZzclhKNXphWnlGS2pQNmNYZmh5a2U4eG5UMjVNR0E3dFN0RmFXNA?oc=5</li>\n<li>東京（都市鉱山、見出しのみ）: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Kc1M5dHhzWkVQSXY0czktMlBuZHctWkpFLUNESjAwVXg3Q1hGbWM3OGFVUU5GOEdRY3Y0eU9MSDZvSjZ0ZGV4dC0yNENWSDEyc1lj?oc=5</li>\n<li>産経（産経抄、見出しのみ）: https://news.google.com/rss/articles/CBMidkFVX3lxTE9DdHhjcUZ3Y0RtWUtDNUlQdEZIeVpBZXNocmtFckdPakNGY1ZWdng3UzZxb2d5a1pVc2ZFRGxNWW9XYkpXRXpYSmdqeUluRm5WbjlUNkY1SGVMamowSFFfb2xza0JyMUdPUm44ZlM0djRNNDVfZWc?oc=5</li>\n<li>赤旗（結核予防会労組）: https://www.jcp.or.jp/akahata/aik26/2027-01-01/2027010101_03_0.php</li>\n<li>URL未取得（見出しのみ）: CGTN（国連）、世界新聞網（総領事）、日経（雪崩）</li>\n</ul>",
+        "title": "国連トップが決まらない？暫定事務総長で始まる2027年【7カ国メディア比較 2027/01/01】",
+        "markdownSource": "# 世界と日本のメディア比較 2027年1月1日\n\n## オープニング：2027年1月1日 — 世界と日本のメディア比較\n\n- 2027年1月1日（日本時間）。比較対象は米国・英国・フランス・中国・ロシア・インド・アルゼンチン\n- 取得: 1/1 05:00。海外は7カ国枠 各12件（アルゼンチン枠は6件で、中身は Al Jazeera のため Buenos Aires Times を個別に取得）、国内は8媒体 各12件、海外対日本の照合用は6媒体 各12件と直近5日の見出し検索。掲載の判定は見出し単位で、網羅ではない\n- 前半: 国連の暫定事務総長、ニジェールの退去命令、米国の無関税制度、カシミールの雪崩、日中の総領事人事、動物カフェと温泉、各国固有ニュース\n- 後半: 元日社説、能登半島地震3年、継続特集は憲法施行80年、各紙独自ニュース\n\n## 前半 世界: 国連、暫定の事務総長で新年へ — PBSは「1961年以来」、CGTNは「初の女性」\n\n- キャサリン・ポラード氏（ガイアナ、国連の管理担当の事務次長）。任期は 1/1〜2/28\n- 安保理は夏から11回の非公式投票。5常任理事国すべての支持を得た候補はなし\n- 12月の投票: グリンスパン氏（コスタリカ）賛成10・常任理事国の反対2、ヌセイベ氏（UAE）8・1、グロッシ氏（アルゼンチン）8・3\n\n| 国 | 媒体・見出し |\n|---|---|\n| 米国 | PBS「United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961」 |\n| 英国 | 確認できず |\n| フランス | France 24「Guyana's Catherine Pollard sworn in as caretaker UN secretary-general」 |\n| 中国 | CGTN「Catherine Pollard set to become first woman to lead UN as caretaker secretary-general」（見出しのみ） |\n| ロシア | TASS「Press review: Germany holds anti-Russian course as Pollard becomes first woman to head UN」（見出しのみ） |\n| インド | The Hindu「A caretaker for the United Nations in a time of chaos」（見出しのみ） |\n| アルゼンチン | 確認できず |\n\n| 日本の媒体 | 見出し |\n|---|---|\n| NHK | 「グテーレス事務総長が国連をあとに 正式な後任決まらぬまま」 |\n| 朝日・毎日・産経・読売・日経 | 確認できず |\n| 東京（6媒体の外、12/29 社説） | 「国連総長の不在 存在意義損なう身勝手」 |\n\n- **見出しの軸**: PBS は選べなかった異例さ、CGTN と TASS は初の女性。\n- **期限つき**: 安保理は、ポラード氏を正式な後任の候補と見なさないと明言（PBS）。\n- **日本の主語**: NHK は去るグテーレス氏、東京の社説は常任理事国に、自国優先の姿勢を改めて後任を早く選ぶよう求めた。\n\n## 前半 世界: ニジェール、アラブ系住民に退去命令 — ガーディアンは「違法」の指摘、アルジャジーラは国境の町の声\n\n- 対象はマハミドと呼ばれるアラブ系住民。期限は12月末。内相が4月に追放を発表（The Guardian）\n- 当局はチャド湖周辺の武装勢力とのつながりを主張、マハミド側は否定\n- ナイジェリアは一部の検問所の閉鎖を発表。全面閉鎖ではないと説明\n\n| 国 | 媒体・見出し |\n|---|---|\n| 英国 | The Guardian「Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order」（要約のみ） |\n| カタール（補足） | Al Jazeera: 国境の町の住民の声「Border closure is not the solution」「Our borders have been porous for years」 |\n| 米国・フランス・中国・ロシア・インド・アルゼンチン | 直近の見出しは確認できず |\n\n- 日本6媒体: 直近5日の見出しでは確認できず\n- **命令への評価**: The Guardian は、違法で無国籍の人を生みかねないという人権団体の指摘を入れた。\n- **受け入れる側**: Al Jazeera はナイジェリア側の住民に取材。閉鎖は解決にならないという声と、国境は何年も穴だらけだという声の両方。\n- **暮らしへの影響**: カナンマでは検問所が終日閉まり、食べ物の売り手や食堂が客を失った。\n\n## 前半 世界: 米国の無関税制度から南アフリカとルワンダを除外 — ニュース24は「追い出された」\n\n- 制度は AGOA。1/1 から2か国を除外。ほかの対象国は2028年末まで延長\n- 南アフリカの利用輸出は2025年に約17億ドルで最大。自動車部品・ワイン・かんきつ類\n- 米国は適格要件を満たさないと説明\n\n| 国 | 媒体・見出し |\n|---|---|\n| 米国 | Bloomberg「Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact」（見出しのみ） |\n| 英国 | Reuters「Trump removes South Africa, Rwanda from duty-free trade program」（見出しのみ） |\n| フランス | RFI「US ends preferential trade access for South Africa and Rwanda from January」（要約のみ） |\n| 南アフリカ（補足） | News24（Reuters 配信）「It's official: SA has been kicked out of AGOA」 |\n| 中国・ロシア・インド・アルゼンチン | 確認できず |\n\n- 日本6媒体: 確認できず\n- **主語の差**: Reuters と Bloomberg はトランプ氏、News24 は追い出された南アフリカ。\n- **争点**: 米政権は南アフリカ政府が白人を迫害していると主張し、南アフリカは否定。\n- **ルワンダ**: 米国は10月、武装勢力 M23 の支援の疑いで国防省などを制裁。ルワンダは否定。\n\n## 前半 世界: カシミールの雪崩 — NPRは「65人」、BBCは「31人」\n\n- 12/27、インドが統治するカシミールのグレズ渓谷で雪崩が村を襲った\n\n| 国 | 媒体・見出し |\n|---|---|\n| 米国 | NPR「India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir」（要約のみ） |\n| 英国 | BBC「At least 31 dead and dozens missing after avalanche buries Kashmir village」（要約のみ） |\n| フランス | France 24「Indian Kashmir: Protesters demand evacuation after avalanche kills 65」（要約のみ） |\n| 中国 | Xinhua「Over 65 killed as massive avalanche struck Indian-controlled Kashmir」（見出しのみ） |\n| ロシア | TASS「Avalanche death toll in North India climbs to 28 — authorities」（見出しのみ） |\n| インド | The Times of India「31 dead as December 27 avalanche buries Gurez village along LoC, J&K-Ladakh snow toll 60」（要約のみ） |\n| アルゼンチン | 確認できず |\n\n| 日本の媒体 | 見出し |\n|---|---|\n| NHK | 「カシミール地方のインド直轄地で雪崩 28人死亡60人不明」 |\n| 日経（見出しのみ） | 31人死亡、数十人不明 |\n| 朝日・毎日・産経・読売 | 確認できず |\n\n- **数字の出どころ**: NPR の65人はインドの閣僚の発表、The Times of India の31は村で収容された遺体の数（ほかに25人が不明）。\n- **数える範囲**: The Times of India の60人は、12/26 以降のジャム・カシミールとラダック全体の雪の被害による死者。NHK（12/31 夜）の60人は行方不明の数。\n- **人の動き**: France 24 は、救助を急ぐよう求める住民の抗議を伝えた。\n\n## 前半 世界: 日本が関わる国際ニュース — 大阪と重慶の総領事、日中が互いに承認せず\n\n| 国・地域 | 媒体 | 見出し・内容 |\n|---|---|---|\n| 日本 | 日経（12/29、見出しのみ） | 「中国の大阪総領事承認を留保 日本政府、重慶の後任巡る措置に対抗」 |\n| 香港 | South China Morning Post（見出しのみ） | 「China and Japan locked in stand-off over Osaka, Chongqing consular appointments」 |\n| 米国（中国語紙） | 世界新聞網（見出しのみ） | 「誰先讓步？中國不批准重慶總領事 日本就擋大阪人選上任」 |\n| 中国 | 中国外務省（12/30 会見） | 外交ルートを通じて意思疎通を保っている |\n\n- 前の駐大阪総領事は11月末に離任。重慶の日本総領事は8月から代理\n- **見出しの差**: SCMP は「にらみ合い」、世界新聞網は「どちらが先に譲る？」、日経は日本政府の「対抗」。\n\n## 前半 世界: 海外が見た日本 — AFPは動物カフェに監視の目、デザインブームは温泉の「平等」\n\n| 媒体 | 立場 | 見たもの |\n|---|---|---|\n| AFP（東京発、France 24 掲載） | 記者の取材。環境省、研究者、店主、観光客 | フクロウやカワウソなどの動物カフェ |\n| Designboom（デザイン誌） | 建築家ユヴァル・ゾハル氏のインタビュー | 15年で200か所超の温泉・公衆浴場 |\n\n- **違和感**: 2023年の研究で約140店・約4000匹。国は種類・数・飼い方を把握しておらず、環境省が3月までに調査。カワウソの一部にタイの野生からの違法捕獲の可能性\n- **別の声**: シマリスカフェの店主は「知識は実際の体験でしか得られない」。ドイツの25歳の観光客はカピバラとの体験を評価\n- **良さ**: 「温泉の共同の湯では誰もが平等」。道後温泉は「人々に尽くす建物の、最も真実な表現」\n- **心配**: 銭湯は1964年の約2万3000軒から約2600軒へ（ゾハル氏の推計）。家の風呂と大型施設の両方へ分かれる\n- 日本6媒体: どちらも確認できず\n\n## 前半 世界: 各国固有ニュース\n\n- **フランス（France 24）**: 身分証・旅券の手続きサイトを12/31に予防的に停止、月曜まで。2026年で2度目の情報流出で、4月は約1200万人分と報じられた\n- **英国（BBC、要約のみ）**: 俳優が「Grand Theft Auto 6」の登場人物は自分に似ていると提訴\n- **ロシア（Interfax）**: 最低賃金が 1/1 に月2万7093ルーブルから2万8935ルーブルへ\n- **インド（The Times of India、要約のみ）**: デリー〜ハウラーを19時間余りで結ぶ毎日運行の列車を計画。運賃は特急 Rajdhani のほぼ3分の1\n- **アルゼンチン（Buenos Aires Times）**: 投資による市民権の価格を35万ドルから50万ドルに引き上げ\n- 米国・中国は比較節のみ\n\n## 後半 国内: 元日社説 — 読売は「複合危機」、毎日はAI時代、日経は「自らの殻」、赤旗は「政治は変えられる」\n\n| 媒体 | 見出し |\n|---|---|\n| 読売（見出しのみ） | 「複合危機の克服へ決意と知恵 総合的な国力と強靱性高めたい」 |\n| 毎日（見出しのみ） | 「AI時代の民主社会 人の尊厳守る仕組みこそ」 |\n| 日経 | 「不確実性の世界で 次なる時代へ自らの殻を破ろう」 |\n| 赤旗（主張） | 「2027年の幕開け 政治は変えられる 力を示そう」 |\n| 朝日・産経 | 継続特集で紹介 |\n| 東京 | 元日社説は確認できず |\n| NHK | 社説の枠なし |\n\n- **見出しの言葉**: 読売は国力と強靱性、毎日は人の尊厳、赤旗は「政治は変えられる」。\n- **日経の現状認識**: 1人当たり名目 GDP は G7 最下位。「戦後の日本がよって立つ土台は揺らいでいる」。\n- **具体的な要求**: 赤旗は消費税を一律5%にするよう訴えた。\n\n## 後半 国内: 能登半島地震3年 — 毎日は犠牲者770人、朝日は復興住宅の完成5%\n\n| 媒体 | 見出し |\n|---|---|\n| 毎日（見出しのみ） | 「能登半島地震3年 犠牲者770人、石川では仮設住宅に1.2万人」 |\n| 朝日（見出しのみ） | 「仮設に1万3千人、復興住宅は完成5%で入居長期化へ 能登地震3年」 |\n| 産経（見出しのみ） | 「能登半島地震から元日で3年、追悼式で犠牲者に黙禱 二重被災の爪痕深く」 |\n| 赤旗 | 「能登半島地震きょう3年」 |\n| 日経（12/30 社説） | 「半島の復興支援は息長く」 |\n| NHK・東京・読売 | 取得分で確認できず |\n\n- 犠牲者770人のうち、災害関連死は542人（日経）\n- **数字の差**: 仮設住宅の人数は毎日1.2万人、朝日1万3千人、日経は1万人超。\n- **人の声**: 赤旗は、101歳の母と仮設で暮らす77歳の女性「母が歩けるうちに必ず再建させたい」、65歳の女性「復活した朝市通りに店を出すことが最大の望みです」。\n- **次の備え**: 日経は、南海トラフの地震に備える伊豆半島などにも能登の経験を生かすよう求めた。和倉温泉は半数ほどの旅館・ホテルが再開。\n\n## 後半 国内: 継続特集 — 憲法施行80年の年、朝日は「歴史の鏡」、産経は「能動的に平和をつくる」\n\n| 媒体 | 見出し・内容 |\n|---|---|\n| 朝日（社説、見出しのみ） | 「憲法施行80年、歴史の鏡磨いて 忘却の年にしてはならない」 |\n| 産経（論説委員長、見出しのみ） | 「＜年のはじめに＞能動的に平和をつくる日本へ」 |\n| 赤旗（主張） | 5兆円規模だった軍事費が5年で13兆円になると批判。「紛争を戦争にしない外交力」を求めた |\n| 日経（社説） | 消費税減税・成長投資・防衛費の増額で、財政規律と市場の信認が試されると指摘 |\n| 毎日（見出しのみ） | 「『平和な世界築くため、対話が大切』 天皇陛下、年頭の感想全文」 |\n| 朝日（見出しのみ） | 「『幸多く、希望持って歩める年に』 天皇陛下、新年の感想を公表」 |\n| 読売（社説、見出しのみ） | 「複合危機の克服へ決意と知恵」（元日社説の節で紹介） |\n| NHK・東京 | 取得分で確認できず |\n| 中国 Global Times（12/31、見出しのみ） | 「日本の右翼勢力」に軍国主義を復活させる野心があるとする見出し |\n\n- 憲法の施行80年は2027年5月3日\n- **動詞の差**: 朝日は「忘却の年にしてはならない」、産経は平和を「つくる」。\n- **抑止と外交**: 赤旗は軍事費の増額を批判し、外交力を求めた。\n- **前回との違い**: 12/30 は憲法審査会の経過、12/31 は国旗損壊罪法。今回は元日付の論説の言葉。\n\n## 後半 国内: 各紙独自ニュース\n\n- **読売**: 郵便料金を10月にも値上げ、はがき120円・封書140円（見出しのみ）\n- **NHK**: 出産無償化の新たな仕組みが2028年2月に開始、すべての妊婦に現金2万円（冒頭のみ）\n- **朝日**: 「帰郷できない無念さ思い除夜の鐘つく」ハンセン病療養所の星塚敬愛園（見出しのみ）\n- **毎日**: 福岡県議会の「非公表」の海外視察4件（見出しのみ）\n- **日経**: 配偶者ビザの審査に120日、コロナ前の1.7倍（見出しのみ）\n- **東京**: 都市鉱山、茨城に拠点集積（見出しのみ）\n- **産経**: 産経抄「命（メェ）運の開ける令和9年に」（見出しのみ）\n- **赤旗**: 約20年ぶりのストをした結核予防会の労組（ストは2025年3月）\n\n## まとめ\n\n- 元日からご視聴ありがとうございました。今年もよろしくお願いします\n\n## 参考ソース\n\n- PBS（国連）: https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961\n- France 24（国連）: https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general\n- Al Jazeera（国連の非公式投票）: https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general\n- TASS（国連、見出しのみ）: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qbm5kUjNaLWF4UWJEemFWVHNxaUdhVW1WZFN2cmwzdGdYRFNHZU05LUQ0XzYxMjFNY1RsaEJ1OEl4eUxRMFhLS1FpclrSAVJBVV95cUxQTWtQbTVKNmE5eTNyYXh4V1puaVpZbGR6enNKWVVTSkxnWm9Fc3lkamg5dDZXdkNJWko0VU1sYkd0LUlubVIzUjhMRmtEa0htUTZn?oc=5\n- The Hindu（国連、見出しのみ）: https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2VpRXhxSFFEaGhFUG8yc0p6TTVJbXpFLWFLVEVkMTgzM1B2cFdYT1NndHBiT3JuU3FoTTdWRHhmWjlkYjhCbm15SE9qS2s0WmFZQ1RkLUoxekpJRW5yVjJpYTlMcWJBN215b2FkV0RzLTBZVnc0R2xhNG9SM0RHcW5CVm45cHJqY3dobUtKQUVNQ0h5RzBmYzFBc2swcEp6NDJ0M1duREFwbDlnSXNFaU9n0gG4AUFVX3lxTE1yXzZ2dG1aVFlhWjgyU0ZjUHpXU2JMZzEwSjhaUW9HYm85U2lDYllPMGdlZjVwVEczS0lDQk5yQ0gyY29ORVBGaDM5N0xYX0RsQlpGbXQxN0xPd0VJUHF6bjFWYTNzMHVQX1hISVNrdE9QMjU3SWFnTEZBT3pPbmdCWmFjZ3FxeU92OUdfaUtHMVc4MmZaR2pqa1RVanNUM2FpU2ZuUkNqRlJaaTM0Y1RPV0p6cFZrNHE?oc=5\n- NHK（グテーレス氏）: https://news.web.nhk/newsweb/na/nd-20261231de99638\n- 東京（国連、社説）: https://www.tokyo-np.co.jp/article/538119\n- The Guardian（ニジェール、要約のみ）: https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order\n- Al Jazeera（ニジェール）: https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border\n- News24（AGOA）: https://www.news24.com/business/economy/its-official-sa-has-been-kicked-out-of-agoa-20261231/\n- RFI（AGOA、要約のみ）: https://www.rfi.fr/en/africa/20261231-us-ends-preferential-trade-access-for-south-africa-and-rwanda-from-january\n- allAfrica（AGOA、ルワンダ）: https://allafrica.com/stories/202612310433.html\n- Reuters（AGOA、見出しのみ）: https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWtEcWx4Q0k5XzJDNWM1UWdoZW9FTHh2VDNBd2hzblVIb2lXRWpzQ0M5X3RNWi1nS2RqRzcwUGRMSExqVU1oYjhKLWhzQjBMemF0Qmd3d1VEajhUckJBTGNyYkZGMVhiZzJlVG1Bbm9JVWRGVHplanFKaG0zUWNseVdCUTM0dEphUHhpaklLRHZWeXlOdFZOWXFmTmM0aS1vZjNrMV9icHZUYVFyMTNjLTZ1bzN5QQ?oc=5\n- Bloomberg（AGOA、見出しのみ）: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdU0tQWdoamg3aDVYcElZNGUzXzVoQjh3S29pei1rTjRJNHpzc2ozdnRTRWR4aXpIdXV0QUtxX3pIY3lmZDA0eUswek11dmFrYVJSVWNwSGthQXF2M0V0VXM1dFowRm1KakxHQXh1RnJSa1dENTFkbUdWN2VMYWRnZkV3QTUxV3lVNlFHYjhCeFI4VU9YT0hGM2JmTUU3RkM4UVZwXzdxaDJYbFk?oc=5\n- NPR（雪崩、要約のみ）: https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir\n- BBC（雪崩、要約のみ）: https://www.bbc.co.uk/news/articles/cwlyy8dexke3o\n- France 24（雪崩、要約のみ）: https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65\n- Xinhua（雪崩、見出しのみ）: https://news.google.com/rss/articles/CBMijAFBVV95cUxNSThOMkJHVmxzaVZVVUtmelNMU1VBeG1xMDc2aUY2TmtHckEwRVhfOEdXRzRsdmdPdDB0RndhTkJrbWlFR3hZd2pnOGdoaUdJRVM4dktTWnNWTkhJbjNMU0hjZmxfc1EtbUk5REwzS2hPcW9CNUxRbTRrS3RGVjJMLWVXUU4wV1pUcFpHVQ?oc=5\n- TASS（雪崩、見出しのみ）: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NSVJYX1dqVWtmUTdWLXZZWTBaTkZPeE9XX1VJUE1WQk04RkhyVDVXdFFLSVlqcXg3MHR2RHRtSmh6ajhQQ01rR3NSY3fSAVJBVV95cUxQcnVwcnJtUk54NlVjdm5abm1xNHhISkVpenhoNjZhS3dUeGVZZnY2RGR5eDNtRktLSEFTVTNja2FVdXJfS1pfeU9DalVtYWMxYVln?oc=5\n- The Times of India（雪崩、要約のみ）: https://timesofindia.indiatimes.com/india/31-dead-as-december-27-avalanche-buries-gurez-village-along-loc-jk-ladakh-snow-toll-60/articleshow/137209517.cms\n- NHK（雪崩）: https://news.web.nhk/newsweb/na/nd-20261231de99786\n- 日経（総領事、12/29、見出しのみ）: https://news.google.com/rss/articles/CBMibEFVX3lxTE9uQW0zNy02djc0dThTei04U1A2Sy0zZlhZOVNOX3JDYl85d0Q4YVZPSmhJR2QxZGRsTHM4RElEUG1lakU5U0lMOFFYQTMtZHBuaUY5VzkxUkxWTnpyVG1mbkxHODNpVXY2UHpWRg?oc=5\n- 日経（総領事、12/30、冒頭のみ）: https://www.nikkei.com/article/DGXZQOGM302390Q6A231C2000000/\n- 中国外務省（12/30 会見）: https://www.fmprc.gov.cn/fyrbt_673021/202612/t20261230_12088687.shtml\n- South China Morning Post（総領事、見出しのみ）: https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments\n- AFP／France 24（動物カフェ）: https://www.france24.com/en/live-news/20261230-cafes-with-animals-from-otters-to-owls-under-scrutiny-in-japan\n- Designboom（温泉）: https://www.designboom.com/architecture/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview/\n- France 24（身分証サイト）: https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach\n- BBC（ゲームの提訴、要約のみ）: https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go\n- Interfax（最低賃金）: https://interfax.com/newsroom/top-stories/120089/\n- The Times of India（列車、要約のみ）: https://timesofindia.indiatimes.com/business/india-business/rajdhani-like-speed-at-less-than-half-the-fare-daily-amrit-bharat-to-connect-delhi-howrah/articleshow/137209838.cms\n- Buenos Aires Times（市民権）: https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml\n- 読売（元日社説、見出しのみ）: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2cGwzN3lwMHFhYzVjc3VMU1hDb0oyS1Z4emRCZFNfUEJDbTQ2dG0tVjQxbEU3OTBiQTVrREhVeTBkQmpINkhZU2h3TWRDSkRiRkJVWVBTXzF3TldNUjljMmlGRTFlTEk?oc=5\n- 毎日（元日社説、見出しのみ）: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwQ25LQVJrYWktUEZMZzA5QkNkWDM0RE1rVFJ1c1lYVk43TEk1M2tNNHhCemZWNl9fTExLLS1MdHdSY1UyVUwzUmFOdkNTaVNqZ2pZME0zWWtRaV9TYm1XX3hzSjk3RnVU?oc=5\n- 日経（元日社説）: https://www.nikkei.com/article/DGXZQODK241BK0U6A221C2000000/\n- 赤旗（元日の主張）: https://www.jcp.or.jp/akahata/aik26/2027-01-01/2027010102_01_0.php\n- 朝日（憲法施行80年、見出しのみ）: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55LWhFLVdLajdCSmh3Wm96ZUllc2pvYVVKd2djWVdaSHc2VW9vX2NoRk5PVS1BZHhJM2g0UEhXb0FhVHhwcnZZcTZ1d1VmVlJtV0NZckpFUjh5ODdYdTlxU3dqNU1PUms?oc=5\n- 産経（年のはじめに、見出しのみ）: https://news.google.com/rss/articles/CBMidkFVX3lxTE5ScDV4YjM2SlBQbTVjcElLVkhhS3ZWOGJVcGZlRFRFa3g4LVdPUDQ5MzAweW9GOEtMX2FnQi14YlBKSVNGQzg2eWFaM2g3RENnUXFaUHpkVmt0WHA3MnFjekJTaER3VlhKLWpTQkxfamgtZkg1QlE?oc=5\n- 毎日（能登、見出しのみ）: https://mainichi.jp/articles/20261230/k00/00m/040/142000c\n- 朝日（能登、見出しのみ）: http://www.asahi.com/articles/ASVDY04CXVDYPQIP00GM.html\n- 産経（能登、見出しのみ）: https://news.google.com/rss/articles/CBMidkFVX3lxTE5seTVBQWl5d3ludGtmSElhajhkTW43OW1Cc0dvazhmRkNqQUFLeHF4cFRuNktLbENwZlN5Z283MkZTdUxwRllhQmpla3M0cy0zN3NydnBiLXEteDFyd2tjczZiYmtKQWZ5dTNhZHUwMkRkNlB1R1E?oc=5\n- 赤旗（能登）: https://www.jcp.or.jp/akahata/aik26/2027-01-01/2027010101_02_0.php\n- 日経（能登、社説）: https://www.nikkei.com/article/DGXZQODK300YC0Q6A231C2000000/\n- 毎日（年頭の感想、見出しのみ）: https://mainichi.jp/articles/20261231/k00/00m/040/061000c\n- 朝日（新年の感想、見出しのみ）: http://www.asahi.com/articles/ASVDX2T4VVDXUTIL034M.html\n- Global Times（見出しのみ）: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NcUY0ZUxmdlp3bEJFWk9oMVN1MW9FVVh3clo0anZ4LUhSdXFURnVfM0REUEVCWmRKRVptcDliSXJSZUtWVXdFVG1TdmZQVDhOSXVSTEZISmlwSC1PYU5OUnN3?oc=5\n- 読売（郵便料金、見出しのみ）: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ESVQtWnAyQWVDaGZIbFdBb2Z1enVtOEItUVVpY29pQ1NSNWo3YklzcjBMak1RdU9FaHpxQjhkSkQtckpQTy1kUVBJR3Q1SVRzMW9PUldON3VfdWNQNmlLemVKOGVzQQ?oc=5\n- NHK（出産無償化）: https://news.web.nhk/newsweb/na/nd-20261231de99619\n- 朝日（除夜の鐘、見出しのみ）: http://www.asahi.com/articles/ASVD031XDVD0TLTB00JM.html\n- 毎日（福岡県議会、見出しのみ）: https://mainichi.jp/articles/20261231/k00/00m/010/099000c\n- 日経（配偶者ビザ、見出しのみ）: https://news.google.com/rss/articles/CBMibEFVX3lxTE9PMGhKRUR5MmcyY0ZiZ0tIQnNpcV9IS3BOS1VoS182bVlGbU1hb2lJamhKQjk5VnpvN1NYcXhwRUJacmY3MEZzclhKNXphWnlGS2pQNmNYZmh5a2U4eG5UMjVNR0E3dFN0RmFXNA?oc=5\n- 東京（都市鉱山、見出しのみ）: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Kc1M5dHhzWkVQSXY0czktMlBuZHctWkpFLUNESjAwVXg3Q1hGbWM3OGFVUU5GOEdRY3Y0eU9MSDZvSjZ0ZGV4dC0yNENWSDEyc1lj?oc=5\n- 産経（産経抄、見出しのみ）: https://news.google.com/rss/articles/CBMidkFVX3lxTE9DdHhjcUZ3Y0RtWUtDNUlQdEZIeVpBZXNocmtFckdPakNGY1ZWdng3UzZxb2d5a1pVc2ZFRGxNWW9XYkpXRXpYSmdqeUluRm5WbjlUNkY1SGVMamowSFFfb2xza0JyMUdPUm44ZlM0djRNNDVfZWc?oc=5\n- 赤旗（結核予防会労組）: https://www.jcp.or.jp/akahata/aik26/2027-01-01/2027010101_03_0.php\n- URL未取得（見出しのみ）: CGTN（国連）、世界新聞網（総領事）、日経（雪崩）\n",
+        "timeline": {
+          "version": 1,
+          "source": "tts_voicevox",
+          "fps": 30,
+          "totalFrames": 25098,
+          "audioDurationSec": 836.595333,
+          "cues": [
+            {
+              "speaker": "A",
+              "text": "2027年1月1日、あけましておめでとうなのだ。「世界と日本のメディア比較」、国連のトップが正式に決まらないまま始まった新年なのだ。",
+              "section": "オープニング：2027年1月1日 — 世界と日本のメディア比較",
+              "startFrame": 18,
+              "endFrame": 375
+            },
+            {
+              "speaker": "B",
+              "text": "なぜ決まらず、誰が代わりを務めるのか。ニジェールを追われるアラブ系住民、日中の総領事人事、動物カフェへの視線も取り上げるわ。",
+              "section": "オープニング：2027年1月1日 — 世界と日本のメディア比較",
+              "startFrame": 383,
+              "endFrame": 683
+            },
+            {
+              "speaker": "A",
+              "text": "後半は、各紙の元日社説と、きょうで3年の能登半島地震なのだ。",
+              "section": "オープニング：2027年1月1日 — 世界と日本のメディア比較",
+              "startFrame": 691,
+              "endFrame": 875
+            },
+            {
+              "speaker": "B",
+              "text": "きょうから国連を率いるのは、ガイアナ出身のキャサリン・ポラード氏よ。任期は2月28日までの2か月、肩書きは暫定の事務総長なの。",
+              "section": "前半 世界: 国連、暫定の事務総長で新年へ — PBSは「1961年以来」、CGTNは「初の女性」",
+              "startFrame": 893,
+              "endFrame": 1214
+            },
+            {
+              "speaker": "A",
+              "text": "安全保障理事会が、後任を1人に絞れなかったのだ。夏から11回も非公式の投票をして、5つの常任理事国すべての支持を得た候補はいなかったのだ。",
+              "section": "前半 世界: 国連、暫定の事務総長で新年へ — PBSは「1961年以来」、CGTNは「初の女性」",
+              "startFrame": 1221,
+              "endFrame": 1609
+            },
+            {
+              "speaker": "B",
+              "text": "先頭はコスタリカのグリンスパン氏。12月の投票で賛成は10票あったけれど、常任理事国のうち2か国が反対したわ。",
+              "section": "前半 世界: 国連、暫定の事務総長で新年へ — PBSは「1961年以来」、CGTNは「初の女性」",
+              "startFrame": 1617,
+              "endFrame": 1889
+            },
+            {
+              "speaker": "A",
+              "text": "15か国中10か国が賛成でも決まらないのだ。この異例の人事、見出しは何を前に出したのだ？",
+              "section": "前半 世界: 国連、暫定の事務総長で新年へ — PBSは「1961年以来」、CGTNは「初の女性」",
+              "startFrame": 1896,
+              "endFrame": 2142
+            },
+            {
+              "speaker": "B",
+              "text": "アメリカのPBSは「1961年以来初めて選べず」。当時は現職の事務総長が飛行機の墜落で亡くなり、ソ連が後任の合意を遅らせたの。",
+              "section": "前半 世界: 国連、暫定の事務総長で新年へ — PBSは「1961年以来」、CGTNは「初の女性」",
+              "startFrame": 2149,
+              "endFrame": 2499
+            },
+            {
+              "speaker": "A",
+              "text": "中国のCGTNとロシアのタス通信は、国連を率いる初の女性という点なのだ。インドのザ・ヒンドゥーは「混沌の時代の暫定役」としたのだ。",
+              "section": "前半 世界: 国連、暫定の事務総長で新年へ — PBSは「1961年以来」、CGTNは「初の女性」",
+              "startFrame": 2506,
+              "endFrame": 2896
+            },
+            {
+              "speaker": "B",
+              "text": "ただ、安保理はポラード氏を正式な後任の候補とは見なさないと明言しているわ。女性が初めてトップに立っても、2か月の期限つきなのよ。",
+              "section": "前半 世界: 国連、暫定の事務総長で新年へ — PBSは「1961年以来」、CGTNは「初の女性」",
+              "startFrame": 2903,
+              "endFrame": 3200
+            },
+            {
+              "speaker": "A",
+              "text": "本人は会計の専門家で、国連の予算を見てきた人なのだ。「次の事務総長に、きちんと機能する組織を引き継ぐ」ことが目標だと話しているのだ。",
+              "section": "前半 世界: 国連、暫定の事務総長で新年へ — PBSは「1961年以来」、CGTNは「初の女性」",
+              "startFrame": 3208,
+              "endFrame": 3576
+            },
+            {
+              "speaker": "B",
+              "text": "その国連は、アメリカの予算削減で苦しいとフランス24は伝えたわ。",
+              "section": "前半 世界: 国連、暫定の事務総長で新年へ — PBSは「1961年以来」、CGTNは「初の女性」",
+              "startFrame": 3584,
+              "endFrame": 3746
+            },
+            {
+              "speaker": "A",
+              "text": "NHKの見出しは、国連を去るグテーレス氏が主役なのだ。東京新聞の社説は「存在意義損なう身勝手」という見出しで、常任理事国に自国優先の姿勢を改めるよう求めたのだ。",
+              "section": "前半 世界: 国連、暫定の事務総長で新年へ — PBSは「1961年以来」、CGTNは「初の女性」",
+              "startFrame": 3753,
+              "endFrame": 4223
+            },
+            {
+              "speaker": "A",
+              "text": "西アフリカのニジェールで、マハミドと呼ばれるアラブ系の人たちが、12月末までに国を出るよう命じられたのだ。",
+              "section": "前半 世界: ニジェール、アラブ系住民に退去命令 — ガーディアンは「違法」の指摘、アルジャジーラは国境の町の声",
+              "startFrame": 4241,
+              "endFrame": 4507
+            },
+            {
+              "speaker": "B",
+              "text": "内務大臣が追放を発表したのは4月よ。チャド湖周辺の武装勢力を支える人がいると主張し、マハミドの側は否定しているわ。",
+              "section": "前半 世界: ニジェール、アラブ系住民に退去命令 — ガーディアンは「違法」の指摘、アルジャジーラは国境の町の声",
+              "startFrame": 4515,
+              "endFrame": 4801
+            },
+            {
+              "speaker": "A",
+              "text": "イギリスのガーディアンは、数万人が逃れたと見出しで伝えたのだ。命令は違法で、国籍のない人を生みかねないという、人権団体の指摘も入れたのだ。",
+              "section": "前半 世界: ニジェール、アラブ系住民に退去命令 — ガーディアンは「違法」の指摘、アルジャジーラは国境の町の声",
+              "startFrame": 4809,
+              "endFrame": 5175
+            },
+            {
+              "speaker": "B",
+              "text": "アルジャジーラが声を集めたのは、隣のナイジェリア側よ。政府は一部の検問所を閉じると発表したけれど、全面閉鎖ではないと説明しているわ。",
+              "section": "前半 世界: ニジェール、アラブ系住民に退去命令 — ガーディアンは「違法」の指摘、アルジャジーラは国境の町の声",
+              "startFrame": 5183,
+              "endFrame": 5503
+            },
+            {
+              "speaker": "A",
+              "text": "国境の町の52歳の住民は「国境を閉じても解決にならない」と話すのだ。ニジェール側の親戚への影響を訴える人もいるのだ。",
+              "section": "前半 世界: ニジェール、アラブ系住民に退去命令 — ガーディアンは「違法」の指摘、アルジャジーラは国境の町の声",
+              "startFrame": 5510,
+              "endFrame": 5854
+            },
+            {
+              "speaker": "B",
+              "text": "カナンマでは検問所が終日閉まり、食べ物の売り手や食堂が客を失ったの。一方で「国境は何年も穴だらけだ」と話す人もいるわ。",
+              "section": "前半 世界: ニジェール、アラブ系住民に退去命令 — ガーディアンは「違法」の指摘、アルジャジーラは国境の町の声",
+              "startFrame": 5861,
+              "endFrame": 6175
+            },
+            {
+              "speaker": "A",
+              "text": "日本の6媒体では、ここ5日の見出しに見当たらなかったのだ。",
+              "section": "前半 世界: ニジェール、アラブ系住民に退去命令 — ガーディアンは「違法」の指摘、アルジャジーラは国境の町の声",
+              "startFrame": 6182,
+              "endFrame": 6334
+            },
+            {
+              "speaker": "B",
+              "text": "アメリカには、アフリカの国々が関税なしで輸出できる制度があるわ。きょうから、南アフリカとルワンダが外れたの。",
+              "section": "前半 世界: 米国の無関税制度から南アフリカとルワンダを除外 — ニュース24は「追い出された」",
+              "startFrame": 6352,
+              "endFrame": 6596
+            },
+            {
+              "speaker": "A",
+              "text": "南アフリカは、この制度の最大の利用国なのだ。2025年は17億ドル分を輸出し、自動車部品やワイン、かんきつ類が中心だったのだ。",
+              "section": "前半 世界: 米国の無関税制度から南アフリカとルワンダを除外 — ニュース24は「追い出された」",
+              "startFrame": 6603,
+              "endFrame": 6985
+            },
+            {
+              "speaker": "B",
+              "text": "ロイターとブルームバーグの見出しは、トランプ氏が主語よ。南アフリカのニュース24は、ロイターの配信記事に「正式決定、南アは追い出された」と付けたわ。",
+              "section": "前半 世界: 米国の無関税制度から南アフリカとルワンダを除外 — ニュース24は「追い出された」",
+              "startFrame": 6992,
+              "endFrame": 7349
+            },
+            {
+              "speaker": "A",
+              "text": "追い出された側の言葉なのだ。フランスのRFIは、南アフリカ政府が乗り切れると自信を見せていると伝えたのだ。",
+              "section": "前半 世界: 米国の無関税制度から南アフリカとルワンダを除外 — ニュース24は「追い出された」",
+              "startFrame": 7356,
+              "endFrame": 7638
+            },
+            {
+              "speaker": "B",
+              "text": "アメリカは、2か国が条件を満たしていないと言うの。南アフリカ政府が白人を迫害しているとも主張し、南アフリカは否定しているわ。",
+              "section": "前半 世界: 米国の無関税制度から南アフリカとルワンダを除外 — ニュース24は「追い出された」",
+              "startFrame": 7645,
+              "endFrame": 7940
+            },
+            {
+              "speaker": "A",
+              "text": "ルワンダは10月に、隣国の武装勢力M23を支援した疑いで、国防省などが制裁を受けたのだ。ルワンダは否定しているのだ。",
+              "section": "前半 世界: 米国の無関税制度から南アフリカとルワンダを除外 — ニュース24は「追い出された」",
+              "startFrame": 7948,
+              "endFrame": 8289
+            },
+            {
+              "speaker": "B",
+              "text": "貿易の優遇に、国内政治や紛争をめぐる対立が重なっているのね。両国の貿易省は、ロイターの取材にすぐには答えなかったわ。",
+              "section": "前半 世界: 米国の無関税制度から南アフリカとルワンダを除外 — ニュース24は「追い出された」",
+              "startFrame": 8297,
+              "endFrame": 8595
+            },
+            {
+              "speaker": "A",
+              "text": "ほかの対象国は、2028年末まで延長なのだ。日本の6媒体では確認できなかったのだ。",
+              "section": "前半 世界: 米国の無関税制度から南アフリカとルワンダを除外 — ニュース24は「追い出された」",
+              "startFrame": 8602,
+              "endFrame": 8859
+            },
+            {
+              "speaker": "B",
+              "text": "インドが統治するカシミールで27日、雪崩が村をのみ込んだわ。同じ31日の報道でも、亡くなった人の数が倍以上違うの。",
+              "section": "前半 世界: カシミールの雪崩 — NPRは「65人」、BBCは「31人」",
+              "startFrame": 8877,
+              "endFrame": 9174
+            },
+            {
+              "speaker": "A",
+              "text": "アメリカのNPRは「少なくとも65人」で、インドの閣僚の発表なのだ。イギリスのBBCは「少なくとも31人」で、ほかに数十人が不明なのだ。",
+              "section": "前半 世界: カシミールの雪崩 — NPRは「65人」、BBCは「31人」",
+              "startFrame": 9182,
+              "endFrame": 9643
+            },
+            {
+              "speaker": "B",
+              "text": "インドのタイムズ・オブ・インディアを読むと、31は村で収容された遺体の数で、25人がまだ不明なの。60人という数字もあって、こちらは26日以降の雪の被害を、ラダックまで含めて数えた死者よ。",
+              "section": "前半 世界: カシミールの雪崩 — NPRは「65人」、BBCは「31人」",
+              "startFrame": 9650,
+              "endFrame": 10145
+            },
+            {
+              "speaker": "A",
+              "text": "31日夜のNHKは死者28人で、60人は行方不明の数なのだ。フランス24は、救助を急ぐよう求める住民の抗議を伝えたのだ。まだ雪の下に人がいるおそれがあるのだ。",
+              "section": "前半 世界: カシミールの雪崩 — NPRは「65人」、BBCは「31人」",
+              "startFrame": 10152,
+              "endFrame": 10650
+            },
+            {
+              "speaker": "B",
+              "text": "大阪の中国総領事が11月末に離任したあと、日本政府は後任の承認を留保しているわ。日経が29日に報じたの。",
+              "section": "前半 世界: 日本が関わる国際ニュース — 大阪と重慶の総領事、日中が互いに承認せず",
+              "startFrame": 10668,
+              "endFrame": 10961
+            },
+            {
+              "speaker": "A",
+              "text": "重慶の日本総領事を、中国が承認していないことへの対抗だというのだ。重慶は8月から代理が務めているのだ。",
+              "section": "前半 世界: 日本が関わる国際ニュース — 大阪と重慶の総領事、日中が互いに承認せず",
+              "startFrame": 10969,
+              "endFrame": 11269
+            },
+            {
+              "speaker": "B",
+              "text": "香港のサウスチャイナ・モーニング・ポストの見出しは「にらみ合い」。アメリカの中国語紙、世界新聞網は「どちらが先に譲る？」と問いかけたわ。",
+              "section": "前半 世界: 日本が関わる国際ニュース — 大阪と重慶の総領事、日中が互いに承認せず",
+              "startFrame": 11277,
+              "endFrame": 11604
+            },
+            {
+              "speaker": "A",
+              "text": "中国外務省の報道官は30日、外交ルートで意思疎通を保っていると答えたのだ。総領事館は、旅先で困ったときに頼る窓口でもあるのだ。",
+              "section": "前半 世界: 日本が関わる国際ニュース — 大阪と重慶の総領事、日中が互いに承認せず",
+              "startFrame": 11611,
+              "endFrame": 11990
+            },
+            {
+              "speaker": "A",
+              "text": "AFPが東京から伝えたのは、フクロウやカワウソと触れ合えるカフェなのだ。2023年の研究では、およそ140店に4000匹近くいたのだ。",
+              "section": "前半 世界: 海外が見た日本 — AFPは動物カフェに監視の目、デザインブームは温泉の「平等」",
+              "startFrame": 12008,
+              "endFrame": 12381
+            },
+            {
+              "speaker": "B",
+              "text": "国は、動物の種類も数も飼い方も把握しておらず、環境省が3月までに調べるの。鎖で止まり木につながれたフクロウも、研究者が記録しているのよ。",
+              "section": "前半 世界: 海外が見た日本 — AFPは動物カフェに監視の目、デザインブームは温泉の「平等」",
+              "startFrame": 12389,
+              "endFrame": 12729
+            },
+            {
+              "speaker": "A",
+              "text": "カワウソの一部は、タイの野生から違法に捕られた可能性があるのだ。香港大学の研究者は、規制が足りないと指摘したのだ。",
+              "section": "前半 世界: 海外が見た日本 — AFPは動物カフェに監視の目、デザインブームは温泉の「平等」",
+              "startFrame": 12737,
+              "endFrame": 13044
+            },
+            {
+              "speaker": "B",
+              "text": "東京のシマリスカフェの店主は「知識は実際の体験でしか得られない」と話すわ。ドイツから来た25歳の観光客も、カピバラとの体験を喜んでいたの。",
+              "section": "前半 世界: 海外が見た日本 — AFPは動物カフェに監視の目、デザインブームは温泉の「平等」",
+              "startFrame": 13052,
+              "endFrame": 13392
+            },
+            {
+              "speaker": "A",
+              "text": "可愛いと思って入る店の裏側なのだ。もう一つは温泉で、建築家のユヴァル・ゾハル氏が、15年で200か所を超える温泉や公衆浴場を記録したのだ。",
+              "section": "前半 世界: 海外が見た日本 — AFPは動物カフェに監視の目、デザインブームは温泉の「平等」",
+              "startFrame": 13400,
+              "endFrame": 13792
+            },
+            {
+              "speaker": "B",
+              "text": "デザイン誌のデザインブームに、「温泉の共同の湯では誰もが平等」と語ったわ。道後温泉は「人々に尽くす建物の、最も真実な表現」だそうよ。",
+              "section": "前半 世界: 海外が見た日本 — AFPは動物カフェに監視の目、デザインブームは温泉の「平等」",
+              "startFrame": 13799,
+              "endFrame": 14150
+            },
+            {
+              "speaker": "A",
+              "text": "ただ、銭湯は1964年の約2万3000軒から、約2600軒に減ったという本人の推計なのだ。家の風呂と大型施設に分かれていくと心配しているのだ。",
+              "section": "前半 世界: 海外が見た日本 — AFPは動物カフェに監視の目、デザインブームは温泉の「平等」",
+              "startFrame": 14158,
+              "endFrame": 14590
+            },
+            {
+              "speaker": "B",
+              "text": "フランス24は、身分証や旅券の手続きサイトが31日に止まったと伝えたわ。個人情報の流出を受けた予防の措置で、月曜まで続くの。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 14608,
+              "endFrame": 14935
+            },
+            {
+              "speaker": "A",
+              "text": "2026年だけで2度目の流出なのだ。4月にはおよそ1200万人分が盗まれたと報じられたのだ。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 14943,
+              "endFrame": 15198
+            },
+            {
+              "speaker": "B",
+              "text": "イギリスのBBCは、ゲーム「グランド・セフト・オート6」の登場人物が自分に似ていると、俳優が訴えた話よ。ロシアのインタファクス通信は、最低賃金がきょうから月2万8935ルーブルに上がるという話ね。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 15205,
+              "endFrame": 15739
+            },
+            {
+              "speaker": "A",
+              "text": "インドのタイムズ・オブ・インディアは、デリーとハウラーを19時間あまりで結ぶ、毎日運行の列車の計画なのだ。運賃は特急ラージダーニーのほぼ3分の1なのだ。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 15747,
+              "endFrame": 16177
+            },
+            {
+              "speaker": "B",
+              "text": "ブエノスアイレス・タイムズは、投資で得られるアルゼンチン市民権の値上げよ。1人35万ドルから50万ドルになるわ。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 16185,
+              "endFrame": 16445
+            },
+            {
+              "speaker": "A",
+              "text": "ここからは国内なのだ。新年最初の社説に、各紙は何を選んだのだ？",
+              "section": "後半 国内: 元日社説 — 読売は「複合危機」、毎日はAI時代、日経は「自らの殻」、赤旗は「政治は変えられる」",
+              "startFrame": 16463,
+              "endFrame": 16655
+            },
+            {
+              "speaker": "B",
+              "text": "読売の見出しは「複合危機の克服へ決意と知恵」。総合的な国力と強靱性を高めたい、というの。",
+              "section": "後半 国内: 元日社説 — 読売は「複合危機」、毎日はAI時代、日経は「自らの殻」、赤旗は「政治は変えられる」",
+              "startFrame": 16662,
+              "endFrame": 16899
+            },
+            {
+              "speaker": "A",
+              "text": "毎日は「AI時代の民主社会」で、「人の尊厳守る仕組みこそ」と続くのだ。日経は「自らの殻を破ろう」なのだ。",
+              "section": "後半 国内: 元日社説 — 読売は「複合危機」、毎日はAI時代、日経は「自らの殻」、赤旗は「政治は変えられる」",
+              "startFrame": 16906,
+              "endFrame": 17265
+            },
+            {
+              "speaker": "B",
+              "text": "日経は本文で、1人当たりの名目GDPがG7で最下位だと書いたわ。「戦後の日本がよって立つ土台は揺らいでいる」とも言うの。",
+              "section": "後半 国内: 元日社説 — 読売は「複合危機」、毎日はAI時代、日経は「自らの殻」、赤旗は「政治は変えられる」",
+              "startFrame": 17272,
+              "endFrame": 17567
+            },
+            {
+              "speaker": "A",
+              "text": "お正月から耳が痛いのだ。赤旗の主張は「政治は変えられる」で、消費税を一律5%にするよう訴えたのだ。",
+              "section": "後半 国内: 元日社説 — 読売は「複合危機」、毎日はAI時代、日経は「自らの殻」、赤旗は「政治は変えられる」",
+              "startFrame": 17575,
+              "endFrame": 17894
+            },
+            {
+              "speaker": "B",
+              "text": "国力、人の尊厳、消費税と、新年に選んだ言葉が違うのね。東京の元日社説は、確認できなかったわ。",
+              "section": "後半 国内: 元日社説 — 読売は「複合危機」、毎日はAI時代、日経は「自らの殻」、赤旗は「政治は変えられる」",
+              "startFrame": 17901,
+              "endFrame": 18175
+            },
+            {
+              "speaker": "A",
+              "text": "能登半島地震から、きょうで3年なのだ。災害関連死を含む犠牲者は、3つの県で770人になったのだ。",
+              "section": "後半 国内: 能登半島地震3年 — 毎日は犠牲者770人、朝日は復興住宅の完成5%",
+              "startFrame": 18193,
+              "endFrame": 18488
+            },
+            {
+              "speaker": "B",
+              "text": "日経の社説によると、そのうち542人が災害関連死よ。揺れのあとに亡くなった人のほうが、ずっと多いの。",
+              "section": "後半 国内: 能登半島地震3年 — 毎日は犠牲者770人、朝日は復興住宅の完成5%",
+              "startFrame": 18496,
+              "endFrame": 18759
+            },
+            {
+              "speaker": "A",
+              "text": "仮設住宅の人数は、毎日の見出しが石川で1万2000人、朝日が1万3000人なのだ。朝日は、復興住宅の完成が5%だという数字も並べたのだ。",
+              "section": "後半 国内: 能登半島地震3年 — 毎日は犠牲者770人、朝日は復興住宅の完成5%",
+              "startFrame": 18766,
+              "endFrame": 19191
+            },
+            {
+              "speaker": "B",
+              "text": "赤旗は、仮設住宅で101歳の母と暮らす77歳の女性に会ったわ。家を建て直す契約は、もう2年近く前に結んだの。",
+              "section": "後半 国内: 能登半島地震3年 — 毎日は犠牲者770人、朝日は復興住宅の完成5%",
+              "startFrame": 19199,
+              "endFrame": 19488
+            },
+            {
+              "speaker": "A",
+              "text": "地盤の補強が必要になって、工事が進まないのだ。「母が歩けるうちに必ず再建させたい」という言葉が重いのだ。",
+              "section": "後半 国内: 能登半島地震3年 — 毎日は犠牲者770人、朝日は復興住宅の完成5%",
+              "startFrame": 19496,
+              "endFrame": 19788
+            },
+            {
+              "speaker": "B",
+              "text": "産経は、追悼式の黙禱を見出しにして、「二重被災の爪痕深く」と続けたわ。",
+              "section": "後半 国内: 能登半島地震3年 — 毎日は犠牲者770人、朝日は復興住宅の完成5%",
+              "startFrame": 19795,
+              "endFrame": 19989
+            },
+            {
+              "speaker": "A",
+              "text": "輪島の朝市通りは、いまも広い更地なのだ。65歳の女性は「復活した朝市通りに店を出すことが最大の望み」と話すのだ。",
+              "section": "後半 国内: 能登半島地震3年 — 毎日は犠牲者770人、朝日は復興住宅の完成5%",
+              "startFrame": 19996,
+              "endFrame": 20349
+            },
+            {
+              "speaker": "B",
+              "text": "和倉温泉では、半数ほどの旅館やホテルが営業を再開したと、日経の社説は書いているわ。",
+              "section": "後半 国内: 能登半島地震3年 — 毎日は犠牲者770人、朝日は復興住宅の完成5%",
+              "startFrame": 20357,
+              "endFrame": 20566
+            },
+            {
+              "speaker": "A",
+              "text": "この社説は、息の長い支援を求めたのだ。南海トラフの地震に備える伊豆半島などにも、能登の経験を生かせというのだ。",
+              "section": "後半 国内: 能登半島地震3年 — 毎日は犠牲者770人、朝日は復興住宅の完成5%",
+              "startFrame": 20573,
+              "endFrame": 20875
+            },
+            {
+              "speaker": "B",
+              "text": "今年の5月3日で、憲法の施行から80年よ。朝日の社説の見出しは「歴史の鏡磨いて　忘却の年にしてはならない」。",
+              "section": "後半 国内: 継続特集 — 憲法施行80年の年、朝日は「歴史の鏡」、産経は「能動的に平和をつくる」",
+              "startFrame": 20893,
+              "endFrame": 21182
+            },
+            {
+              "speaker": "A",
+              "text": "産経の論説委員長の見出しは「能動的に平和をつくる日本へ」なのだ。朝日は忘れることを戒め、産経は平和をつくることを掲げたのだ。",
+              "section": "後半 国内: 継続特集 — 憲法施行80年の年、朝日は「歴史の鏡」、産経は「能動的に平和をつくる」",
+              "startFrame": 21190,
+              "endFrame": 21563
+            },
+            {
+              "speaker": "B",
+              "text": "赤旗は、5兆円規模だった軍事費が5年で13兆円になると批判したわ。求めたのは「紛争を戦争にしない外交力」よ。",
+              "section": "後半 国内: 継続特集 — 憲法施行80年の年、朝日は「歴史の鏡」、産経は「能動的に平和をつくる」",
+              "startFrame": 21571,
+              "endFrame": 21864
+            },
+            {
+              "speaker": "A",
+              "text": "日経の元日社説が防衛費に触れたのは、お金の話なのだ。消費税減税や成長投資と並べて、増額で財政規律と市場の信認が試されると書いたのだ。",
+              "section": "後半 国内: 継続特集 — 憲法施行80年の年、朝日は「歴史の鏡」、産経は「能動的に平和をつくる」",
+              "startFrame": 21871,
+              "endFrame": 22278
+            },
+            {
+              "speaker": "B",
+              "text": "天皇陛下の新年の感想では、毎日が「平和な世界築くため、対話が大切」という言葉を見出しに取ったわ。朝日は「幸多く、希望持って歩める年に」よ。",
+              "section": "後半 国内: 継続特集 — 憲法施行80年の年、朝日は「歴史の鏡」、産経は「能動的に平和をつくる」",
+              "startFrame": 22286,
+              "endFrame": 22678
+            },
+            {
+              "speaker": "A",
+              "text": "海外では、中国のグローバル・タイムズが31日、「日本の右翼勢力」に軍国主義を復活させる野心があるとする見出しを載せたのだ。",
+              "section": "後半 国内: 継続特集 — 憲法施行80年の年、朝日は「歴史の鏡」、産経は「能動的に平和をつくる」",
+              "startFrame": 22686,
+              "endFrame": 23052
+            },
+            {
+              "speaker": "B",
+              "text": "読売は独自の記事で、郵便料金が10月にも上がると伝えたわ。はがきは120円、封書は140円よ。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 23070,
+              "endFrame": 23344
+            },
+            {
+              "speaker": "A",
+              "text": "年賀状の日にこたえるのだ。NHKは出産無償化の話で、2028年2月に新しい仕組みが始まり、妊婦全員に2万円の現金給付もあるのだ。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 23352,
+              "endFrame": 23757
+            },
+            {
+              "speaker": "B",
+              "text": "朝日は、ハンセン病療養所の星塚敬愛園でつかれた除夜の鐘。見出しには「帰郷できない無念さ思い」とあるの。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 23764,
+              "endFrame": 24025
+            },
+            {
+              "speaker": "A",
+              "text": "毎日は、福岡県議会の「非公表」の海外視察4件なのだ。日経は、配偶者ビザの審査に120日かかり、コロナ前の1.7倍だという見出しなのだ。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 24033,
+              "endFrame": 24460
+            },
+            {
+              "speaker": "B",
+              "text": "東京は、使用済み製品などから金属を取り出す「都市鉱山」の拠点が、茨城に集まる話。産経のコラムは、ひつじ年にちなんで「命運の開ける」年ですって。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 24467,
+              "endFrame": 24869
+            },
+            {
+              "speaker": "B",
+              "text": "元日から聞いてくださって、ありがとうございました。",
+              "section": "まとめ",
+              "startFrame": 24887,
+              "endFrame": 24991
+            },
+            {
+              "speaker": "A",
+              "text": "今年もよろしくなのだ。また明日なのだ！",
+              "section": "まとめ",
+              "startFrame": 24999,
+              "endFrame": 25098
+            }
+          ]
+        }
+      },
+      {
         "mode": "compare_gougai",
         "label": "7カ国比較 号外特集",
         "iaId": "news-pickup-2027-01-01-compare-gougai",
