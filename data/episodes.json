@@ -1,5 +1,525 @@
 [
   {
+    "date": "2027-01-02",
+    "segments": [
+      {
+        "mode": "compare",
+        "label": "世界と日本のメディア比較",
+        "iaId": "news-pickup-2027-01-02-compare",
+        "audioUrl": "https://archive.org/download/news-pickup-2027-01-02-compare/compare_yukkuri.m4a",
+        "markdown": "<h1>世界と日本のメディア比較 2027年1月2日</h1>\n<h2>オープニング：2027年1月2日 — 世界と日本のメディア比較</h2>\n<ul>\n<li>2027年1月2日（日本時間）。比較対象は米国・英国・フランス・中国・ロシア・インド・アルゼンチン</li>\n<li>取得: 1/2 05:00。海外は米・英・仏・中・露・印が各12件、アルゼンチン枠は6件（中身は Al Jazeera）。国内は8媒体 各12件、海外ニュースの照合用は6媒体 各12件（朝日の国際フィードには国際記事なし）。掲載の判定は取得した範囲のもので、網羅ではない</li>\n<li>前半: コンゴの停戦、英国のたばこ法、EU のロシア産 LNG 禁止、米国のイラン攻撃再開の検討、台湾への武器移転を早める米国法、日本の入国カードと松山の韓国人旅行客、各国固有ニュース</li>\n<li>後半: キューバ攻撃と国際法、元日の強風、継続特集は長崎の座り込みとフランスの核実験補償、各紙独自ニュース</li>\n</ul>\n<h2>前半 世界: コンゴ東部で1か月の停戦 — ガーディアンは「人道的」、RFIは「カビラ派」</h2>\n<ul>\n<li>12/31 の共同声明。コンゴ民主共和国政府と「国家再建戦線」（FRN）が、北キブ・南キブ両州の一部で戦闘を1か月停止。双方の合意で延長できる</li>\n<li>エボラ出血熱: 感染1万4324人、死者7270人（コンゴ保健省、東京新聞掲載の記事）</li>\n<li>両州の病院の82%で医薬品などが不足（赤十字国際委員会、AP）</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>国</th>\n<th>媒体・見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>英国</td>\n<td>The Guardian「DR Congo agrees one-month 'humanitarian' ceasefire with rebel groups」（要約のみ）</td>\n</tr>\n<tr>\n<td>フランス</td>\n<td>RFI「DR Congo and Kabila's rebels begin month of truce after fighting in east」（要約のみ）</td>\n</tr>\n<tr>\n<td>インド</td>\n<td>The Hans India（AP／PTI 配信）「Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid」</td>\n</tr>\n<tr>\n<td>米国・中国・ロシア・アルゼンチン</td>\n<td>確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>日本6媒体: 取得した範囲では確認できず。6媒体の外では東京が「コンゴ紛争、１カ月間の停戦合意　エボラ出血熱の流行地で支援促進」</li>\n<li><strong>相手の呼び方</strong>: RFI は「カビラ前大統領が率いる反政府勢力」、The Guardian は反政府勢力の連合。</li>\n<li><strong>期間の差</strong>: WHO のテドロス事務局長が12月に求めたのは少なくとも6か月の停戦（東京）。</li>\n<li><strong>外れた州</strong>: イトゥリ州は対象外（AP）。</li>\n</ul>\n<h2>前半 世界: 英国、2009年以降生まれにたばこを売らない — フランス24は「煙のない世代」、RTは「生涯の販売禁止」</h2>\n<ul>\n<li>1/1 施行。2009年1月1日以降に生まれた人への販売を生涯禁止。喫煙そのものは違法ではなく、電子たばこは対象外（18歳以上は購入可）</li>\n<li>欧州で初、世界ではモルディブに次ぐ2例目。ニュージーランドは2022年に成立させ、後の政権が撤回</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>国</th>\n<th>媒体・見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>フランス</td>\n<td>France 24「UK enforces \"smoke-free generation\" law」</td>\n</tr>\n<tr>\n<td>ロシア</td>\n<td>RT「First European country introduces lifetime cigarette sales ban」</td>\n</tr>\n<tr>\n<td>中国</td>\n<td>Xinhua「Britain becomes first European country to implement generational tobacco sales ban」（見出しのみ）</td>\n</tr>\n<tr>\n<td>カタール（補足）</td>\n<td>Al Jazeera「Groundbreaking law to create 'smoke-free' generation in the UK comes into force」</td>\n</tr>\n<tr>\n<td>台湾（補足）</td>\n<td>Storm Media「Britain Bans Tobacco Sales for Life to Anyone Born in 2009 or Later」</td>\n</tr>\n<tr>\n<td>英国・米国・インド・アルゼンチン</td>\n<td>確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>日本6媒体: 取得した範囲では確認できず（FNN と時事通信には記事あり）</li>\n<li><strong>見出しの軸</strong>: France 24 と Al Jazeera は「煙のない世代」という目標、RT と Storm Media は「生涯」続く販売禁止。</li>\n<li><strong>数字</strong>: 18〜25歳で喫煙を始める人は1日約360人、年13万人超（ロンドン大学ユニバーシティ・カレッジの推計）。</li>\n<li><strong>店の負担</strong>: 違反は200ポンドの定額の罰金（北アイルランドは250ポンド）。たばこ会社と小売りは闇市場と年齢確認の難しさを警告、コンビニの業界団体は「準備はできる」。</li>\n</ul>\n<h2>前半 世界: EU、ロシア産LNGを全面禁止 — キーウ・インディペンデントは「最大の市場を失う」、タス通信は欧州の在庫減</h2>\n<ul>\n<li>1/1 から長期契約の分も禁止。27加盟国すべてが対象で例外なし。パイプラインのガスは遅くとも11/1までに終了</li>\n<li>2026年1〜11月、ロシアは EU の LNG 輸入の15%で2位。1位は米国の63%</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>国</th>\n<th>媒体・見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ロシア</td>\n<td>TASS（12/28）「Gas reserves in European UGS to decline even faster after Russian LNG phase-out — Novak」</td>\n</tr>\n<tr>\n<td>ウクライナ（補足）</td>\n<td>Kyiv Independent「Russia loses largest LNG market as EU ban takes effect」</td>\n</tr>\n<tr>\n<td>ギリシャ（補足）</td>\n<td>To Vima「EU Ends Russian LNG Imports, But Pipeline Gas Still Flows」</td>\n</tr>\n<tr>\n<td>米国・英国・フランス・中国・インド・アルゼンチン</td>\n<td>確認できず</td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th>日本の媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>NHK</td>\n<td>「EU ロシア産LNGの輸入を1月1日から全面的に禁止」</td>\n</tr>\n<tr>\n<td>朝日・毎日・産経・読売・日経</td>\n<td>取得した範囲では確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>困るのは誰か</strong>: Kyiv Independent は年110億ユーロの市場を失うロシア、TASS は在庫が減る欧州。</li>\n<li><strong>発言</strong>: ヨルゲンセン欧州委員は「ロシア産 LNG は永久に EU から締め出される」、ロシアのノバク副首相は「エネルギーの自殺」。</li>\n<li><strong>行き先</strong>: ロシアの販売はアジアへ移るという専門家の見方。ただし氷の海を進む専用船は15隻だけ（To Vima）。</li>\n<li><strong>欧州の弱み</strong>: 寒さとホルムズ海峡の混乱が続けば、3月末に在庫が10%を割るおそれ（IEA、To Vima）。</li>\n</ul>\n<h2>前半 世界: 米国、イラン攻撃の再開を検討 — タス通信は「3日で2回目の会合」、読売は「打ち消し」</h2>\n<ul>\n<li>12/31 夜、トランプ大統領は「差し迫ったものはない」と発言。12/30 の安全保障の会合では最終決定なし</li>\n<li>1/1、英外務省が治安情勢を理由に在イラン大使館の職員を一時退避。業務は遠隔で継続</li>\n<li>トランプ氏は Axios の取材に、まだ決めていないと回答（FNN）</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>国</th>\n<th>媒体・見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>英国</td>\n<td>BBC「Staff temporarily pulled out of UK embassy in Iran, says Foreign Office」（見出しのみ）</td>\n</tr>\n<tr>\n<td>米国</td>\n<td>NPR「Trump weighs new attacks on Iran. And, what the world can expect for the year ahead」（要約のみ）</td>\n</tr>\n<tr>\n<td>中国</td>\n<td>CGTN「Trump weighs new strikes on Iran, US media report」（見出しのみ）</td>\n</tr>\n<tr>\n<td>ロシア</td>\n<td>TASS「Trump to hold second cabinet meeting on Iran in three days — news outlet」</td>\n</tr>\n<tr>\n<td>インド</td>\n<td>The Times of India「'He is considering another dust off': Trump discusses Iran with Eisenkot」（要約のみ）</td>\n</tr>\n<tr>\n<td>イスラエル（補足）</td>\n<td>Ynetnews「Israeli security official: 'We cannot strike Iran alone'; Britain evacuates embassy staff」</td>\n</tr>\n<tr>\n<td>フランス・アルゼンチン</td>\n<td>確認できず</td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th>日本の媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>読売（見出しのみ）</td>\n<td>「トランプ米大統領、イラン攻撃再開検討との報道打ち消し…一方でカストロ家の失脚示唆『キューバ離れる』とも」</td>\n</tr>\n<tr>\n<td>NHK・朝日・毎日・産経・日経</td>\n<td>取得した範囲では確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>見出しの向き</strong>: 読売は検討報道の打ち消し、TASS は続く会合、BBC は大使館の退避。</li>\n<li><strong>攻撃の形</strong>: 攻撃する場合はイスラエルも参加する見通し（TASS が Axios を引用）。</li>\n<li><strong>次の動き</strong>: カタール・トルコ・サウジアラビア・エジプト・パキスタンの外相が1/3にテヘランを訪問する予定（TASS）。</li>\n</ul>\n<h2>前半 世界: 日本が関わる国際ニュース — 台湾への武器移転を早める米国の新法、手続きの検討対象に日本も</h2>\n<ul>\n<li>12/30、トランプ大統領が「PORCUPINE 法」に署名。英語でヤマアラシの意味</li>\n<li>台湾への対象の武器売却で、議会への通知期間を30日から15日に短縮</li>\n<li>第三国が米国製の装備を台湾へ移すとき、条件を満たせば大統領の事前同意が不要に</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>国・地域</th>\n<th>媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>台湾</td>\n<td>Focus Taiwan</td>\n<td>「Trump signs law to streamline arms sales to Taiwan」</td>\n</tr>\n<tr>\n<td>台湾</td>\n<td>Taipei Times</td>\n<td>「Trump signs law to expedite Taiwan arms sales」</td>\n</tr>\n<tr>\n<td>香港</td>\n<td>South China Morning Post（見出しのみ）</td>\n<td>「How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers」</td>\n</tr>\n<tr>\n<td>中国</td>\n<td>Xinhua（12/31）</td>\n<td>「Chinese defense spokesperson urges U.S. to stop arming Taiwan」</td>\n</tr>\n<tr>\n<td>日本</td>\n<td>産経（見出しのみ）</td>\n<td>「トランプ氏、台湾防衛支援『ヤマアラシ法案』署名 米国などによる米国製装備移転を迅速化」</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>日本の位置</strong>: 国務省は、NATO 加盟国・日本・オーストラリア・韓国・ニュージーランド・イスラエルからの移転を早める手続きを検討する。義務づけたのは検討まで（Focus Taiwan）。</li>\n<li><strong>見出しの差</strong>: 台湾の2媒体は売却の手続き、SCMP は同盟国からの移転も、Xinhua は武器供与の停止要求。</li>\n<li>日本6媒体で確認できたのは産経のみ。</li>\n</ul>\n<h2>前半 世界: 海外が見た日本 — 入国カードの「法令を守るつもりがありますか」と、松山に通う韓国の旅行客</h2>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>引用した相手</th>\n<th>見たもの</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>SBS（韓国、12/28）</td>\n<td>出入国在留管理庁、朝日新聞、研究者</td>\n<td>入国カードの新しい設問</td>\n</tr>\n<tr>\n<td>Unseen Japan（日本情報の独立系サイト、12/6）</td>\n<td>研究者、入管庁</td>\n<td>「いいえ」と答えた場合の扱い</td>\n</tr>\n<tr>\n<td>Travelling for Business（英国、12/31）</td>\n<td>法務省の様式</td>\n<td>開始日は1/29（SBS と Unseen Japan は「1月から」）</td>\n</tr>\n<tr>\n<td>Seoul Economic Daily（韓国、12/17）</td>\n<td>朝日新聞、日本の観光統計</td>\n<td>松山に集まる韓国の旅行客</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>設問</strong>: 「Do you intend to comply with Japanese laws and regulations?」。「いいえ」でも自動で拒否はされず、入国審査官が事情を聞く</li>\n<li><strong>きっかけ</strong>: 7月の国会で日本保守党の北村晴男議員が、イスラム法を日本の法律より優先する外国人がいると発言。入管庁は、特定の宗教を狙ったものではないと説明（SBS）</li>\n<li><strong>違和感</strong>: 早稲田大の田辺俊介教授は、外国人だけに問う法的根拠がないと批判。世論が過熱すれば、高度な人材が来なくなるとも（SBS）</li>\n<li><strong>別の声</strong>: 中央大の四方光教授は、旅先なら何をしてもいいと考える人への注意喚起にすぎないという見方（SBS）</li>\n<li><strong>良さ</strong>: 韓国と松山空港を結ぶ直行便は2019年の週3便から21便へ、1月は24便。愛媛の外国人宿泊者の42%が韓国から。市内のカフェでは週末の客100人のうち70人</li>\n<li>日本6媒体: 朝日が入国カードと松山を報じたと、SBS と Seoul Economic Daily が引用</li>\n</ul>\n<h2>前半 世界: 各国固有ニュース</h2>\n<ul>\n<li><strong>米国（NPR、要約のみ）</strong>: 首都の計画委員会が、大みそかの長時間の会合でトランプ氏の建設計画を前進。民主党が委員会の議席を増やす数日前</li>\n<li><strong>英国（BBC、見出しのみ／Ofgem）</strong>: 光熱費の上限が26%上昇。標準的な世帯で年1723ポンドから2166ポンドへ</li>\n<li><strong>フランス（France 24）</strong>: 嵐「エリック」で約55万世帯が停電、最大で時速140キロの突風</li>\n<li><strong>中国（CGTN）</strong>: 2026年1〜9月の外国人の入国は3450万回で約19%増、77%超がビザ免除</li>\n<li><strong>ロシア（TASS、フィンランドの Yle を引用）</strong>: フィンランドが NATO の防空の枠組みに参加、レーダーや衛星の情報を共有</li>\n<li><strong>インド（The Times of India、要約のみ）</strong>: カシミールの雪崩で、17歳の少年を5日ぶりに救出。父親は死亡</li>\n<li>アルゼンチン: 取得した範囲では新しい記事を確認できず</li>\n</ul>\n<h2>後半 国内: キューバ攻撃と国際法 — 産経は「幻想」か、赤旗は専門家100人超の「明らかに違法」</h2>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>産経（見出しのみ）</td>\n<td>「国際法は『幻想』か 米のキューバ攻撃で露呈する限界 『弱肉強食』の時代再来の懸念」</td>\n</tr>\n<tr>\n<td>産経（見出しのみ）</td>\n<td>「キューバ攻撃が『台湾有事』誘発の懸念 トランプ氏発言も物議 不穏な『27年』へ」</td>\n</tr>\n<tr>\n<td>赤旗</td>\n<td>「キューバ攻撃 『明らかに違法』/米の国際法専門家１００人超」</td>\n</tr>\n<tr>\n<td>赤旗</td>\n<td>「超党派議連、キューバ攻撃抗議/日本政府に人道支援強化要請」</td>\n</tr>\n<tr>\n<td>東京（見出しのみ）</td>\n<td>「未明のハバナで『あ、これは来たな』…キューバ在住27年の日本人が見た、米軍攻撃を受けた街」</td>\n</tr>\n<tr>\n<td>毎日（見出しのみ）</td>\n<td>「米とキューバの軍事力の差、どのくらい？『勝算見いだすなら…』」</td>\n</tr>\n<tr>\n<td>読売（見出しのみ）</td>\n<td>「トランプ大統領、キューバ無人機が自らの邸宅を『標的にする可能性ある』と情報を得ていたと明かす」</td>\n</tr>\n<tr>\n<td>NHK・朝日・日経</td>\n<td>取得した範囲では確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>法の描き方</strong>: 産経は国際法の限界を問い、赤旗は国際法に照らして違法とする公開書簡を伝えた。</li>\n<li><strong>書簡の中身</strong>: 武力行使の例外は安保理の承認か自衛だけで、今回はどちらにも当たらない。国防総省の元次席法務顧問らが署名。ベネズエラ、イランに続く2026年で3回目の侵略と指摘（赤旗）。</li>\n<li><strong>日本政府への注文</strong>: 石破茂前首相が会長の人道外交議員連盟が、追加攻撃をしないよう米国に求めることなどを外務省に要請（赤旗）。</li>\n<li><strong>前回との違い</strong>: 12/30 は各紙の社説。今回は国際法の専門家、国会議員、現地の日本人。</li>\n</ul>\n<h2>後半 国内: 元日の強風 — 朝日は関東各地、毎日は「バリバリバリ」、東京は現場の目撃者</h2>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>朝日（見出しのみ）</td>\n<td>「元日から関東各地で強風相次ぐ　明治神宮では倒木で複数のけが人」</td>\n</tr>\n<tr>\n<td>朝日（見出しのみ）</td>\n<td>「ニューイヤー駅伝、突風で4人けが　発着地点でテントや看板吹き飛ぶ」</td>\n</tr>\n<tr>\n<td>朝日（見出しのみ）</td>\n<td>「広島の神社で高さ15m余の木が倒れる　参拝者ら3人搬送、意識あり」</td>\n</tr>\n<tr>\n<td>毎日（見出しのみ）</td>\n<td>「根元から『バリバリバリ』　明治神宮、5人けが　ほかにも倒木か」</td>\n</tr>\n<tr>\n<td>毎日（見出しのみ）</td>\n<td>「強風で6人けが　観客一時退避、表彰式中止に　ニューイヤー駅伝」</td>\n</tr>\n<tr>\n<td>東京</td>\n<td>「明治神宮で倒木５人けが　強風が影響か」</td>\n</tr>\n<tr>\n<td>読売（12/31、見出しのみ）</td>\n<td>「１月１日から２日に日本海側中心に大雪予想、Ｕターンラッシュに影響か…北海道は猛吹雪の見通し」</td>\n</tr>\n<tr>\n<td>NHK・赤旗・産経・日経</td>\n<td>取得した範囲では確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>明治神宮</strong>: 1/1 午後1時40分ごろ119番通報。40〜60代の男女5人が搬送、命に別条なし（東京）。</li>\n<li><strong>見出しの選び方</strong>: 朝日は関東の広がり、毎日は木が折れる音と人数、東京の本文は65歳の目撃者の「怖い」。</li>\n<li><strong>数字の差</strong>: ニューイヤー駅伝のけが人は、朝日（1/1 13:51配信）が4人、毎日（同20:27）が6人。</li>\n</ul>\n<h2>後半 国内: 継続特集 — 長崎の元日の座り込みと、フランスの核実験補償</h2>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>見出し・内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>NHK（冒頭のみ）</td>\n<td>「元日に核兵器廃絶求め被爆者らが座り込み 長崎」。平和公園に被爆者や市民ら60人余り</td>\n</tr>\n<tr>\n<td>赤旗</td>\n<td>「米キューバ攻撃　許せないと宣伝」。兵庫県憲法共同センターが12/30、神戸・元町で100人</td>\n</tr>\n<tr>\n<td>朝日・毎日・東京・産経・読売・日経</td>\n<td>取得した範囲では確認できず</td>\n</tr>\n<tr>\n<td>フランス RFI（1/1、要約のみ）</td>\n<td>「France clears way for more victims of its nuclear tests to claim compensation」</td>\n</tr>\n<tr>\n<td>フランス LCP（議会チャンネル）</td>\n<td>基準をなくす法案の 12/1 の国民議会の採決。賛成203、反対0、棄権99</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>訴えた相手</strong>: 長崎は核兵器の廃絶、神戸は首相に「断固抗議せよ」。</li>\n<li><strong>フランスの核実験</strong>: 1966〜1996年にポリネシアで193回（LCP）。被曝線量の基準で退けられた請求が数百件あり、その基準をなくす（RFI）。</li>\n<li><strong>残る争い</strong>: 政府の報道官は「すべてのがんが核実験のせいではない」（LCP）。アルジェリアの被害者には大きな壁が残る（RFI）。</li>\n<li><strong>前回との違い</strong>: 1/1 は憲法施行80年の論説の言葉。今回は被爆者の行動と、核実験の被害者への補償。</li>\n</ul>\n<h2>後半 国内: 各紙独自ニュース</h2>\n<ul>\n<li><strong>NHK</strong>: 「こどもNISA」が1月開始。つみたて投資枠の年齢制限をなくし、0〜17歳も利用可能に（冒頭のみ）</li>\n<li><strong>朝日</strong>: 元日に火災相次ぐ、7人死亡。横浜、長野、福島の住宅から出火（見出しのみ）</li>\n<li><strong>毎日</strong>: 苦境越えGMO連覇、新人・黒田朝日が激走。ニューイヤー駅伝（見出しのみ）</li>\n<li><strong>東京</strong>: 日本語指導が必要な児童生徒は過去最多の8.5万人、教員が不足（冒頭のみ）</li>\n<li><strong>赤旗</strong>: 生活保護も車保有可、ひとり親の保育所送迎にも（見出しのみ）</li>\n<li><strong>産経</strong>: 「副首都構想、実現へ進展期待」関西同友会の代表幹事が年頭所感（見出しのみ）</li>\n<li><strong>読売</strong>: 日本で民間初の月面着陸を目指すアイスペース、北九州市に着陸船の製造拠点、3度目の挑戦へ（見出しのみ）</li>\n<li><strong>日経</strong>: ドル円相場が40年ぶりに160円台で越年（見出しのみ）</li>\n</ul>\n<h2>まとめ</h2>\n<ul>\n<li>お正月にご視聴ありがとうございました。また明日</li>\n</ul>\n<h2>参考ソース</h2>\n<ul>\n<li>The Guardian（コンゴ、要約のみ）: https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups</li>\n<li>RFI（コンゴ、要約のみ）: https://www.rfi.fr/en/africa/20270101-dr-congo-and-kabila-s-rebels-begin-month-of-truce-after-fighting-in-east</li>\n<li>The Hans India／AP（コンゴ）: https://www.thehansindia.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid-1158240</li>\n<li>東京（コンゴ）: https://www.tokyo-np.co.jp/article/538561</li>\n<li>France 24（たばこ）: https://www.france24.com/en/uk-enforces-smoke-free-generation-law</li>\n<li>RT（たばこ）: https://rt-english.com/news/650885-uk-tobacco-sale-ban/</li>\n<li>Xinhua（たばこ、見出しのみ）: https://english.news.cn/20270101/c713000384f444e7902d491c0604410e/c.html</li>\n<li>Al Jazeera（たばこ）: https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force</li>\n<li>Storm Media（たばこ）: https://world.storm.mg/articles/1196681</li>\n<li>FNN（たばこ）: https://news.yahoo.co.jp/articles/334153babe7a6553ba7b398cca8974a6b9cf6700</li>\n<li>時事通信（たばこ、2026年4月）: https://www.jiji.com/jc/article?k=2026042400207&amp;g=int</li>\n<li>Kyiv Independent（LNG）: https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/</li>\n<li>To Vima（LNG）: https://www.tovima.com/world/eu-ends-russian-lng-imports-but-pipeline-gas-still-flows/</li>\n<li>TASS（LNG、12/28）: https://tass.com/economy/2242277</li>\n<li>NHK（LNG、冒頭のみ）: https://news.web.nhk/newsweb/na/nd-20270101de99853</li>\n<li>BBC（大使館の退避、見出しのみ）: https://www.bbc.co.uk/news/articles/cv4gg681zw37o</li>\n<li>NPR（イラン、要約のみ）: https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027</li>\n<li>TASS（イランの会合）: https://tass.com/world/2244129</li>\n<li>TASS（英国の退避）: https://tass.com/world/2244131</li>\n<li>The Times of India（イラン、要約のみ）: https://timesofindia.indiatimes.com/world/us/he-is-considering-another-dust-off-donald-trump-discusses-iran-with-israel-pm-eisenkot-amid-fresh-strike-speculation/articleshow/137231448.cms</li>\n<li>Ynetnews（イラン）: https://www.ynetnews.com/article/hk3sbwhzml</li>\n<li>FNN（トランプ氏の発言）: https://news.yahoo.co.jp/articles/fae03c7b9b3ed322ab68b5695cc933d2ebb2a2b8</li>\n<li>読売（イラン、見出しのみ）: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vNXd2VDh6LXQwUWkwNGx2VHBjYUl1dTJVdkxIQjdiZXhOWFI4RHFmWm1Ia0ZSRjNsU1RYMU05cm1TSmw4bEpmQ0tTU1lkb01rS0VwRE80VFNnM2dFWXpXVTlR?oc=5</li>\n<li>URL未取得（見出しのみ）: CGTN（イラン）</li>\n<li>Focus Taiwan（台湾への武器移転）: https://focustaiwan.tw/politics/202612310005</li>\n<li>Taipei Times（台湾への武器移転）: https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870425</li>\n<li>South China Morning Post（台湾への武器移転、見出しのみ）: https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers</li>\n<li>Xinhua（中国国防省）: https://english.news.cn/20261231/2397d1c4826246c7b7b13ce6527aa6bd/c.html</li>\n<li>産経（ヤマアラシ法案、見出しのみ）: https://news.google.com/rss/articles/CBMidkFVX3lxTE5iNDVxMUl2XzVpYUN4RE1feTZkOERycndPMTlEZWxyc1lpb0U4NnhNZ1VMdUhQd1hoUzRqOS1IZkwtVTllN1R3M3R6S2VLMUJJSDNFWWRuWl9XVVJCb3E1cHdGb0l0bWhUMzBPQUFId1B0ZDNIalE?oc=5</li>\n<li>SBS（入国カード）: https://news.sbs.co.kr/english/article.do?news_id=N1008912830</li>\n<li>Unseen Japan（入国カード）: https://unseen-japan.com/japan-entry-card-obey-law/</li>\n<li>Travelling for Business（入国カード）: https://travellingforbusiness.co.uk/news/japan-arrival-card-law-question/</li>\n<li>Seoul Economic Daily（松山）: https://en.sedaily.com/world/2026/12/17/weak-yen-pushes-korean-visits-to-japan-past-10-million-for</li>\n<li>NPR（首都の計画委員会、要約のみ）: https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans</li>\n<li>BBC（光熱費、見出しのみ）: https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo</li>\n<li>Ofgem（光熱費）: https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027</li>\n<li>France 24（嵐エリック）: https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow</li>\n<li>CGTN（外国人の入国）: https://news.cgtn.com/news/2026-12-31/-ChinaTravel-to-Chinamaxxing-China-s-Inbound-Tourism-in-2026-1Tk2jcNgARa/p.html</li>\n<li>TASS（フィンランド）: https://tass.com/world/2244133</li>\n<li>The Times of India（少年の救出、要約のみ）: https://timesofindia.indiatimes.com/india/teenager-rescued-after-5-days-buried-under-snow-wreckage-in-north-kashmir/articleshow/137232328.cms</li>\n<li>産経（国際法、見出しのみ）: https://news.google.com/rss/articles/CBMidkFVX3lxTFBPWkVMUGNSMmRDQURvRkU3SUp1a2FuVDB2VklKOTg4TFNsZC1YcW1uMGdzNDNQZnlEZFNfd3FtanJRUWZJTmliVWdIS25tdkRpQ2M3TW5scmkzbk5zd3BKbFhEbmlBbEJWT051TnFyZEhzODZhTGc?oc=5</li>\n<li>産経（台湾有事の懸念、見出しのみ）: https://news.google.com/rss/articles/CBMidkFVX3lxTFB2THJOdWptZTBOb1BWZEpQajcwYTB3RmRxbTc2UjBvTXkwdEN4dDlJM0NVaUNBRW1xQURSLTNGVjF1TkJ1WlRQdndsdGRxWUlIaGZzaEwtWUIwSWlMS1puUndnU1BqVktwTGZzVWNQcU9DS1lyUVE?oc=5</li>\n<li>赤旗（国際法の専門家）: https://www.jcp.or.jp/akahata/aik26/2027-01-01/2027010102_03_0.php</li>\n<li>赤旗（超党派議連）: https://www.jcp.or.jp/akahata/aik26/2027-01-01/2027010102_02_0.php</li>\n<li>東京（ハバナの日本人、見出しのみ）: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WZzVvbElUMkFobWZJLXRva0lSM3BVMGtQTWQ0UmIwS3h3S25ieHZtanhiclJiQzZkNlFBbDFmVFl1NDRwWFFzQU93WHlSV2dEU3ow?oc=5</li>\n<li>毎日（軍事力の差、見出しのみ）: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UNkF4X1RLZjFrSXlzVzFPcDlTbm5LNkZQZzlkV3BnYTVtQWlfWDUwYUlydC10aFRqX1hkMlM1YXBmSnpIcC1xckg2RzRhMXVCWEc1WDdaS3dHOXljRUJUdEpIcVQzZ29S?oc=5</li>\n<li>読売（無人機、見出しのみ）: https://news.google.com/rss/articles/CBMiYkFVX3lxTFByX1FNTkdDNWZJQmhKNDRva0JLUWdjeTRvMjM4U05zeFVNNzBWUnV4RTdERVBqQTRhamtmcUt5RDdOLVZQSE1UNWxmZXQyN2dxRVBhTnRnajE3SE1INGxGZG1B?oc=5</li>\n<li>朝日（関東の強風、見出しのみ）: http://www.asahi.com/articles/ASW1124MWW11OXIE00CM.html</li>\n<li>朝日（ニューイヤー駅伝、見出しのみ）: http://www.asahi.com/articles/ASW111H3LW11UTIL002M.html</li>\n<li>朝日（広島の神社、見出しのみ）: http://www.asahi.com/articles/ASW11162DW11PITB001M.html</li>\n<li>毎日（明治神宮、見出しのみ）: https://mainichi.jp/articles/20270101/k00/00m/040/160000c</li>\n<li>毎日（駅伝の強風、見出しのみ）: https://mainichi.jp/articles/20270101/k00/00m/050/142000c</li>\n<li>東京（明治神宮）: https://www.tokyo-np.co.jp/article/538536</li>\n<li>読売（大雪予想、見出しのみ）: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ud1BNcnFWZ251WGdqU3lLN19lU2tYUnZnUzlTRUttcHF2TVNxM3p6a1JsSDhEN3hTTkFRcy1wWUtrYmoxbUpTLXNYb1F1bjJMeVZfOW44MkE5NHVQRnVJYjdBVWJZQQ?oc=5</li>\n<li>NHK（長崎の座り込み、冒頭のみ）: https://news.web.nhk/newsweb/na/nd-20270101de00007</li>\n<li>赤旗（神戸の宣伝）: https://www.jcp.or.jp/akahata/aik26/2027-01-01/2027010121_02_0.php</li>\n<li>RFI（核実験の補償、要約のみ）: https://www.rfi.fr/en/france/20270101-france-clears-way-for-more-victims-of-its-nuclear-tests-to-claim-compensation</li>\n<li>LCP（核実験の補償）: https://lcp.fr/actualites/indemnisation-des-victimes-d-essais-nucleaires-au-terme-d-un-bras-de-fer-avec-le</li>\n<li>NHK（こどもNISA、冒頭のみ）: https://news.web.nhk/newsweb/na/nd-20261231de99628</li>\n<li>朝日（元日の火災、見出しのみ）: http://www.asahi.com/articles/ASW1112M7W11UTIL001M.html</li>\n<li>毎日（GMO連覇、見出しのみ）: https://mainichi.jp/articles/20270101/k00/00m/050/164000c</li>\n<li>東京（日本語指導、冒頭のみ）: https://www.tokyo-np.co.jp/article/537686</li>\n<li>赤旗（生活保護の車保有、見出しのみ）: https://news.google.com/rss/articles/CBMidEFVX3lxTE56WDUwZ0FWQU9WNVM4bUFkQXpFRUFhT2lYd1RjRzBMOUs2ZzNaeU1BdGNZNGpDa0JjempfMTI3cko2NXBuWW1uek5WS2d0aklmWml4M2JlZUFXWkwzRlNJeUgxNkhUS1BFUHh5SnV3Nll1OW1I?oc=5</li>\n<li>産経（副首都構想、見出しのみ）: https://news.google.com/rss/articles/CBMijAFBVV95cUxORjlqRktkNjUxQzZxdllDUGZuMmw3MjVyZ1M5ZWRhSkVITG5RUnJiRFJaM21yaUE5el9HdWNXYWlmMk5BQ1VPTUgwODlxMDdWdENJYXBZajZyMUxyWXkwYnJBQ0tNemFVOXNBVDEwRXM4RW5KRWZwc2RCaUFsdUpuZERTVkVrdUVoVjZXSQ?oc=5</li>\n<li>読売（アイスペース、見出しのみ）: https://news.google.com/rss/articles/CBMickFVX3lxTE4taktsVXR5cDVzSmRqNUp0UXlFYlk3dmJFXzBOWU5qU1VSR1lxTDdPUm9OaDFxbElNUkE0T05DZTg5Qkw0MFo0UUJiaEpFUDlPQkpKMTZyWTNEVWttSHZvak5qMnVkZTVQQkY2ZnRsS3Q1UQ?oc=5</li>\n<li>日経（円相場、見出しのみ）: https://news.google.com/rss/articles/CBMibEFVX3lxTE9Wa2lkWnhOa3pqZk9zT2tnM1A3ZXIwaXZjMzVpWFBiMXZ0bVVhaS1Tc1dfMnRDYnRJNFc0RUx3dzhTeXd3UG94NjRsQkRKX2lyWjJyT0JBNU9HTWJSYklvUTlqS3RIbmNqUkhfSg?oc=5</li>\n</ul>",
+        "title": "たばこを一生買えない世代、英国で誕生 海外はどう報じた？【7カ国メディア比較 2027/01/02】",
+        "markdownSource": "# 世界と日本のメディア比較 2027年1月2日\n\n## オープニング：2027年1月2日 — 世界と日本のメディア比較\n\n- 2027年1月2日（日本時間）。比較対象は米国・英国・フランス・中国・ロシア・インド・アルゼンチン\n- 取得: 1/2 05:00。海外は米・英・仏・中・露・印が各12件、アルゼンチン枠は6件（中身は Al Jazeera）。国内は8媒体 各12件、海外ニュースの照合用は6媒体 各12件（朝日の国際フィードには国際記事なし）。掲載の判定は取得した範囲のもので、網羅ではない\n- 前半: コンゴの停戦、英国のたばこ法、EU のロシア産 LNG 禁止、米国のイラン攻撃再開の検討、台湾への武器移転を早める米国法、日本の入国カードと松山の韓国人旅行客、各国固有ニュース\n- 後半: キューバ攻撃と国際法、元日の強風、継続特集は長崎の座り込みとフランスの核実験補償、各紙独自ニュース\n\n## 前半 世界: コンゴ東部で1か月の停戦 — ガーディアンは「人道的」、RFIは「カビラ派」\n\n- 12/31 の共同声明。コンゴ民主共和国政府と「国家再建戦線」（FRN）が、北キブ・南キブ両州の一部で戦闘を1か月停止。双方の合意で延長できる\n- エボラ出血熱: 感染1万4324人、死者7270人（コンゴ保健省、東京新聞掲載の記事）\n- 両州の病院の82%で医薬品などが不足（赤十字国際委員会、AP）\n\n| 国 | 媒体・見出し |\n|---|---|\n| 英国 | The Guardian「DR Congo agrees one-month 'humanitarian' ceasefire with rebel groups」（要約のみ） |\n| フランス | RFI「DR Congo and Kabila's rebels begin month of truce after fighting in east」（要約のみ） |\n| インド | The Hans India（AP／PTI 配信）「Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid」 |\n| 米国・中国・ロシア・アルゼンチン | 確認できず |\n\n- 日本6媒体: 取得した範囲では確認できず。6媒体の外では東京が「コンゴ紛争、１カ月間の停戦合意　エボラ出血熱の流行地で支援促進」\n- **相手の呼び方**: RFI は「カビラ前大統領が率いる反政府勢力」、The Guardian は反政府勢力の連合。\n- **期間の差**: WHO のテドロス事務局長が12月に求めたのは少なくとも6か月の停戦（東京）。\n- **外れた州**: イトゥリ州は対象外（AP）。\n\n## 前半 世界: 英国、2009年以降生まれにたばこを売らない — フランス24は「煙のない世代」、RTは「生涯の販売禁止」\n\n- 1/1 施行。2009年1月1日以降に生まれた人への販売を生涯禁止。喫煙そのものは違法ではなく、電子たばこは対象外（18歳以上は購入可）\n- 欧州で初、世界ではモルディブに次ぐ2例目。ニュージーランドは2022年に成立させ、後の政権が撤回\n\n| 国 | 媒体・見出し |\n|---|---|\n| フランス | France 24「UK enforces \"smoke-free generation\" law」 |\n| ロシア | RT「First European country introduces lifetime cigarette sales ban」 |\n| 中国 | Xinhua「Britain becomes first European country to implement generational tobacco sales ban」（見出しのみ） |\n| カタール（補足） | Al Jazeera「Groundbreaking law to create 'smoke-free' generation in the UK comes into force」 |\n| 台湾（補足） | Storm Media「Britain Bans Tobacco Sales for Life to Anyone Born in 2009 or Later」 |\n| 英国・米国・インド・アルゼンチン | 確認できず |\n\n- 日本6媒体: 取得した範囲では確認できず（FNN と時事通信には記事あり）\n- **見出しの軸**: France 24 と Al Jazeera は「煙のない世代」という目標、RT と Storm Media は「生涯」続く販売禁止。\n- **数字**: 18〜25歳で喫煙を始める人は1日約360人、年13万人超（ロンドン大学ユニバーシティ・カレッジの推計）。\n- **店の負担**: 違反は200ポンドの定額の罰金（北アイルランドは250ポンド）。たばこ会社と小売りは闇市場と年齢確認の難しさを警告、コンビニの業界団体は「準備はできる」。\n\n## 前半 世界: EU、ロシア産LNGを全面禁止 — キーウ・インディペンデントは「最大の市場を失う」、タス通信は欧州の在庫減\n\n- 1/1 から長期契約の分も禁止。27加盟国すべてが対象で例外なし。パイプラインのガスは遅くとも11/1までに終了\n- 2026年1〜11月、ロシアは EU の LNG 輸入の15%で2位。1位は米国の63%\n\n| 国 | 媒体・見出し |\n|---|---|\n| ロシア | TASS（12/28）「Gas reserves in European UGS to decline even faster after Russian LNG phase-out — Novak」 |\n| ウクライナ（補足） | Kyiv Independent「Russia loses largest LNG market as EU ban takes effect」 |\n| ギリシャ（補足） | To Vima「EU Ends Russian LNG Imports, But Pipeline Gas Still Flows」 |\n| 米国・英国・フランス・中国・インド・アルゼンチン | 確認できず |\n\n| 日本の媒体 | 見出し |\n|---|---|\n| NHK | 「EU ロシア産LNGの輸入を1月1日から全面的に禁止」 |\n| 朝日・毎日・産経・読売・日経 | 取得した範囲では確認できず |\n\n- **困るのは誰か**: Kyiv Independent は年110億ユーロの市場を失うロシア、TASS は在庫が減る欧州。\n- **発言**: ヨルゲンセン欧州委員は「ロシア産 LNG は永久に EU から締め出される」、ロシアのノバク副首相は「エネルギーの自殺」。\n- **行き先**: ロシアの販売はアジアへ移るという専門家の見方。ただし氷の海を進む専用船は15隻だけ（To Vima）。\n- **欧州の弱み**: 寒さとホルムズ海峡の混乱が続けば、3月末に在庫が10%を割るおそれ（IEA、To Vima）。\n\n## 前半 世界: 米国、イラン攻撃の再開を検討 — タス通信は「3日で2回目の会合」、読売は「打ち消し」\n\n- 12/31 夜、トランプ大統領は「差し迫ったものはない」と発言。12/30 の安全保障の会合では最終決定なし\n- 1/1、英外務省が治安情勢を理由に在イラン大使館の職員を一時退避。業務は遠隔で継続\n- トランプ氏は Axios の取材に、まだ決めていないと回答（FNN）\n\n| 国 | 媒体・見出し |\n|---|---|\n| 英国 | BBC「Staff temporarily pulled out of UK embassy in Iran, says Foreign Office」（見出しのみ） |\n| 米国 | NPR「Trump weighs new attacks on Iran. And, what the world can expect for the year ahead」（要約のみ） |\n| 中国 | CGTN「Trump weighs new strikes on Iran, US media report」（見出しのみ） |\n| ロシア | TASS「Trump to hold second cabinet meeting on Iran in three days — news outlet」 |\n| インド | The Times of India「'He is considering another dust off': Trump discusses Iran with Eisenkot」（要約のみ） |\n| イスラエル（補足） | Ynetnews「Israeli security official: 'We cannot strike Iran alone'; Britain evacuates embassy staff」 |\n| フランス・アルゼンチン | 確認できず |\n\n| 日本の媒体 | 見出し |\n|---|---|\n| 読売（見出しのみ） | 「トランプ米大統領、イラン攻撃再開検討との報道打ち消し…一方でカストロ家の失脚示唆『キューバ離れる』とも」 |\n| NHK・朝日・毎日・産経・日経 | 取得した範囲では確認できず |\n\n- **見出しの向き**: 読売は検討報道の打ち消し、TASS は続く会合、BBC は大使館の退避。\n- **攻撃の形**: 攻撃する場合はイスラエルも参加する見通し（TASS が Axios を引用）。\n- **次の動き**: カタール・トルコ・サウジアラビア・エジプト・パキスタンの外相が1/3にテヘランを訪問する予定（TASS）。\n\n## 前半 世界: 日本が関わる国際ニュース — 台湾への武器移転を早める米国の新法、手続きの検討対象に日本も\n\n- 12/30、トランプ大統領が「PORCUPINE 法」に署名。英語でヤマアラシの意味\n- 台湾への対象の武器売却で、議会への通知期間を30日から15日に短縮\n- 第三国が米国製の装備を台湾へ移すとき、条件を満たせば大統領の事前同意が不要に\n\n| 国・地域 | 媒体 | 見出し |\n|---|---|---|\n| 台湾 | Focus Taiwan | 「Trump signs law to streamline arms sales to Taiwan」 |\n| 台湾 | Taipei Times | 「Trump signs law to expedite Taiwan arms sales」 |\n| 香港 | South China Morning Post（見出しのみ） | 「How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers」 |\n| 中国 | Xinhua（12/31） | 「Chinese defense spokesperson urges U.S. to stop arming Taiwan」 |\n| 日本 | 産経（見出しのみ） | 「トランプ氏、台湾防衛支援『ヤマアラシ法案』署名 米国などによる米国製装備移転を迅速化」 |\n\n- **日本の位置**: 国務省は、NATO 加盟国・日本・オーストラリア・韓国・ニュージーランド・イスラエルからの移転を早める手続きを検討する。義務づけたのは検討まで（Focus Taiwan）。\n- **見出しの差**: 台湾の2媒体は売却の手続き、SCMP は同盟国からの移転も、Xinhua は武器供与の停止要求。\n- 日本6媒体で確認できたのは産経のみ。\n\n## 前半 世界: 海外が見た日本 — 入国カードの「法令を守るつもりがありますか」と、松山に通う韓国の旅行客\n\n| 媒体 | 引用した相手 | 見たもの |\n|---|---|---|\n| SBS（韓国、12/28） | 出入国在留管理庁、朝日新聞、研究者 | 入国カードの新しい設問 |\n| Unseen Japan（日本情報の独立系サイト、12/6） | 研究者、入管庁 | 「いいえ」と答えた場合の扱い |\n| Travelling for Business（英国、12/31） | 法務省の様式 | 開始日は1/29（SBS と Unseen Japan は「1月から」） |\n| Seoul Economic Daily（韓国、12/17） | 朝日新聞、日本の観光統計 | 松山に集まる韓国の旅行客 |\n\n- **設問**: 「Do you intend to comply with Japanese laws and regulations?」。「いいえ」でも自動で拒否はされず、入国審査官が事情を聞く\n- **きっかけ**: 7月の国会で日本保守党の北村晴男議員が、イスラム法を日本の法律より優先する外国人がいると発言。入管庁は、特定の宗教を狙ったものではないと説明（SBS）\n- **違和感**: 早稲田大の田辺俊介教授は、外国人だけに問う法的根拠がないと批判。世論が過熱すれば、高度な人材が来なくなるとも（SBS）\n- **別の声**: 中央大の四方光教授は、旅先なら何をしてもいいと考える人への注意喚起にすぎないという見方（SBS）\n- **良さ**: 韓国と松山空港を結ぶ直行便は2019年の週3便から21便へ、1月は24便。愛媛の外国人宿泊者の42%が韓国から。市内のカフェでは週末の客100人のうち70人\n- 日本6媒体: 朝日が入国カードと松山を報じたと、SBS と Seoul Economic Daily が引用\n\n## 前半 世界: 各国固有ニュース\n\n- **米国（NPR、要約のみ）**: 首都の計画委員会が、大みそかの長時間の会合でトランプ氏の建設計画を前進。民主党が委員会の議席を増やす数日前\n- **英国（BBC、見出しのみ／Ofgem）**: 光熱費の上限が26%上昇。標準的な世帯で年1723ポンドから2166ポンドへ\n- **フランス（France 24）**: 嵐「エリック」で約55万世帯が停電、最大で時速140キロの突風\n- **中国（CGTN）**: 2026年1〜9月の外国人の入国は3450万回で約19%増、77%超がビザ免除\n- **ロシア（TASS、フィンランドの Yle を引用）**: フィンランドが NATO の防空の枠組みに参加、レーダーや衛星の情報を共有\n- **インド（The Times of India、要約のみ）**: カシミールの雪崩で、17歳の少年を5日ぶりに救出。父親は死亡\n- アルゼンチン: 取得した範囲では新しい記事を確認できず\n\n## 後半 国内: キューバ攻撃と国際法 — 産経は「幻想」か、赤旗は専門家100人超の「明らかに違法」\n\n| 媒体 | 見出し |\n|---|---|\n| 産経（見出しのみ） | 「国際法は『幻想』か 米のキューバ攻撃で露呈する限界 『弱肉強食』の時代再来の懸念」 |\n| 産経（見出しのみ） | 「キューバ攻撃が『台湾有事』誘発の懸念 トランプ氏発言も物議 不穏な『27年』へ」 |\n| 赤旗 | 「キューバ攻撃 『明らかに違法』/米の国際法専門家１００人超」 |\n| 赤旗 | 「超党派議連、キューバ攻撃抗議/日本政府に人道支援強化要請」 |\n| 東京（見出しのみ） | 「未明のハバナで『あ、これは来たな』…キューバ在住27年の日本人が見た、米軍攻撃を受けた街」 |\n| 毎日（見出しのみ） | 「米とキューバの軍事力の差、どのくらい？『勝算見いだすなら…』」 |\n| 読売（見出しのみ） | 「トランプ大統領、キューバ無人機が自らの邸宅を『標的にする可能性ある』と情報を得ていたと明かす」 |\n| NHK・朝日・日経 | 取得した範囲では確認できず |\n\n- **法の描き方**: 産経は国際法の限界を問い、赤旗は国際法に照らして違法とする公開書簡を伝えた。\n- **書簡の中身**: 武力行使の例外は安保理の承認か自衛だけで、今回はどちらにも当たらない。国防総省の元次席法務顧問らが署名。ベネズエラ、イランに続く2026年で3回目の侵略と指摘（赤旗）。\n- **日本政府への注文**: 石破茂前首相が会長の人道外交議員連盟が、追加攻撃をしないよう米国に求めることなどを外務省に要請（赤旗）。\n- **前回との違い**: 12/30 は各紙の社説。今回は国際法の専門家、国会議員、現地の日本人。\n\n## 後半 国内: 元日の強風 — 朝日は関東各地、毎日は「バリバリバリ」、東京は現場の目撃者\n\n| 媒体 | 見出し |\n|---|---|\n| 朝日（見出しのみ） | 「元日から関東各地で強風相次ぐ　明治神宮では倒木で複数のけが人」 |\n| 朝日（見出しのみ） | 「ニューイヤー駅伝、突風で4人けが　発着地点でテントや看板吹き飛ぶ」 |\n| 朝日（見出しのみ） | 「広島の神社で高さ15m余の木が倒れる　参拝者ら3人搬送、意識あり」 |\n| 毎日（見出しのみ） | 「根元から『バリバリバリ』　明治神宮、5人けが　ほかにも倒木か」 |\n| 毎日（見出しのみ） | 「強風で6人けが　観客一時退避、表彰式中止に　ニューイヤー駅伝」 |\n| 東京 | 「明治神宮で倒木５人けが　強風が影響か」 |\n| 読売（12/31、見出しのみ） | 「１月１日から２日に日本海側中心に大雪予想、Ｕターンラッシュに影響か…北海道は猛吹雪の見通し」 |\n| NHK・赤旗・産経・日経 | 取得した範囲では確認できず |\n\n- **明治神宮**: 1/1 午後1時40分ごろ119番通報。40〜60代の男女5人が搬送、命に別条なし（東京）。\n- **見出しの選び方**: 朝日は関東の広がり、毎日は木が折れる音と人数、東京の本文は65歳の目撃者の「怖い」。\n- **数字の差**: ニューイヤー駅伝のけが人は、朝日（1/1 13:51配信）が4人、毎日（同20:27）が6人。\n\n## 後半 国内: 継続特集 — 長崎の元日の座り込みと、フランスの核実験補償\n\n| 媒体 | 見出し・内容 |\n|---|---|\n| NHK（冒頭のみ） | 「元日に核兵器廃絶求め被爆者らが座り込み 長崎」。平和公園に被爆者や市民ら60人余り |\n| 赤旗 | 「米キューバ攻撃　許せないと宣伝」。兵庫県憲法共同センターが12/30、神戸・元町で100人 |\n| 朝日・毎日・東京・産経・読売・日経 | 取得した範囲では確認できず |\n| フランス RFI（1/1、要約のみ） | 「France clears way for more victims of its nuclear tests to claim compensation」 |\n| フランス LCP（議会チャンネル） | 基準をなくす法案の 12/1 の国民議会の採決。賛成203、反対0、棄権99 |\n\n- **訴えた相手**: 長崎は核兵器の廃絶、神戸は首相に「断固抗議せよ」。\n- **フランスの核実験**: 1966〜1996年にポリネシアで193回（LCP）。被曝線量の基準で退けられた請求が数百件あり、その基準をなくす（RFI）。\n- **残る争い**: 政府の報道官は「すべてのがんが核実験のせいではない」（LCP）。アルジェリアの被害者には大きな壁が残る（RFI）。\n- **前回との違い**: 1/1 は憲法施行80年の論説の言葉。今回は被爆者の行動と、核実験の被害者への補償。\n\n## 後半 国内: 各紙独自ニュース\n\n- **NHK**: 「こどもNISA」が1月開始。つみたて投資枠の年齢制限をなくし、0〜17歳も利用可能に（冒頭のみ）\n- **朝日**: 元日に火災相次ぐ、7人死亡。横浜、長野、福島の住宅から出火（見出しのみ）\n- **毎日**: 苦境越えGMO連覇、新人・黒田朝日が激走。ニューイヤー駅伝（見出しのみ）\n- **東京**: 日本語指導が必要な児童生徒は過去最多の8.5万人、教員が不足（冒頭のみ）\n- **赤旗**: 生活保護も車保有可、ひとり親の保育所送迎にも（見出しのみ）\n- **産経**: 「副首都構想、実現へ進展期待」関西同友会の代表幹事が年頭所感（見出しのみ）\n- **読売**: 日本で民間初の月面着陸を目指すアイスペース、北九州市に着陸船の製造拠点、3度目の挑戦へ（見出しのみ）\n- **日経**: ドル円相場が40年ぶりに160円台で越年（見出しのみ）\n\n## まとめ\n\n- お正月にご視聴ありがとうございました。また明日\n\n## 参考ソース\n\n- The Guardian（コンゴ、要約のみ）: https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups\n- RFI（コンゴ、要約のみ）: https://www.rfi.fr/en/africa/20270101-dr-congo-and-kabila-s-rebels-begin-month-of-truce-after-fighting-in-east\n- The Hans India／AP（コンゴ）: https://www.thehansindia.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid-1158240\n- 東京（コンゴ）: https://www.tokyo-np.co.jp/article/538561\n- France 24（たばこ）: https://www.france24.com/en/uk-enforces-smoke-free-generation-law\n- RT（たばこ）: https://rt-english.com/news/650885-uk-tobacco-sale-ban/\n- Xinhua（たばこ、見出しのみ）: https://english.news.cn/20270101/c713000384f444e7902d491c0604410e/c.html\n- Al Jazeera（たばこ）: https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force\n- Storm Media（たばこ）: https://world.storm.mg/articles/1196681\n- FNN（たばこ）: https://news.yahoo.co.jp/articles/334153babe7a6553ba7b398cca8974a6b9cf6700\n- 時事通信（たばこ、2026年4月）: https://www.jiji.com/jc/article?k=2026042400207&g=int\n- Kyiv Independent（LNG）: https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/\n- To Vima（LNG）: https://www.tovima.com/world/eu-ends-russian-lng-imports-but-pipeline-gas-still-flows/\n- TASS（LNG、12/28）: https://tass.com/economy/2242277\n- NHK（LNG、冒頭のみ）: https://news.web.nhk/newsweb/na/nd-20270101de99853\n- BBC（大使館の退避、見出しのみ）: https://www.bbc.co.uk/news/articles/cv4gg681zw37o\n- NPR（イラン、要約のみ）: https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027\n- TASS（イランの会合）: https://tass.com/world/2244129\n- TASS（英国の退避）: https://tass.com/world/2244131\n- The Times of India（イラン、要約のみ）: https://timesofindia.indiatimes.com/world/us/he-is-considering-another-dust-off-donald-trump-discusses-iran-with-israel-pm-eisenkot-amid-fresh-strike-speculation/articleshow/137231448.cms\n- Ynetnews（イラン）: https://www.ynetnews.com/article/hk3sbwhzml\n- FNN（トランプ氏の発言）: https://news.yahoo.co.jp/articles/fae03c7b9b3ed322ab68b5695cc933d2ebb2a2b8\n- 読売（イラン、見出しのみ）: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vNXd2VDh6LXQwUWkwNGx2VHBjYUl1dTJVdkxIQjdiZXhOWFI4RHFmWm1Ia0ZSRjNsU1RYMU05cm1TSmw4bEpmQ0tTU1lkb01rS0VwRE80VFNnM2dFWXpXVTlR?oc=5\n- URL未取得（見出しのみ）: CGTN（イラン）\n- Focus Taiwan（台湾への武器移転）: https://focustaiwan.tw/politics/202612310005\n- Taipei Times（台湾への武器移転）: https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870425\n- South China Morning Post（台湾への武器移転、見出しのみ）: https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers\n- Xinhua（中国国防省）: https://english.news.cn/20261231/2397d1c4826246c7b7b13ce6527aa6bd/c.html\n- 産経（ヤマアラシ法案、見出しのみ）: https://news.google.com/rss/articles/CBMidkFVX3lxTE5iNDVxMUl2XzVpYUN4RE1feTZkOERycndPMTlEZWxyc1lpb0U4NnhNZ1VMdUhQd1hoUzRqOS1IZkwtVTllN1R3M3R6S2VLMUJJSDNFWWRuWl9XVVJCb3E1cHdGb0l0bWhUMzBPQUFId1B0ZDNIalE?oc=5\n- SBS（入国カード）: https://news.sbs.co.kr/english/article.do?news_id=N1008912830\n- Unseen Japan（入国カード）: https://unseen-japan.com/japan-entry-card-obey-law/\n- Travelling for Business（入国カード）: https://travellingforbusiness.co.uk/news/japan-arrival-card-law-question/\n- Seoul Economic Daily（松山）: https://en.sedaily.com/world/2026/12/17/weak-yen-pushes-korean-visits-to-japan-past-10-million-for\n- NPR（首都の計画委員会、要約のみ）: https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans\n- BBC（光熱費、見出しのみ）: https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo\n- Ofgem（光熱費）: https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027\n- France 24（嵐エリック）: https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow\n- CGTN（外国人の入国）: https://news.cgtn.com/news/2026-12-31/-ChinaTravel-to-Chinamaxxing-China-s-Inbound-Tourism-in-2026-1Tk2jcNgARa/p.html\n- TASS（フィンランド）: https://tass.com/world/2244133\n- The Times of India（少年の救出、要約のみ）: https://timesofindia.indiatimes.com/india/teenager-rescued-after-5-days-buried-under-snow-wreckage-in-north-kashmir/articleshow/137232328.cms\n- 産経（国際法、見出しのみ）: https://news.google.com/rss/articles/CBMidkFVX3lxTFBPWkVMUGNSMmRDQURvRkU3SUp1a2FuVDB2VklKOTg4TFNsZC1YcW1uMGdzNDNQZnlEZFNfd3FtanJRUWZJTmliVWdIS25tdkRpQ2M3TW5scmkzbk5zd3BKbFhEbmlBbEJWT051TnFyZEhzODZhTGc?oc=5\n- 産経（台湾有事の懸念、見出しのみ）: https://news.google.com/rss/articles/CBMidkFVX3lxTFB2THJOdWptZTBOb1BWZEpQajcwYTB3RmRxbTc2UjBvTXkwdEN4dDlJM0NVaUNBRW1xQURSLTNGVjF1TkJ1WlRQdndsdGRxWUlIaGZzaEwtWUIwSWlMS1puUndnU1BqVktwTGZzVWNQcU9DS1lyUVE?oc=5\n- 赤旗（国際法の専門家）: https://www.jcp.or.jp/akahata/aik26/2027-01-01/2027010102_03_0.php\n- 赤旗（超党派議連）: https://www.jcp.or.jp/akahata/aik26/2027-01-01/2027010102_02_0.php\n- 東京（ハバナの日本人、見出しのみ）: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WZzVvbElUMkFobWZJLXRva0lSM3BVMGtQTWQ0UmIwS3h3S25ieHZtanhiclJiQzZkNlFBbDFmVFl1NDRwWFFzQU93WHlSV2dEU3ow?oc=5\n- 毎日（軍事力の差、見出しのみ）: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UNkF4X1RLZjFrSXlzVzFPcDlTbm5LNkZQZzlkV3BnYTVtQWlfWDUwYUlydC10aFRqX1hkMlM1YXBmSnpIcC1xckg2RzRhMXVCWEc1WDdaS3dHOXljRUJUdEpIcVQzZ29S?oc=5\n- 読売（無人機、見出しのみ）: https://news.google.com/rss/articles/CBMiYkFVX3lxTFByX1FNTkdDNWZJQmhKNDRva0JLUWdjeTRvMjM4U05zeFVNNzBWUnV4RTdERVBqQTRhamtmcUt5RDdOLVZQSE1UNWxmZXQyN2dxRVBhTnRnajE3SE1INGxGZG1B?oc=5\n- 朝日（関東の強風、見出しのみ）: http://www.asahi.com/articles/ASW1124MWW11OXIE00CM.html\n- 朝日（ニューイヤー駅伝、見出しのみ）: http://www.asahi.com/articles/ASW111H3LW11UTIL002M.html\n- 朝日（広島の神社、見出しのみ）: http://www.asahi.com/articles/ASW11162DW11PITB001M.html\n- 毎日（明治神宮、見出しのみ）: https://mainichi.jp/articles/20270101/k00/00m/040/160000c\n- 毎日（駅伝の強風、見出しのみ）: https://mainichi.jp/articles/20270101/k00/00m/050/142000c\n- 東京（明治神宮）: https://www.tokyo-np.co.jp/article/538536\n- 読売（大雪予想、見出しのみ）: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ud1BNcnFWZ251WGdqU3lLN19lU2tYUnZnUzlTRUttcHF2TVNxM3p6a1JsSDhEN3hTTkFRcy1wWUtrYmoxbUpTLXNYb1F1bjJMeVZfOW44MkE5NHVQRnVJYjdBVWJZQQ?oc=5\n- NHK（長崎の座り込み、冒頭のみ）: https://news.web.nhk/newsweb/na/nd-20270101de00007\n- 赤旗（神戸の宣伝）: https://www.jcp.or.jp/akahata/aik26/2027-01-01/2027010121_02_0.php\n- RFI（核実験の補償、要約のみ）: https://www.rfi.fr/en/france/20270101-france-clears-way-for-more-victims-of-its-nuclear-tests-to-claim-compensation\n- LCP（核実験の補償）: https://lcp.fr/actualites/indemnisation-des-victimes-d-essais-nucleaires-au-terme-d-un-bras-de-fer-avec-le\n- NHK（こどもNISA、冒頭のみ）: https://news.web.nhk/newsweb/na/nd-20261231de99628\n- 朝日（元日の火災、見出しのみ）: http://www.asahi.com/articles/ASW1112M7W11UTIL001M.html\n- 毎日（GMO連覇、見出しのみ）: https://mainichi.jp/articles/20270101/k00/00m/050/164000c\n- 東京（日本語指導、冒頭のみ）: https://www.tokyo-np.co.jp/article/537686\n- 赤旗（生活保護の車保有、見出しのみ）: https://news.google.com/rss/articles/CBMidEFVX3lxTE56WDUwZ0FWQU9WNVM4bUFkQXpFRUFhT2lYd1RjRzBMOUs2ZzNaeU1BdGNZNGpDa0JjempfMTI3cko2NXBuWW1uek5WS2d0aklmWml4M2JlZUFXWkwzRlNJeUgxNkhUS1BFUHh5SnV3Nll1OW1I?oc=5\n- 産経（副首都構想、見出しのみ）: https://news.google.com/rss/articles/CBMijAFBVV95cUxORjlqRktkNjUxQzZxdllDUGZuMmw3MjVyZ1M5ZWRhSkVITG5RUnJiRFJaM21yaUE5el9HdWNXYWlmMk5BQ1VPTUgwODlxMDdWdENJYXBZajZyMUxyWXkwYnJBQ0tNemFVOXNBVDEwRXM4RW5KRWZwc2RCaUFsdUpuZERTVkVrdUVoVjZXSQ?oc=5\n- 読売（アイスペース、見出しのみ）: https://news.google.com/rss/articles/CBMickFVX3lxTE4taktsVXR5cDVzSmRqNUp0UXlFYlk3dmJFXzBOWU5qU1VSR1lxTDdPUm9OaDFxbElNUkE0T05DZTg5Qkw0MFo0UUJiaEpFUDlPQkpKMTZyWTNEVWttSHZvak5qMnVkZTVQQkY2ZnRsS3Q1UQ?oc=5\n- 日経（円相場、見出しのみ）: https://news.google.com/rss/articles/CBMibEFVX3lxTE9Wa2lkWnhOa3pqZk9zT2tnM1A3ZXIwaXZjMzVpWFBiMXZ0bVVhaS1Tc1dfMnRDYnRJNFc0RUx3dzhTeXd3UG94NjRsQkRKX2lyWjJyT0JBNU9HTWJSYklvUTlqS3RIbmNqUkhfSg?oc=5\n",
+        "timeline": {
+          "version": 1,
+          "source": "tts_voicevox",
+          "fps": 30,
+          "totalFrames": 24651,
+          "audioDurationSec": 821.692,
+          "cues": [
+            {
+              "speaker": "A",
+              "text": "2027年1月2日、「世界と日本のメディア比較」なのだ。エボラが広がるコンゴの東部で、1か月だけ戦闘が止まることになったのだ。",
+              "section": "オープニング：2027年1月2日 — 世界と日本のメディア比較",
+              "startFrame": 18,
+              "endFrame": 380
+            },
+            {
+              "speaker": "B",
+              "text": "1か月で支援は届くのか。たばこを一生買えない世代が生まれたイギリス、日本の入国カードの新しい質問も取り上げるわ。",
+              "section": "オープニング：2027年1月2日 — 世界と日本のメディア比較",
+              "startFrame": 387,
+              "endFrame": 659
+            },
+            {
+              "speaker": "A",
+              "text": "後半は、キューバ攻撃と国際法、そして長崎の被爆者の元日なのだ。",
+              "section": "オープニング：2027年1月2日 — 世界と日本のメディア比較",
+              "startFrame": 667,
+              "endFrame": 861
+            },
+            {
+              "speaker": "B",
+              "text": "コンゴ民主共和国の政府と、反政府勢力の連合「国家再建戦線」が、大みそかに共同声明を出したわ。北キブ州と南キブ州の一部で、戦闘を1か月止めるの。",
+              "section": "前半 世界: コンゴ東部で1か月の停戦 — ガーディアンは「人道的」、RFIは「カビラ派」",
+              "startFrame": 879,
+              "endFrame": 1290
+            },
+            {
+              "speaker": "A",
+              "text": "コンゴ保健省によると、エボラ出血熱の感染は1万4324人、死者は7270人なのだ。この停戦、見出しはどこが違うのだ？",
+              "section": "前半 世界: コンゴ東部で1か月の停戦 — ガーディアンは「人道的」、RFIは「カビラ派」",
+              "startFrame": 1298,
+              "endFrame": 1696
+            },
+            {
+              "speaker": "B",
+              "text": "イギリスのガーディアンは「人道的」な停戦。フランスのRFIは「カビラの反政府勢力」と書いて、前の大統領が率いる組織だと前に出したわ。",
+              "section": "前半 世界: コンゴ東部で1か月の停戦 — ガーディアンは「人道的」、RFIは「カビラ派」",
+              "startFrame": 1704,
+              "endFrame": 2060
+            },
+            {
+              "speaker": "A",
+              "text": "インドのハンス・インディアが載せたAP通信の記事は、病院の話が詳しいのだ。2つの州の病院の82%で、医薬品などが足りないのだ。",
+              "section": "前半 世界: コンゴ東部で1か月の停戦 — ガーディアンは「人道的」、RFIは「カビラ派」",
+              "startFrame": 2067,
+              "endFrame": 2454
+            },
+            {
+              "speaker": "B",
+              "text": "12月27日に着いた支援の荷物は、ふだんなら数時間の道のりに5日かかったの。赤十字国際委員会の説明よ。",
+              "section": "前半 世界: コンゴ東部で1か月の停戦 — ガーディアンは「人道的」、RFIは「カビラ派」",
+              "startFrame": 2462,
+              "endFrame": 2740
+            },
+            {
+              "speaker": "A",
+              "text": "薬があっても、患者に届くまでが遠いのだ。政府の報道官は「ようやく人々に一息」と書いたのだ。",
+              "section": "前半 世界: コンゴ東部で1か月の停戦 — ガーディアンは「人道的」、RFIは「カビラ派」",
+              "startFrame": 2747,
+              "endFrame": 3023
+            },
+            {
+              "speaker": "B",
+              "text": "ただ、WHOのテドロス事務局長が12月に求めたのは、少なくとも6か月の停戦だったわ。イトゥリ州も、今回の対象から外れているの。",
+              "section": "前半 世界: コンゴ東部で1か月の停戦 — ガーディアンは「人道的」、RFIは「カビラ派」",
+              "startFrame": 3031,
+              "endFrame": 3357
+            },
+            {
+              "speaker": "A",
+              "text": "日本の6媒体では、取得した範囲で確認できなかったのだ。東京新聞は、支援の促進を見出しにして伝えているのだ。",
+              "section": "前半 世界: コンゴ東部で1か月の停戦 — ガーディアンは「人道的」、RFIは「カビラ派」",
+              "startFrame": 3365,
+              "endFrame": 3670
+            },
+            {
+              "speaker": "A",
+              "text": "イギリスで元日から、2009年以降に生まれた人へのたばこの販売が、一生禁止になったのだ。20歳になっても、50歳になっても買えないのだ。",
+              "section": "前半 世界: 英国、2009年以降生まれにたばこを売らない — フランス24は「煙のない世代」、RTは「生涯の販売禁止」",
+              "startFrame": 3688,
+              "endFrame": 4046
+            },
+            {
+              "speaker": "B",
+              "text": "吸うこと自体は違法ではなく、電子たばこも対象の外よ。ヨーロッパで初めて、世界ではモルディブに次ぐ2例目なの。",
+              "section": "前半 世界: 英国、2009年以降生まれにたばこを売らない — フランス24は「煙のない世代」、RTは「生涯の販売禁止」",
+              "startFrame": 4054,
+              "endFrame": 4301
+            },
+            {
+              "speaker": "A",
+              "text": "フランス24の見出しは「煙のない世代」という目標、ロシアのRTは「生涯の販売禁止」という規制の中身なのだ。",
+              "section": "前半 世界: 英国、2009年以降生まれにたばこを売らない — フランス24は「煙のない世代」、RTは「生涯の販売禁止」",
+              "startFrame": 4309,
+              "endFrame": 4642
+            },
+            {
+              "speaker": "B",
+              "text": "アルジャジーラは、18歳から25歳でたばこを吸い始める人が、1日に360人、1年で13万人を超えるという推計を紹介したわ。入口で止める狙いなのね。",
+              "section": "前半 世界: 英国、2009年以降生まれにたばこを売らない — フランス24は「煙のない世代」、RTは「生涯の販売禁止」",
+              "startFrame": 4649,
+              "endFrame": 5040
+            },
+            {
+              "speaker": "A",
+              "text": "台湾のストーム・メディアは店の側も書いたのだ。違反すると200ポンドの罰金で、店員は客が生まれた年まで確かめるのだ。",
+              "section": "前半 世界: 英国、2009年以降生まれにたばこを売らない — フランス24は「煙のない世代」、RTは「生涯の販売禁止」",
+              "startFrame": 5048,
+              "endFrame": 5364
+            },
+            {
+              "speaker": "B",
+              "text": "たばこ会社や小売りは、闇市場が広がると警告しているわ。ニュージーランドは似た法律を2022年に作ったけれど、後の政権が撤回したの。",
+              "section": "前半 世界: 英国、2009年以降生まれにたばこを売らない — フランス24は「煙のない世代」、RTは「生涯の販売禁止」",
+              "startFrame": 5371,
+              "endFrame": 5685
+            },
+            {
+              "speaker": "B",
+              "text": "EUは元日から、ロシア産のLNG、液化天然ガスの輸入を全面的に禁じたわ。長期契約の分も含めて、27の加盟国に例外はないの。",
+              "section": "前半 世界: EU、ロシア産LNGを全面禁止 — キーウ・インディペンデントは「最大の市場を失う」、タス通信は欧州の在庫減",
+              "startFrame": 5703,
+              "endFrame": 6051
+            },
+            {
+              "speaker": "A",
+              "text": "ウクライナのキーウ・インディペンデントは「ロシアが最大の市場を失う」なのだ。2026年の取引は、推計で110億ユーロもあったのだ。",
+              "section": "前半 世界: EU、ロシア産LNGを全面禁止 — キーウ・インディペンデントは「最大の市場を失う」、タス通信は欧州の在庫減",
+              "startFrame": 6058,
+              "endFrame": 6424
+            },
+            {
+              "speaker": "B",
+              "text": "ロシアのタス通信は12月28日、ヨーロッパのガスの在庫がさらに速く減るという、ノバク副首相の見方を見出しにしたわ。副首相は「エネルギーの自殺」とも言ったの。",
+              "section": "前半 世界: EU、ロシア産LNGを全面禁止 — キーウ・インディペンデントは「最大の市場を失う」、タス通信は欧州の在庫減",
+              "startFrame": 6432,
+              "endFrame": 6806
+            },
+            {
+              "speaker": "A",
+              "text": "困るのはロシアか、ヨーロッパか、見出しが逆を向いているのだ。EUの輸入先は去年11月までで、1位のアメリカが63%、ロシアは15%で2位だったのだ。",
+              "section": "前半 世界: EU、ロシア産LNGを全面禁止 — キーウ・インディペンデントは「最大の市場を失う」、タス通信は欧州の在庫減",
+              "startFrame": 6814,
+              "endFrame": 7270
+            },
+            {
+              "speaker": "B",
+              "text": "ギリシャのト・ヴィマは、両方の弱みを書いたわ。寒さとホルムズ海峡の混乱が続けば、3月末に在庫が10%を割るおそれがあるという、国際エネルギー機関の警告も載せたの。",
+              "section": "前半 世界: EU、ロシア産LNGを全面禁止 — キーウ・インディペンデントは「最大の市場を失う」、タス通信は欧州の在庫減",
+              "startFrame": 7277,
+              "endFrame": 7677
+            },
+            {
+              "speaker": "A",
+              "text": "ロシアの側は、売り先がアジアへ移ると見られているのだ。でも、氷の海を進む専用の船は15隻しかないのだ。",
+              "section": "前半 世界: EU、ロシア産LNGを全面禁止 — キーウ・インディペンデントは「最大の市場を失う」、タス通信は欧州の在庫減",
+              "startFrame": 7684,
+              "endFrame": 7972
+            },
+            {
+              "speaker": "B",
+              "text": "日本の6媒体で確認できたのは、NHKの1本。ロシアに圧力を強めるため、という説明よ。",
+              "section": "前半 世界: EU、ロシア産LNGを全面禁止 — キーウ・インディペンデントは「最大の市場を失う」、タス通信は欧州の在庫減",
+              "startFrame": 7980,
+              "endFrame": 8220
+            },
+            {
+              "speaker": "B",
+              "text": "トランプ大統領は大みそかの夜、イランについて「差し迫ったものはない」と話したわ。攻撃の再開を検討していると、報じられたあとの発言よ。",
+              "section": "前半 世界: 米国、イラン攻撃の再開を検討 — タス通信は「3日で2回目の会合」、読売は「打ち消し」",
+              "startFrame": 8238,
+              "endFrame": 8568
+            },
+            {
+              "speaker": "A",
+              "text": "読売の見出しは、報道を「打ち消し」なのだ。ところがタス通信は、3日間で2回目のイランの会合がある、という見出しなのだ。",
+              "section": "前半 世界: 米国、イラン攻撃の再開を検討 — タス通信は「3日で2回目の会合」、読売は「打ち消し」",
+              "startFrame": 8575,
+              "endFrame": 8914
+            },
+            {
+              "speaker": "B",
+              "text": "イギリスは元日、治安を理由に大使館の職員を一時的に退避させたの。BBCもタス通信も見出しにしているわ。",
+              "section": "前半 世界: 米国、イラン攻撃の再開を検討 — タス通信は「3日で2回目の会合」、読売は「打ち消し」",
+              "startFrame": 8921,
+              "endFrame": 9179
+            },
+            {
+              "speaker": "A",
+              "text": "イスラエルのワイネットは「単独ではイランを攻撃できない」という、自国の安全保障当局者の言葉なのだ。タス通信は、攻撃ならイスラエルも加わる見通しだと、アメリカの報道を引いたのだ。",
+              "section": "前半 世界: 米国、イラン攻撃の再開を検討 — タス通信は「3日で2回目の会合」、読売は「打ち消し」",
+              "startFrame": 9186,
+              "endFrame": 9667
+            },
+            {
+              "speaker": "B",
+              "text": "外交の動きもあるわ。カタールやトルコ、サウジアラビアなど5か国の外務大臣が、あすテヘランを訪ねる予定だと、タス通信は伝えているの。",
+              "section": "前半 世界: 米国、イラン攻撃の再開を検討 — タス通信は「3日で2回目の会合」、読売は「打ち消し」",
+              "startFrame": 9675,
+              "endFrame": 9986
+            },
+            {
+              "speaker": "A",
+              "text": "トランプ氏は、アメリカのアクシオスの取材には、まだ決めていないと答えたのだ。12月30日の会合でも、最終決定は出なかったのだ。",
+              "section": "前半 世界: 米国、イラン攻撃の再開を検討 — タス通信は「3日で2回目の会合」、読売は「打ち消し」",
+              "startFrame": 9993,
+              "endFrame": 10340
+            },
+            {
+              "speaker": "A",
+              "text": "トランプ大統領が12月30日、台湾への武器の売却を早める法律に署名したのだ。議会に知らせる期間が、30日から15日に縮まるのだ。",
+              "section": "前半 世界: 日本が関わる国際ニュース — 台湾への武器移転を早める米国の新法、手続きの検討対象に日本も",
+              "startFrame": 10358,
+              "endFrame": 10747
+            },
+            {
+              "speaker": "B",
+              "text": "英語の略称は、ヤマアラシという意味よ。ほかの国がアメリカ製の装備を台湾へ移すときも、条件を満たせば大統領の事前の同意がいらなくなるの。",
+              "section": "前半 世界: 日本が関わる国際ニュース — 台湾への武器移転を早める米国の新法、手続きの検討対象に日本も",
+              "startFrame": 10755,
+              "endFrame": 11070
+            },
+            {
+              "speaker": "A",
+              "text": "台湾のフォーカス台湾を読むと、日本の名前も出てくるのだ。日本や韓国、NATOの国などからの移転を早める手続きを、国務省が検討するのだ。",
+              "section": "前半 世界: 日本が関わる国際ニュース — 台湾への武器移転を早める米国の新法、手続きの検討対象に日本も",
+              "startFrame": 11077,
+              "endFrame": 11456
+            },
+            {
+              "speaker": "B",
+              "text": "義務づけたのは検討までで、日本が装備を送ると決まったわけではないわ。中国の新華社は、国防省の報道官が武器の供与をやめるよう求めた、という見出しよ。",
+              "section": "前半 世界: 日本が関わる国際ニュース — 台湾への武器移転を早める米国の新法、手続きの検討対象に日本も",
+              "startFrame": 11464,
+              "endFrame": 11817
+            },
+            {
+              "speaker": "A",
+              "text": "日本の6媒体で確認できたのは産経で、見出しは「ヤマアラシ法案」に署名なのだ。",
+              "section": "前半 世界: 日本が関わる国際ニュース — 台湾への武器移転を早める米国の新法、手続きの検討対象に日本も",
+              "startFrame": 11825,
+              "endFrame": 12056
+            },
+            {
+              "speaker": "B",
+              "text": "日本に入る外国人が書く入国カードに、今月から新しい質問が加わるわ。「日本の法令を守るつもりがありますか」という内容なの。",
+              "section": "前半 世界: 海外が見た日本 — 入国カードの「法令を守るつもりがありますか」と、松山に通う韓国の旅行客",
+              "startFrame": 12074,
+              "endFrame": 12382
+            },
+            {
+              "speaker": "A",
+              "text": "韓国のSBSは、7月の国会がきっかけの一つだと伝えたのだ。日本保守党の議員が、イスラム法を優先する外国人がいると発言したのだ。",
+              "section": "前半 世界: 海外が見た日本 — 入国カードの「法令を守るつもりがありますか」と、松山に通う韓国の旅行客",
+              "startFrame": 12389,
+              "endFrame": 12764
+            },
+            {
+              "speaker": "B",
+              "text": "入管庁は、特定の宗教を狙ったものではないと説明しているわ。早稲田大学の田辺俊介教授は、外国人だけに問う法的な根拠がないと批判したの。",
+              "section": "前半 世界: 海外が見た日本 — 入国カードの「法令を守るつもりがありますか」と、松山に通う韓国の旅行客",
+              "startFrame": 12772,
+              "endFrame": 13111
+            },
+            {
+              "speaker": "A",
+              "text": "中央大学の四方光教授は、旅先なら何をしてもいいと考える人への、注意喚起にすぎないという見方なのだ。「いいえ」と答えたら、追い返されるのだ？",
+              "section": "前半 世界: 海外が見た日本 — 入国カードの「法令を守るつもりがありますか」と、松山に通う韓国の旅行客",
+              "startFrame": 13118,
+              "endFrame": 13522
+            },
+            {
+              "speaker": "B",
+              "text": "自動で拒否されるわけではないの。日本を紹介するサイト、アンシーン・ジャパンによると、入国審査官が事情を聞いて判断するわ。",
+              "section": "前半 世界: 海外が見た日本 — 入国カードの「法令を守るつもりがありますか」と、松山に通う韓国の旅行客",
+              "startFrame": 13530,
+              "endFrame": 13828
+            },
+            {
+              "speaker": "A",
+              "text": "うれしい話もあるのだ。ソウル経済新聞の英語版は、韓国からの旅行客が松山に集まる様子を、朝日新聞などを引いて伝えたのだ。",
+              "section": "前半 世界: 海外が見た日本 — 入国カードの「法令を守るつもりがありますか」と、松山に通う韓国の旅行客",
+              "startFrame": 13835,
+              "endFrame": 14183
+            },
+            {
+              "speaker": "B",
+              "text": "松山への直行便は、2019年の週3便から21便に増えたわ。愛媛に泊まる外国人の42%が韓国の人なの。",
+              "section": "前半 世界: 海外が見た日本 — 入国カードの「法令を守るつもりがありますか」と、松山に通う韓国の旅行客",
+              "startFrame": 14190,
+              "endFrame": 14492
+            },
+            {
+              "speaker": "A",
+              "text": "市内のカフェでは、週末の客100人のうち70人が韓国からなのだ。ゴルフが目当ての人も2割から3割いるのだ。",
+              "section": "前半 世界: 海外が見た日本 — 入国カードの「法令を守るつもりがありますか」と、松山に通う韓国の旅行客",
+              "startFrame": 14499,
+              "endFrame": 14784
+            },
+            {
+              "speaker": "B",
+              "text": "インドのタイムズ・オブ・インディアは、カシミールの雪崩の続報よ。17歳の少年が、雪と壊れた家の下から5日ぶりに救出されたわ。父親は亡くなったの。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 14802,
+              "endFrame": 15171
+            },
+            {
+              "speaker": "A",
+              "text": "5日も耐えたのだ。フランス24は嵐「エリック」で、およそ55万世帯が停電し、最大で時速140キロの突風が吹いたのだ。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 15178,
+              "endFrame": 15566
+            },
+            {
+              "speaker": "B",
+              "text": "イギリスのBBCは、光熱費の上限が26%上がる話。標準的な家庭で、1年に2166ポンドになるわ。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 15574,
+              "endFrame": 15876
+            },
+            {
+              "speaker": "A",
+              "text": "アメリカのNPRは、首都の計画委員会が大みそかに、トランプ氏の建設計画を進めたと報じたのだ。民主党が委員を増やす数日前なのだ。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 15884,
+              "endFrame": 16250
+            },
+            {
+              "speaker": "B",
+              "text": "中国のCGTNは、去年1月から9月の外国人の入国が3450万回で、77%超がビザ免除だったという話。タス通信は、フィンランドがNATOの防空の枠組みに加わった話よ。",
+              "section": "前半 世界: 各国固有ニュース",
+              "startFrame": 16258,
+              "endFrame": 16740
+            },
+            {
+              "speaker": "A",
+              "text": "ここからは国内なのだ。アメリカのキューバ攻撃で、国際法を見出しにした2つの新聞があるのだ。言葉はどう違うのだ？",
+              "section": "後半 国内: キューバ攻撃と国際法 — 産経は「幻想」か、赤旗は専門家100人超の「明らかに違法」",
+              "startFrame": 16758,
+              "endFrame": 17055
+            },
+            {
+              "speaker": "B",
+              "text": "産経は「国際法は『幻想』か」と問いかけ、「弱肉強食」の時代が戻る懸念を並べたわ。赤旗は「明らかに違法」よ。",
+              "section": "後半 国内: キューバ攻撃と国際法 — 産経は「幻想」か、赤旗は専門家100人超の「明らかに違法」",
+              "startFrame": 17063,
+              "endFrame": 17393
+            },
+            {
+              "speaker": "A",
+              "text": "赤旗が伝えたのは、アメリカを拠点にする国際法の専門家、100人以上の公開書簡なのだ。国防総省の元次席法務顧問まで名を連ねたのだ。",
+              "section": "後半 国内: キューバ攻撃と国際法 — 産経は「幻想」か、赤旗は専門家100人超の「明らかに違法」",
+              "startFrame": 17401,
+              "endFrame": 17782
+            },
+            {
+              "speaker": "B",
+              "text": "武力を使えるのは、安保理が認めた場合か自衛だけで、今回はどちらでもないという指摘ね。ベネズエラ、イランに続く、2026年で3回目の侵略だとも書いているの。",
+              "section": "後半 国内: キューバ攻撃と国際法 — 産経は「幻想」か、赤旗は専門家100人超の「明らかに違法」",
+              "startFrame": 17790,
+              "endFrame": 18172
+            },
+            {
+              "speaker": "A",
+              "text": "日本の国会議員も動いたのだ。石破前首相が会長の超党派の議員連盟が、追加の攻撃をしないようアメリカに求めてほしいと、外務省に声明を送ったのだ。",
+              "section": "後半 国内: キューバ攻撃と国際法 — 産経は「幻想」か、赤旗は専門家100人超の「明らかに違法」",
+              "startFrame": 18179,
+              "endFrame": 18592
+            },
+            {
+              "speaker": "B",
+              "text": "東京は、ハバナに住む日本人の「あ、これは来たな」という言葉が見出し。毎日は、アメリカとキューバの軍事力の差を問う見出しよ。",
+              "section": "後半 国内: キューバ攻撃と国際法 — 産経は「幻想」か、赤旗は専門家100人超の「明らかに違法」",
+              "startFrame": 18600,
+              "endFrame": 18917
+            },
+            {
+              "speaker": "A",
+              "text": "元日の午後、初詣でにぎわう明治神宮で木が倒れて、40代から60代の5人がけがをしたのだ。全員、命に別条はないのだ。",
+              "section": "後半 国内: 元日の強風 — 朝日は関東各地、毎日は「バリバリバリ」、東京は現場の目撃者",
+              "startFrame": 18935,
+              "endFrame": 19302
+            },
+            {
+              "speaker": "B",
+              "text": "朝日の見出しは、関東の各地で強風が相次いだという広がり。毎日は「根元から『バリバリバリ』」と、音で伝えたわ。",
+              "section": "後半 国内: 元日の強風 — 朝日は関東各地、毎日は「バリバリバリ」、東京は現場の目撃者",
+              "startFrame": 19309,
+              "endFrame": 19600
+            },
+            {
+              "speaker": "A",
+              "text": "東京は、現場にいた65歳の男性の「怖い」という声を載せたのだ。倒木で人が亡くなったニュースを、見たことがあったのだ。",
+              "section": "後半 国内: 元日の強風 — 朝日は関東各地、毎日は「バリバリバリ」、東京は現場の目撃者",
+              "startFrame": 19607,
+              "endFrame": 19943
+            },
+            {
+              "speaker": "B",
+              "text": "ニューイヤー駅伝でも、けが人が出たの。朝日の見出しは4人、毎日は6人で、表彰式は中止になったわ。",
+              "section": "後半 国内: 元日の強風 — 朝日は関東各地、毎日は「バリバリバリ」、東京は現場の目撃者",
+              "startFrame": 19951,
+              "endFrame": 20210
+            },
+            {
+              "speaker": "B",
+              "text": "長崎の平和公園では元日、被爆者や市民など60人あまりが座り込みをして、核兵器の廃絶を訴えたわ。時折、雪が降る中だったの。",
+              "section": "後半 国内: 継続特集 — 長崎の元日の座り込みと、フランスの核実験補償",
+              "startFrame": 20228,
+              "endFrame": 20563
+            },
+            {
+              "speaker": "A",
+              "text": "伝えたのはNHKで、毎年の恒例なのだ。ほかの7媒体では、取得した範囲で確認できなかったのだ。",
+              "section": "後半 国内: 継続特集 — 長崎の元日の座り込みと、フランスの核実験補償",
+              "startFrame": 20570,
+              "endFrame": 20844
+            },
+            {
+              "speaker": "B",
+              "text": "赤旗には、神戸での行動が載っているわ。兵庫県憲法共同センターが12月30日、キューバ攻撃に抗議して、首相に「断固抗議せよ」と求めたの。",
+              "section": "後半 国内: 継続特集 — 長崎の元日の座り込みと、フランスの核実験補償",
+              "startFrame": 20851,
+              "endFrame": 21222
+            },
+            {
+              "speaker": "A",
+              "text": "フランスのRFIは元日、核実験の被害者の補償が広がると報じたのだ。放射線の量の基準で、何百件もの請求が退けられてきたのだ。",
+              "section": "後半 国内: 継続特集 — 長崎の元日の座り込みと、フランスの核実験補償",
+              "startFrame": 21229,
+              "endFrame": 21604
+            },
+            {
+              "speaker": "B",
+              "text": "フランスは1996年までの30年間に、ポリネシアで193回の核実験をしたわ。基準をなくす法案は12月1日、国民議会で賛成203、反対ゼロ、棄権99で可決されたの。",
+              "section": "後半 国内: 継続特集 — 長崎の元日の座り込みと、フランスの核実験補償",
+              "startFrame": 21611,
+              "endFrame": 22099
+            },
+            {
+              "speaker": "A",
+              "text": "最後の実験から30年もたっているのだ。議会専門の放送局LCPによると、政府の報道官は「すべてのがんが核実験のせいではない」と話したのだ。",
+              "section": "後半 国内: 継続特集 — 長崎の元日の座り込みと、フランスの核実験補償",
+              "startFrame": 22107,
+              "endFrame": 22517
+            },
+            {
+              "speaker": "B",
+              "text": "同じくフランスが実験をしたアルジェリアでは、被害者に大きな壁が残ると、RFIは書いているわ。",
+              "section": "後半 国内: 継続特集 — 長崎の元日の座り込みと、フランスの核実験補償",
+              "startFrame": 22524,
+              "endFrame": 22743
+            },
+            {
+              "speaker": "A",
+              "text": "NHKは「こどもNISA」なのだ。今月から、0歳から17歳も、つみたて投資枠を使えるのだ。お年玉の行き先が増えるのだ。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 22761,
+              "endFrame": 23146
+            },
+            {
+              "speaker": "B",
+              "text": "東京は、日本語の指導が必要な子どもが過去最多のおよそ8万5000人で、教員が足りないという話。朝日は、元日の火災で7人が亡くなったと伝えたわ。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 23153,
+              "endFrame": 23507
+            },
+            {
+              "speaker": "A",
+              "text": "読売は、月面着陸に3度目の挑戦をするアイスペースが、北九州市に着陸船の製造拠点を持つ話なのだ。毎日は、駅伝でGMOが連覇なのだ。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 23514,
+              "endFrame": 23924
+            },
+            {
+              "speaker": "B",
+              "text": "赤旗は、生活保護でも車を持てて、ひとり親の保育所の送迎にも使えるという話。産経は、関西の経済団体の副首都構想への期待、日経は、40年ぶりに1ドル160円台で年を越した円相場よ。",
+              "section": "後半 国内: 各紙独自ニュース",
+              "startFrame": 23932,
+              "endFrame": 24429
+            },
+            {
+              "speaker": "A",
+              "text": "お正月に聞いてくれて、ありがとうなのだ。",
+              "section": "まとめ",
+              "startFrame": 24447,
+              "endFrame": 24550
+            },
+            {
+              "speaker": "B",
+              "text": "ご視聴ありがとうございました。また明日ね。",
+              "section": "まとめ",
+              "startFrame": 24557,
+              "endFrame": 24651
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "segments": [
       {
@@ -47806,1776 +48326,6 @@
               "section": "まとめ",
               "startFrame": 35219,
               "endFrame": 35418
-            }
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "date": "2026-11-03",
-    "segments": [
-      {
-        "mode": "compare",
-        "label": "世界と日本のメディア比較",
-        "iaId": "news-pickup-2026-11-03-compare",
-        "audioUrl": "https://archive.org/download/news-pickup-2026-11-03-compare/compare_yukkuri.m4a",
-        "markdown": "<h1>世界と日本のメディア比較（2026年11月3日）</h1>\n<p>確認範囲: 米・英・仏・中・露・印・アラブ圏の公開フィード計78件（米CNN枠6件は2022〜2023年の旧記事のため不使用、実質72件）、日本の国際面6媒体（NHK・朝日・毎日・産経・読売・日経、各12件、計72件）、国内面8媒体（NHK・朝日・毎日・東京・赤旗・産経・読売・日経、各12件）。取得時刻は2026年11月3日6時48分（JST）。掲載なしはこの公開見出しの取得範囲に限る。不足分はBBC・TASS・RT・NPR・CGTN・Al Jazeera・Korea Times・毎日・朝日の本文で補った。朝日・毎日の国際枠は高校野球など「国際」を含む記事が大半で、国際ニュースの確認範囲は狭い。赤旗の国内枠は11月2日付まで。</p>\n<h2>オープニング：2026年11月3日 — 世界と日本のメディア比較</h2>\n<ul>\n<li>前半は、欧州のスーパーの冷凍庫を狙ったサイバー攻撃、米中間選挙の直後をにらむイランをめぐる「攻撃か合意か」、投票日を迎えた米中間選挙のガソリン価格とAIチャットボット、ウクライナで双方のメディアが照らした「相手側の加害」。</li>\n<li>海外が見た日本は、韓国で不買運動を越えて最多を更新する日本産ビールと、ソウルの事故から1年の追悼、中国の専門家が語る「再軍事化」。</li>\n<li>後半は、国際電話の契約見直しを5紙がそれぞれ「選択制」「希望制」「オプション化」「みなし契約の休止」と書いた違い、沖縄政策協議会と民間空港での日米演習、継続特集として憲法公布80年当日の「9条発議」「明治の日」「被爆マリア像」。</li>\n</ul>\n<h2>前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃</h2>\n<table>\n<thead>\n<tr>\n<th>国・地域</th>\n<th>見出し・焦点</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>🇬🇧 英国・BBC</td>\n<td>欧州7カ国の店の冷凍庫がサイバー攻撃に</td>\n</tr>\n<tr>\n<td>🇫🇷 フランス・France24</td>\n<td>EU、冷蔵庫への攻撃は域内の食料供給を混乱させる「意図的な試み」</td>\n</tr>\n<tr>\n<td>🇮🇳 インド・NDTV</td>\n<td>サイバー攻撃で欧州9カ国のスーパーの冷蔵庫に障害</td>\n</tr>\n<tr>\n<td>🇯🇵 日本・NHK（国際）</td>\n<td>ベルギーやスウェーデン スーパーにサイバー攻撃か 食品に被害</td>\n</tr>\n<tr>\n<td>🇯🇵 日本・読売（国際）</td>\n<td>ロシアとウクライナの緊急警報用アプリ、核攻撃警告の偽情報配信…ハッキング被害か</td>\n</tr>\n<tr>\n<td>🇯🇵 日本・日経（国際）</td>\n<td>ウクライナの空襲警報アプリにサイバー攻撃 核の偽通知も、空軍発表</td>\n</tr>\n<tr>\n<td>🇯🇵 朝日・毎日・産経</td>\n<td>取得した国際面の見出しでは確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>11月2日（月）、ベルギーとルクセンブルクのスーパー「デレーズ」約40店のほか、スウェーデン（ICA・Coop）、アイルランド、オランダ、エストニア、フィンランドで冷蔵・冷凍設備が攻撃を受けた（BBC）。設備を製造・運用するベルギーのSabcobelによると、蒸発器が霜取りモードに切り替えられて庫内が温まり、一部で50℃に達したとされる。10月上旬にフランスの数百店が受けた攻撃と同じ手口とみられ、10月には数百万ユーロ分の食品が廃棄された。</li>\n<li>被害はカルフールのベルギー15店、Colruyt系のSpar 5店、イケアのモンス店にも及び、ベルギー・ホーイラールトのデレーズ1店だけで10万ユーロ分の商品を失った。Sabcobelのムーランス最高経営責任者は「ソフトの更新だけでなく、物理的な改修が必要」と述べた。米国では8月に軍事基地の冷蔵設備の異常が起きており、米仏当局が関連を調べている。攻撃者は不明。</li>\n<li>被害国の数え方は、BBCが7カ国、NDTVが9カ国、France24が「少なくとも8カ国」（スウェーデンからポルトガルまで）と分かれた。France24はEUが「食料供給網を乱す意図的な試み」と非難した点を見出しにした。日本ではNHKだけが冷凍庫の件を伝え、読売・日経はウクライナとロシアの警報アプリに核攻撃の偽通知が流れた別のサイバー攻撃を見出しにした。読売は「ロシアとウクライナ」の両方、日経は「ウクライナ空軍の発表」と主語が違う。</li>\n</ul>\n<h2>前半 世界: 米中間選挙の後、イランは「攻撃」か「合意」か — ネタニヤフ氏の要求とカタールの仲介</h2>\n<table>\n<thead>\n<tr>\n<th>国・地域</th>\n<th>見出し・焦点</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>🇺🇸 米国・NPR</td>\n<td>湾岸諸国、中間選挙後の米国によるイラン攻撃の可能性に身構える</td>\n</tr>\n<tr>\n<td>🇮🇳 インド・NDTV</td>\n<td>ネタニヤフ首相、中間選挙後のイラン攻撃をトランプ氏に迫る（報道）／トランプ氏「イランとの合意はありうる」</td>\n</tr>\n<tr>\n<td>🇷🇺 ロシア・TASS</td>\n<td>トランプ氏、米国とイランは合意に達しうると考える／カタールの仲介者がイランへ</td>\n</tr>\n<tr>\n<td>🇨🇳 中国・CGTN</td>\n<td>イスラエル総選挙へのイランの反応はさまざま</td>\n</tr>\n<tr>\n<td>🇯🇵 日本・NHK（国際）</td>\n<td>ネタニヤフ首相 トランプ大統領に選挙後イラン攻撃要求か 報道／イラン“ホルムズ海峡でタンカー炎上” 不安定な状況続く</td>\n</tr>\n<tr>\n<td>🇯🇵 日本・日経（国際）</td>\n<td>ルビオ米国務長官「イラン再攻撃は未決定」 対話の継続に軸足（11月1日）</td>\n</tr>\n<tr>\n<td>🇯🇵 朝日・毎日・産経・読売</td>\n<td>取得した国際面の見出しでは確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>米メディアの報道として、ネタニヤフ首相が週末のトランプ大統領との電話で、中間選挙の直後にイランを攻撃するよう強く求めたと伝えられた（NDTV・NHK）。NPRは、湾岸の米国の協力国が攻撃に身構え、カタールが過去72時間、戦闘を防ぐためイランとの交渉を主導してきたと書いた。</li>\n<li>TASSによると、トランプ大統領はワシントンでの演説で「米国はイランとの戦争に楽に勝っている。彼らは合意を望んでおり、それは起こりうる」と述べた。イランのアラグチ外相はドーハとイスラマバードを通じた米国との協議が「非常に集中的」だと述べ、モジタバ・ハメネイ最高指導者は和平交渉を政府に認めた。ロイター通信を引用し、カタールの仲介者が8日間交渉してきた合意案を携えてテヘランへ向かったとも伝えた。NDTVは、トランプ氏の「原油価格が急落している」という発言を見出しにした。</li>\n<li>同じ週末の出来事を、NDTV・NHKは「攻撃を迫るイスラエル」、TASS・NDTVは「合意を口にするトランプ氏」、NPRは「身構える湾岸」から切り取った。日本ではNHKがネタニヤフ氏の要求とホルムズ海峡のタンカー炎上というイラン側の主張を並べ、日経はルビオ国務長官の「再攻撃は未決定」を見出しにした。</li>\n</ul>\n<h2>前半 世界: 投票日の米中間選挙、ガソリン4.29ドルと「AIに投票先を聞く」有権者</h2>\n<table>\n<thead>\n<tr>\n<th>国・地域</th>\n<th>見出し・焦点</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>🇺🇸 米国・NPR</td>\n<td>AIチャットボットが政治の相談役に。その答えは有権者を誤らせうる／米国は本当にそこまで分断しているのか</td>\n</tr>\n<tr>\n<td>🇷🇺 ロシア・RT</td>\n<td>RTの米中間選挙ガイド：何がかかっていて、なぜ大統領は負けるのか</td>\n</tr>\n<tr>\n<td>🌍 アラブ・Al Jazeera</td>\n<td>マムダニ市長の進歩派の仲間たちが連邦議会の議席を争う</td>\n</tr>\n<tr>\n<td>🇮🇳 インド・Times of India</td>\n<td>青い波と赤信号：大勝目前の民主党、イスラエルめぐる内紛</td>\n</tr>\n<tr>\n<td>🇯🇵 日本・NHK（国際）</td>\n<td>アメリカ中間選挙 日本時間の今夜から投票開始 焦点は</td>\n</tr>\n<tr>\n<td>🇯🇵 日本・産経（国際）</td>\n<td>米中間選挙、トランプ氏が接戦州集会で最後の訴え 「共産主義者の米国乗っ取り許さない」</td>\n</tr>\n<tr>\n<td>🇯🇵 日本・日経（国際）</td>\n<td>国際秩序、米中間選挙後に始まる分水嶺の2年 民主主義の修正力試す</td>\n</tr>\n<tr>\n<td>🇯🇵 朝日・毎日・読売</td>\n<td>取得した国際面の見出しでは確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>投票は日本時間の3日夜に始まる。下院435議席すべてと上院35議席、36州の知事が改選される。現在の議席は下院が共和218対民主214、上院が53対47（RT）。</li>\n<li>RTは、1934年以降の中間選挙23回のうち20回で大統領の党が下院の議席を減らしたと示し、イラン戦争とホルムズ海峡の封鎖でガソリン価格が1ガロン4.29ドルの最高値になったこと、AP通信の世論調査で成人の65％が物価上昇をトランプ氏の政策のせいだと答えたことを挙げた。</li>\n<li>NPRは、非営利団体の調査で、主要7つのAIチャットボットが投票手続きの質問に答えた内容の13.9％が古いか不正確で、5.9％は期限を逃すなど有権者を誤らせうるものだったと伝えた。米国の成人の約半数がチャットボットを使う（ピュー・リサーチ・センター）。Al Jazeeraは、ニューヨークのマムダニ市長が推す3人の進歩派候補を追い、Times of Indiaは民主党のイスラエルをめぐる内紛を見出しにした。日本ではNHKが「政権への評価」、産経がトランプ氏の「共産主義者」発言、日経が選挙後の国際秩序を見出しにした。</li>\n</ul>\n<h2>前半 世界: ウクライナ、キーウ政府は「支援拠点への爆撃」、ロシア側は「地下室の動員兵」</h2>\n<table>\n<thead>\n<tr>\n<th>国・地域</th>\n<th>見出し・焦点</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>🇬🇧 英国・BBC</td>\n<td>ロシアの爆撃でウクライナの支援物資配布所の26人死亡とキーウ政府／最長の停戦後、ヘルソン州で戦闘再開</td>\n</tr>\n<tr>\n<td>🇷🇺 ロシア・TASS</td>\n<td>キーウ近郊の地下施設のような建物はウクライナ各地にある　大統領府長官／動員兵が強制的に拘束されている家の近くで銃声</td>\n</tr>\n<tr>\n<td>🇷🇺 ロシア・TASS</td>\n<td>ルガンスク人民共和国で通勤バスにウクライナの攻撃、1人死亡・8人負傷</td>\n</tr>\n<tr>\n<td>🇯🇵 日本・NHK（国際）</td>\n<td>【随時更新】ロシア ウクライナに軍事侵攻（11月2日の動き）</td>\n</tr>\n<tr>\n<td>🇯🇵 朝日・毎日・産経・読売・日経</td>\n<td>取得した国際面の見出しでは確認できず（読売・日経は警報アプリへのサイバー攻撃のみ）</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>11月2日、南部ザポリージャ州コミシュバハ村で、人道支援に使われていた学校に3000キロ級の航空爆弾が少なくとも9発落ち、ゼレンスキー大統領によると26人が死亡した。救助隊員2人と警察官4人を含む。最初の攻撃の後、人々が避難していた場所が再び攻撃された（BBC）。州は3日を服喪の日とした。</li>\n<li>ゼレンスキー氏は、オレシュキの避難で「平和は可能だと示せる瞬間があった」が、ロシアは「正反対の信号」を送ったと述べた。BBCは、米国・ロシア・ウクライナの協議がアブダビで数日内に再開される見通しだが、大きな進展は期待されていないと書いた。</li>\n<li>TASSは、キーウ郊外の一軒家の地下に、部隊を離れた兵士や動員された男性が拘束されていたとウクライナ報道を引いて伝えた。抗議する住民に治安部隊が催涙ガスを使い、銃声も聞かれた。大統領府のブダノフ長官は拘束者は40人でなく14人だとし、「こうした建物は多い」と述べた。同じ日に、BBCはロシアの加害、TASSはウクライナ側の強制動員を選び、互いに相手側の問題を照らした。日本の6媒体の見出しには、どちらも出てこなかった。</li>\n</ul>\n<h2>前半 世界: 海外が見た日本 — 韓国で最多を更新する日本産ビールと、中国の専門家が語る「再軍事化」</h2>\n<table>\n<thead>\n<tr>\n<th>国・媒体</th>\n<th>見出し・焦点</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>🇰🇷 韓国・Korea Times（聯合ニュース、7月5日）</td>\n<td>日本産ビールの輸入、2025年に初めて10万トン超</td>\n</tr>\n<tr>\n<td>🇨🇳 中国・CGTN（11月1日）</td>\n<td>日本のスパイドラマが再軍事化への懸念をあおると専門家が警告</td>\n</tr>\n<tr>\n<td>🇯🇵 産経（国際）</td>\n<td>日本産ビール、人気復活 韓国、不買運動乗り越え 年間輸入額最高を更新する勢い</td>\n</tr>\n<tr>\n<td>🇯🇵 NHK（国際）</td>\n<td>ソウルの飲酒運転死亡事故から1年 犠牲者の日本人女性を悼む</td>\n</tr>\n<tr>\n<td>🇯🇵 朝日・毎日・読売・日経</td>\n<td>取得した国際面の見出しでは確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>韓国食品医薬品安全処のデータでは、日本産ビールの輸入は2018年に8万6000トン超から、不買運動の2019年に約5万トン、2020〜21年は1万トン未満まで落ちた。2025年は前年比22％増の10万322トンで、EUを抜いて地域別で最大（シェア41.7％）になった（Korea Times）。産経は、2026年は年間輸入額でも過去最高を更新する勢いだと伝えた。</li>\n<li>NHKは、ソウルで観光中の日本人親子が飲酒運転の車にはねられ母親が死亡した事故から1年となった2日、韓国人ピアニストらが事故現場近くで追悼の催しを開いたと伝えた。</li>\n<li>CGTNは、ドラマ「VIVANT」をめぐり、中国国際問題研究院の蘇暁暉氏が高市首相の台湾海峡への関与をめぐる発言を挙げ、こうした物語が日本の安全保障政策の転換を正当化しうると論じたと伝えた。10月30日・11月2日の本番組で扱った外務省・国防省の批判から、専門家が「日本の再軍事化」へ論点を広げた形。</li>\n</ul>\n<h2>前半 世界: 各国固有ニュース</h2>\n<table>\n<thead>\n<tr>\n<th>国・地域</th>\n<th>固有ニュース</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>🇺🇸 米国・NPR</td>\n<td>判事が司法省の「政治的武器化」を批判、ハンター・バイデン氏捜査をめぐる元FBI幹部への起訴を棄却</td>\n</tr>\n<tr>\n<td>🇬🇧 英国・BBC</td>\n<td>16歳未満のSNS禁止をめぐり、豪州の高等裁判所で違憲訴訟が始まる</td>\n</tr>\n<tr>\n<td>🇫🇷 フランス・RFI</td>\n<td>ユネスコ報告、記者への犯罪の10件に9件が処罰されず（11月2日は記者への犯罪不処罰をなくす国際デー）</td>\n</tr>\n<tr>\n<td>🇨🇳 中国・CGTN</td>\n<td>中国、南極での活動規則を厳格化する案</td>\n</tr>\n<tr>\n<td>🇷🇺 ロシア・RT</td>\n<td>国連平和維持部隊のレバノン撤退で南部に「安全保障の空白」の恐れ</td>\n</tr>\n<tr>\n<td>🇮🇳 インド・Times of India</td>\n<td>インド海軍、ムンバイから3000キロ超の海上で海賊から漁船の乗組員20人を救出</td>\n</tr>\n<tr>\n<td>🌍 アラブ・Al Jazeera</td>\n<td>米国、南アフリカとルワンダの無関税の貿易優遇を停止へ。南ア側は年17億ドル分の輸出に影響</td>\n</tr>\n</tbody>\n</table>\n<h2>後半 国内: 国際電話の契約見直し、「選択制」「希望制」「オプション化」「みなし契約の休止」</h2>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>朝日</td>\n<td>詐欺対策で国際電話を選択制に？ 総務省、固定回線の契約見直し議論</td>\n</tr>\n<tr>\n<td>毎日</td>\n<td>国際電話の「みなし契約」休止検討 特殊詐欺での悪用激増で／WG設置し検討へ</td>\n</tr>\n<tr>\n<td>産経</td>\n<td>詐欺対策で国際電話利用サービスを希望制に 着信13億回超に急増 総務省が検討</td>\n</tr>\n<tr>\n<td>読売</td>\n<td>固定電話の国際電話選択制を検討、特殊詐欺への対策…有識者「必要な人だけが利用する仕組みが必要」</td>\n</tr>\n<tr>\n<td>日経</td>\n<td>固定電話での国際電話、オプション化議論 総務省が特殊詐欺防止へ</td>\n</tr>\n<tr>\n<td>NHK・東京・赤旗</td>\n<td>取得した見出しでは確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>総務省は、固定電話の契約に国際電話の利用が自動的に含まれる「みなし契約」を見直し、必要な人だけが申し込む形にする検討を始めた。特殊詐欺で海外の番号からの着信が急増していることが理由。</li>\n<li>同じ検討を、朝日・読売は「選択制」、産経は「希望制」、日経は「オプション化」、毎日は「みなし契約の休止」と書いた。産経は「着信13億回超」という規模、読売は有識者の「必要な人だけが利用する仕組み」、毎日は作業部会（WG）の設置という手続きを前に出した。</li>\n<li>5紙がそろって扱ったのは当日の国内面で最多。一方で、ふだん国際電話を使う人の手続きの負担をどう抑えるかは、取得した見出しには出てこない。</li>\n</ul>\n<h2>後半 国内: 沖縄政策協議会が13年ぶり、民間空港を使った日米演習への座り込み</h2>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>NHK</td>\n<td>「沖縄政策協議会」今週6日に開催へ 13年ぶり</td>\n</tr>\n<tr>\n<td>毎日</td>\n<td>「軍事利用の拡大許さぬ」 福岡の住民団体、日米共同演習を批判</td>\n</tr>\n<tr>\n<td>NHK</td>\n<td>共産 志位議長「アジア政党国際会議」出席で訪韓</td>\n</tr>\n<tr>\n<td>朝日・東京・赤旗・産経・読売・日経</td>\n<td>取得した見出しでは確認できず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>政府は、沖縄の基地負担の軽減と振興を国と県が話し合う「沖縄政策協議会」を11月6日に開くと発表した。開催は2013年以来13年ぶり（NHK）。</li>\n<li>毎日は、福岡県築上町の航空自衛隊築城基地の正門前で、住民団体「平和といのちをみつめる会」が2日、450回目の座り込みをしたと伝えた。日米共同統合演習「キーン・ソード27」（10月19〜29日）では、米軍のF22が築城基地に飛来し、空自の戦闘機が北九州空港や大分空港などの民間空港を使った。渡辺ひろ子代表は「民間施設での訓練が広がれば、一般利用客も攻撃対象となる危険性が高まる」と訴えた。</li>\n<li>国の「協議の場」を伝えたNHKと、地域の「現場の不安」を伝えた毎日で、基地をめぐる入口が違った。NHKは志位議長が朝鮮半島の非核化と北東アジアの平和体制を呼びかけに訪韓することも伝えた。</li>\n</ul>\n<h2>後半 国内: 継続特集 — 憲法公布80年の当日、「9条発議」「明治の日」と被爆マリア像の渡米</h2>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>見出し</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>毎日</td>\n<td>実際の改憲発議はいつに? 「本丸」9条が焦点 憲法公布80年</td>\n</tr>\n<tr>\n<td>毎日</td>\n<td>「11月3日は明治の日」祝日改定の動き 歴史家が語る不気味さ</td>\n</tr>\n<tr>\n<td>毎日</td>\n<td>ヒバクシャ:熱風・閃光知らずとも「やれることを」 子へ孫世代へ示す生き方</td>\n</tr>\n<tr>\n<td>朝日</td>\n<td>長崎の被爆マリア像が16年ぶり渡米へ 核禁条約再検討会議に合わせ</td>\n</tr>\n<tr>\n<td>NHK・東京・赤旗・産経・読売・日経</td>\n<td>取得した見出しでは確認できず（11月3日朝の時点）</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>日本国憲法は3日、1946年の公布から80年を迎えた。毎日によると、2月の衆院選で自民党が単独で3分の2超の議席を持つ中、高市首相は2027年2月の党大会を「憲法改正発議のめどが立った状態で迎えたい」としているが、参院は少数与党で、与党内でも言葉通りに受け取る動きは少ない。首相は9月、日本会議国会議員懇談会の会合に「『決断のための議論』を進めていく」とメッセージを寄せた。</li>\n<li>毎日は別の記事で、自民党保守派を中心に11月3日を「明治の日」と表記できるよう祝日法を改める動きを取り上げた。この日は明治天皇の誕生日で、1927〜45年は「明治節」だった。1948年の参院文化委員会では、山本勇造委員長が「戦争放棄を宣言した重大な日」として「文化の日」とした。中央大の宮間純一教授は「静かに、知らぬ間に、特定のイデオロギーを広く浸透させていく」危うさを指摘した。</li>\n<li>朝日は、長崎原爆で頭部だけが焼け残った浦上天主堂の「被爆マリア像」（高さ約30センチ）が、11月30日からニューヨークで開かれる核兵器禁止条約の第1回再検討会議に合わせて、16年ぶり2回目の渡米をすると伝えた。像は爆心地から約500メートルの旧天主堂跡で1945年10月に見つかった。公布80年の当日、毎日は改憲日程と祝日の名前、朝日は被爆の記憶を国外へ運ぶ動きから平和憲法を語った。</li>\n</ul>\n<h2>後半 国内: 各紙独自ニュース</h2>\n<table>\n<thead>\n<tr>\n<th>媒体</th>\n<th>独自ニュース</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>NHK</td>\n<td>「秋のレビュー」で中司行革相、消費税減税の財源の観点から基金の見直しが重要テーマ</td>\n</tr>\n<tr>\n<td>朝日</td>\n<td>京都府木津川市の小学校で給食費などの督促を怠り約5400万円不足、校長と元事務職員が約3700万円を私費で補塡／上関町の中間貯蔵施設、計画発表から3年以上着工見通し立たず</td>\n</tr>\n<tr>\n<td>毎日</td>\n<td>札幌市が初めて全10区で排雪費を試験的に負担。生活道路約3800キロのうち町内会と分担する排雪は約2600キロ</td>\n</tr>\n<tr>\n<td>東京</td>\n<td>「カマキリも漢字で書ける」日本生まれで日本語が流暢、でも国籍は…日系ブラジル人の悲喜こもごも</td>\n</tr>\n<tr>\n<td>赤旗</td>\n<td>滋賀県湖南市でPFASが国の指針の4倍、県が調査結果を発表</td>\n</tr>\n<tr>\n<td>産経</td>\n<td>10月の国内新車販売3.4％減、軽自動車の不振で7カ月ぶりマイナス</td>\n</tr>\n<tr>\n<td>読売</td>\n<td>「防災庁」が4部門352人で発足、細野防災相が水や食料を「最低3日間できれば1週間分」備蓄するよう要請</td>\n</tr>\n<tr>\n<td>日経</td>\n<td>日本は「50歳真ん中社会」、人口の過半が50代以上に</td>\n</tr>\n</tbody>\n</table>\n<h2>まとめ</h2>\n<ul>\n<li>冷凍庫へのサイバー攻撃は、被害国の数がBBC 7、France24 少なくとも8、NDTV 9と割れ、日本ではNHKだけが報じた。</li>\n<li>イランをめぐって、NDTV・NHKは「攻撃を迫るネタニヤフ氏」、TASSは「合意を口にするトランプ氏」、NPRは「身構える湾岸」を選んだ。</li>\n<li>国内では国際電話の同じ検討を、5紙が「選択制」「希望制」「オプション化」「みなし契約の休止」と別々の言葉で書いた。</li>\n</ul>\n<h2>参考ソース</h2>\n<ul>\n<li>BBC「Shop freezers in seven European countries hit by cyber-attack」 https://www.bbc.co.uk/news/articles/cq1kd1nee80eo</li>\n<li>France24「EU says fridge attacks 'deliberate attempt to disrupt' bloc's food supply」 https://www.france24.com/en/eu-says-fridge-attacks-deliberate-attempt-to-disrupt-bloc-s-food-supply</li>\n<li>NDTV「Cyberattack Disrupts Supermarket Fridges Across 9 European Countries」 https://www.ndtv.com/world-news/cyberattack-disrupts-supermarket-fridges-across-9-european-countries-12273675</li>\n<li>NHK「ベルギーやスウェーデン スーパーにサイバー攻撃か 食品に被害」 https://news.web.nhk/newsweb/na/nd-20261103de69864</li>\n<li>読売新聞「ロシアとウクライナの緊急警報用アプリ、核攻撃警告の偽情報配信…ハッキング被害か」（取得JSON記載の見出し）</li>\n<li>日本経済新聞「ウクライナの空襲警報アプリにサイバー攻撃 核の偽通知も、空軍発表」（取得JSON記載の見出し）</li>\n<li>NPR「Haley Stevens backs Mike Rogers. And, Gulf states brace for potential attack on Iran」 https://www.npr.org/2026/11/02/g-s1-151215/up-first-newsletter-michigan-senate-iran-war-supreme-court-colorado-catholic-church</li>\n<li>NDTV「Netanyahu Pressing Trump To Attack Iran After Midterms: Report」 https://www.ndtv.com/world-news/iran-war-benjamin-netanyahu-pressing-trump-to-attack-iran-after-midterms-report-12273520</li>\n<li>NDTV「Ahead Of Midterm Polls, Trump Says Iran Deal \"Could Happen\"」 https://www.ndtv.com/world-news/ahead-of-midterm-polls-trump-says-iran-deal-could-happen-12273753</li>\n<li>TASS「Trump believes US, Iran can reach agreement」 https://tass.com/world/2212123</li>\n<li>TASS「Qatari mediators heading for Iran to discuss deal with US」 https://tass.com/world/2212115</li>\n<li>NHK「ネタニヤフ首相 トランプ大統領に選挙後イラン攻撃要求か 報道」 https://news.web.nhk/newsweb/na/nd-20261102de69449</li>\n<li>NHK「イラン“ホルムズ海峡でタンカー炎上” 不安定な状況続く」 https://news.web.nhk/newsweb/na/nd-20261103de69867</li>\n<li>日本経済新聞「ルビオ米国務長官『イラン再攻撃は未決定』 対話の継続に軸足」（取得JSON記載の見出し）</li>\n<li>NPR「AI chatbots are becoming political advisers. Their answers can mislead voters」 https://www.npr.org/2026/11/02/nx-s1-6025407/chatbots-midterms-voting-advice</li>\n<li>RT「RT's guide to the US midterm elections: what's at stake and why presidents lose」 https://rt-english.com/news/648256-midterm-elections-guide-rt/</li>\n<li>Al Jazeera「Mamdani's progressive allies vie for seats in Congress」 https://www.aljazeera.com/news/2026/11/2/mamdanis-progressive-allies-vie-for-seats-in-congress</li>\n<li>Times of India「Blue wave meets red flag: On cusp of big win, Dems face internal strife over Israel」 https://timesofindia.indiatimes.com/world/us/blue-wave-meets-red-flag-on-cusp-of-big-win-democrats-face-internal-sabotage/articleshow/135464260.cms</li>\n<li>NHK「アメリカ中間選挙 日本時間の今夜から投票開始 焦点は」 https://news.web.nhk/newsweb/na/nd-20261103de69868</li>\n<li>産経新聞「米中間選挙、トランプ氏が接戦州集会で最後の訴え 『共産主義者の米国乗っ取り許さない』」（取得JSON記載の見出し）</li>\n<li>日本経済新聞「国際秩序、米中間選挙後に始まる分水嶺の2年 民主主義の修正力試す」（取得JSON記載の見出し）</li>\n<li>BBC「Russian bombing kills 26 people at Ukraine aid centre, Kyiv says」 https://www.bbc.co.uk/news/articles/cjy56dndlyz0o</li>\n<li>BBC「Fighting returns to Kherson region after longest Ukraine war ceasefire」 https://www.bbc.co.uk/news/articles/ckg5jlyp66jzo</li>\n<li>TASS「Many buildings like basement facility near Kiev exist across Ukraine — Zelensky's office」 https://tass.com/world/2212125</li>\n<li>TASS「Shooting heard near house near Kiev where mobilized are forcibly held」 https://tass.com/emergencies/2212121</li>\n<li>Korea Times「Japanese beer imports top 100,000 tons for 1st time in 2025 on rising demand」 https://www.koreatimes.co.kr/business/20260705/japanese-beer-imports-top-100000-tons-for-1st-time-in-2025-on-rising-demand</li>\n<li>CGTN「Japanese spy drama fuels remilitarization concerns, experts warn」 https://news.cgtn.com/news/2026-11-01/Japanese-spy-drama-fuels-remilitarization-concerns-experts-warn-1RIsveCGfF6/p.html</li>\n<li>産経新聞「日本産ビール、人気復活 韓国、不買運動乗り越え 年間輸入額最高を更新する勢い」（取得JSON記載の見出し）</li>\n<li>NHK「ソウルの飲酒運転死亡事故から1年 犠牲者の日本人女性を悼む」 https://news.web.nhk/newsweb/na/nd-20261103de69858</li>\n<li>NPR「Judge accuses DOJ of 'weaponization,' tosses case against ex-FBI officials」 https://www.npr.org/2026/11/02/g-s1-151242/judge-tosses-case-fbi-officials-hunter-biden</li>\n<li>BBC「Legal challenge to Australia's social media ban to start in High Court」 https://www.bbc.co.uk/news/articles/ck79py02p1jlo</li>\n<li>RFI「Nine out of ten crimes against journalists go unpunished: Unesco report」 https://www.rfi.fr/en/international/20261102-nine-out-of-ten-crimes-against-journalists-go-unpunished-unesco-report</li>\n<li>CGTN「China drafts stricter rules for Antarctic activities」 https://news.cgtn.com/news/2026-11-01/China-drafts-stricter-rules-for-Antarctic-activities-1RICy9p21gY/p.html</li>\n<li>RT「UN peacekeepers' exit risks 'security vacuum' in Lebanon」 https://rt-english.com/news/648246-un-peacekeepers-lebanon-withdrawal-security/</li>\n<li>Times of India「Navy rescues 20 crew members of fishing vessel from pirates over 3,000 km from Mumbai」 https://timesofindia.indiatimes.com/india/navy-rescues-20-crew-members-of-fishing-vessel-from-armed-pirates-over-3000km-from-mumbai-rajnath-praises-48-hr-op/articleshow/135473804.cms</li>\n<li>Al Jazeera「US to suspend South Africa and Rwanda from duty-free trade access」 https://www.aljazeera.com/economy/2026/11/2/us-to-suspend-south-africa-and-rwanda-from-duty-free-trade-access</li>\n<li>朝日新聞「詐欺対策で国際電話を選択制に？ 総務省、固定回線の契約見直し議論」（取得JSON記載の見出し）</li>\n<li>毎日新聞「国際電話の『みなし契約』休止検討 特殊詐欺での悪用激増で」（取得JSON記載の見出し）</li>\n<li>産経新聞「詐欺対策で国際電話利用サービスを希望制に 着信13億回超に急増 総務省が検討」（取得JSON記載の見出し）</li>\n<li>読売新聞「固定電話の国際電話選択制を検討、特殊詐欺への対策…有識者『必要な人だけが利用する仕組みが必要』」（取得JSON記載の見出し）</li>\n<li>日本経済新聞「固定電話での国際電話、オプション化議論 総務省が特殊詐欺防止へ」（取得JSON記載の見出し）</li>\n<li>NHK「『沖縄政策協議会』今週6日に開催へ 13年ぶり」 https://news.web.nhk/newsweb/na/nd-20261102de69762</li>\n<li>毎日新聞「『軍事利用の拡大許さぬ』 福岡の住民団体、日米共同演習を批判」 https://mainichi.jp/articles/20261102/k00/00m/310/174000c</li>\n<li>NHK「共産 志位議長『アジア政党国際会議』出席で訪韓」 https://news.web.nhk/newsweb/na/nd-20261102de69694</li>\n<li>毎日新聞「実際の改憲発議はいつに? 『本丸』9条が焦点 憲法公布80年」 https://mainichi.jp/articles/20261102/k00/00m/010/201000c</li>\n<li>毎日新聞「『11月3日は明治の日』祝日改定の動き 歴史家が語る不気味さ」 https://mainichi.jp/articles/20261102/k00/00m/010/081000c</li>\n<li>毎日新聞「ヒバクシャ:熱風・閃光知らずとも『やれることを』 子へ孫世代へ示す生き方」 https://mainichi.jp/articles/20261030/k00/00m/040/364000c</li>\n<li>朝日新聞「長崎の被爆マリア像が16年ぶり渡米へ 核禁条約再検討会議に合わせ」 http://www.asahi.com/articles/ASVC22W09VC2TIPE00PM.html</li>\n<li>朝日新聞「小学校で給食費などの督促怠り5400万円不足 校長ら私費で補てん」 http://www.asahi.com/articles/ASVC244FYVC2OXIE046M.html</li>\n<li>朝日新聞「上関中間貯蔵、計画進まず 周辺自治体は反発『なぜ関電の後始末を』」 http://www.asahi.com/articles/ASVC22JSWVC2PLFA002M.html</li>\n<li>毎日新聞「札幌市、排雪費を試験的に負担 町内会と費用分担、維持困難に」 https://mainichi.jp/articles/20261102/k00/00m/310/055000c</li>\n<li>NHK「中司行革相 秋レビュー“財源の観点で基金見直し重要テーマ”」（取得JSON記載の見出し）</li>\n<li>東京新聞「『カマキリも漢字で書ける』日本生まれで流暢な日本語、でも国籍は…日系ブラジル人たちの悲喜こもごも」（取得JSON記載の見出し）</li>\n<li>しんぶん赤旗「PFAS 指針の4倍／滋賀・湖南 県が調査結果発表／党が対策要請」（取得JSON記載の見出し）</li>\n<li>産経新聞「10月の国内新車販売3.4％減 『軽』不振で7カ月ぶりマイナス 新車投入少なく」（取得JSON記載の見出し）</li>\n<li>読売新聞「『防災庁』発足…細野防災相が緊急要請、水や食料『最低3日間できれば1週間分』備蓄を」（取得JSON記載の見出し）</li>\n<li>日本経済新聞「日本は『50歳真ん中社会』 人口の過半が50代以上、変わる暮らし」（取得JSON記載の見出し）</li>\n</ul>",
-        "title": "冷凍庫サイバー攻撃は7カ国か9カ国か、イランは攻撃か合意か【7カ国メディア比較 2026/11/03】",
-        "markdownSource": "# 世界と日本のメディア比較（2026年11月3日）\n\n確認範囲: 米・英・仏・中・露・印・アラブ圏の公開フィード計78件（米CNN枠6件は2022〜2023年の旧記事のため不使用、実質72件）、日本の国際面6媒体（NHK・朝日・毎日・産経・読売・日経、各12件、計72件）、国内面8媒体（NHK・朝日・毎日・東京・赤旗・産経・読売・日経、各12件）。取得時刻は2026年11月3日6時48分（JST）。掲載なしはこの公開見出しの取得範囲に限る。不足分はBBC・TASS・RT・NPR・CGTN・Al Jazeera・Korea Times・毎日・朝日の本文で補った。朝日・毎日の国際枠は高校野球など「国際」を含む記事が大半で、国際ニュースの確認範囲は狭い。赤旗の国内枠は11月2日付まで。\n\n## オープニング：2026年11月3日 — 世界と日本のメディア比較\n\n- 前半は、欧州のスーパーの冷凍庫を狙ったサイバー攻撃、米中間選挙の直後をにらむイランをめぐる「攻撃か合意か」、投票日を迎えた米中間選挙のガソリン価格とAIチャットボット、ウクライナで双方のメディアが照らした「相手側の加害」。\n- 海外が見た日本は、韓国で不買運動を越えて最多を更新する日本産ビールと、ソウルの事故から1年の追悼、中国の専門家が語る「再軍事化」。\n- 後半は、国際電話の契約見直しを5紙がそれぞれ「選択制」「希望制」「オプション化」「みなし契約の休止」と書いた違い、沖縄政策協議会と民間空港での日米演習、継続特集として憲法公布80年当日の「9条発議」「明治の日」「被爆マリア像」。\n\n## 前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃\n\n| 国・地域 | 見出し・焦点 |\n|---|---|\n| 🇬🇧 英国・BBC | 欧州7カ国の店の冷凍庫がサイバー攻撃に |\n| 🇫🇷 フランス・France24 | EU、冷蔵庫への攻撃は域内の食料供給を混乱させる「意図的な試み」 |\n| 🇮🇳 インド・NDTV | サイバー攻撃で欧州9カ国のスーパーの冷蔵庫に障害 |\n| 🇯🇵 日本・NHK（国際） | ベルギーやスウェーデン スーパーにサイバー攻撃か 食品に被害 |\n| 🇯🇵 日本・読売（国際） | ロシアとウクライナの緊急警報用アプリ、核攻撃警告の偽情報配信…ハッキング被害か |\n| 🇯🇵 日本・日経（国際） | ウクライナの空襲警報アプリにサイバー攻撃 核の偽通知も、空軍発表 |\n| 🇯🇵 朝日・毎日・産経 | 取得した国際面の見出しでは確認できず |\n\n- 11月2日（月）、ベルギーとルクセンブルクのスーパー「デレーズ」約40店のほか、スウェーデン（ICA・Coop）、アイルランド、オランダ、エストニア、フィンランドで冷蔵・冷凍設備が攻撃を受けた（BBC）。設備を製造・運用するベルギーのSabcobelによると、蒸発器が霜取りモードに切り替えられて庫内が温まり、一部で50℃に達したとされる。10月上旬にフランスの数百店が受けた攻撃と同じ手口とみられ、10月には数百万ユーロ分の食品が廃棄された。\n- 被害はカルフールのベルギー15店、Colruyt系のSpar 5店、イケアのモンス店にも及び、ベルギー・ホーイラールトのデレーズ1店だけで10万ユーロ分の商品を失った。Sabcobelのムーランス最高経営責任者は「ソフトの更新だけでなく、物理的な改修が必要」と述べた。米国では8月に軍事基地の冷蔵設備の異常が起きており、米仏当局が関連を調べている。攻撃者は不明。\n- 被害国の数え方は、BBCが7カ国、NDTVが9カ国、France24が「少なくとも8カ国」（スウェーデンからポルトガルまで）と分かれた。France24はEUが「食料供給網を乱す意図的な試み」と非難した点を見出しにした。日本ではNHKだけが冷凍庫の件を伝え、読売・日経はウクライナとロシアの警報アプリに核攻撃の偽通知が流れた別のサイバー攻撃を見出しにした。読売は「ロシアとウクライナ」の両方、日経は「ウクライナ空軍の発表」と主語が違う。\n\n## 前半 世界: 米中間選挙の後、イランは「攻撃」か「合意」か — ネタニヤフ氏の要求とカタールの仲介\n\n| 国・地域 | 見出し・焦点 |\n|---|---|\n| 🇺🇸 米国・NPR | 湾岸諸国、中間選挙後の米国によるイラン攻撃の可能性に身構える |\n| 🇮🇳 インド・NDTV | ネタニヤフ首相、中間選挙後のイラン攻撃をトランプ氏に迫る（報道）／トランプ氏「イランとの合意はありうる」 |\n| 🇷🇺 ロシア・TASS | トランプ氏、米国とイランは合意に達しうると考える／カタールの仲介者がイランへ |\n| 🇨🇳 中国・CGTN | イスラエル総選挙へのイランの反応はさまざま |\n| 🇯🇵 日本・NHK（国際） | ネタニヤフ首相 トランプ大統領に選挙後イラン攻撃要求か 報道／イラン“ホルムズ海峡でタンカー炎上” 不安定な状況続く |\n| 🇯🇵 日本・日経（国際） | ルビオ米国務長官「イラン再攻撃は未決定」 対話の継続に軸足（11月1日） |\n| 🇯🇵 朝日・毎日・産経・読売 | 取得した国際面の見出しでは確認できず |\n\n- 米メディアの報道として、ネタニヤフ首相が週末のトランプ大統領との電話で、中間選挙の直後にイランを攻撃するよう強く求めたと伝えられた（NDTV・NHK）。NPRは、湾岸の米国の協力国が攻撃に身構え、カタールが過去72時間、戦闘を防ぐためイランとの交渉を主導してきたと書いた。\n- TASSによると、トランプ大統領はワシントンでの演説で「米国はイランとの戦争に楽に勝っている。彼らは合意を望んでおり、それは起こりうる」と述べた。イランのアラグチ外相はドーハとイスラマバードを通じた米国との協議が「非常に集中的」だと述べ、モジタバ・ハメネイ最高指導者は和平交渉を政府に認めた。ロイター通信を引用し、カタールの仲介者が8日間交渉してきた合意案を携えてテヘランへ向かったとも伝えた。NDTVは、トランプ氏の「原油価格が急落している」という発言を見出しにした。\n- 同じ週末の出来事を、NDTV・NHKは「攻撃を迫るイスラエル」、TASS・NDTVは「合意を口にするトランプ氏」、NPRは「身構える湾岸」から切り取った。日本ではNHKがネタニヤフ氏の要求とホルムズ海峡のタンカー炎上というイラン側の主張を並べ、日経はルビオ国務長官の「再攻撃は未決定」を見出しにした。\n\n## 前半 世界: 投票日の米中間選挙、ガソリン4.29ドルと「AIに投票先を聞く」有権者\n\n| 国・地域 | 見出し・焦点 |\n|---|---|\n| 🇺🇸 米国・NPR | AIチャットボットが政治の相談役に。その答えは有権者を誤らせうる／米国は本当にそこまで分断しているのか |\n| 🇷🇺 ロシア・RT | RTの米中間選挙ガイド：何がかかっていて、なぜ大統領は負けるのか |\n| 🌍 アラブ・Al Jazeera | マムダニ市長の進歩派の仲間たちが連邦議会の議席を争う |\n| 🇮🇳 インド・Times of India | 青い波と赤信号：大勝目前の民主党、イスラエルめぐる内紛 |\n| 🇯🇵 日本・NHK（国際） | アメリカ中間選挙 日本時間の今夜から投票開始 焦点は |\n| 🇯🇵 日本・産経（国際） | 米中間選挙、トランプ氏が接戦州集会で最後の訴え 「共産主義者の米国乗っ取り許さない」 |\n| 🇯🇵 日本・日経（国際） | 国際秩序、米中間選挙後に始まる分水嶺の2年 民主主義の修正力試す |\n| 🇯🇵 朝日・毎日・読売 | 取得した国際面の見出しでは確認できず |\n\n- 投票は日本時間の3日夜に始まる。下院435議席すべてと上院35議席、36州の知事が改選される。現在の議席は下院が共和218対民主214、上院が53対47（RT）。\n- RTは、1934年以降の中間選挙23回のうち20回で大統領の党が下院の議席を減らしたと示し、イラン戦争とホルムズ海峡の封鎖でガソリン価格が1ガロン4.29ドルの最高値になったこと、AP通信の世論調査で成人の65％が物価上昇をトランプ氏の政策のせいだと答えたことを挙げた。\n- NPRは、非営利団体の調査で、主要7つのAIチャットボットが投票手続きの質問に答えた内容の13.9％が古いか不正確で、5.9％は期限を逃すなど有権者を誤らせうるものだったと伝えた。米国の成人の約半数がチャットボットを使う（ピュー・リサーチ・センター）。Al Jazeeraは、ニューヨークのマムダニ市長が推す3人の進歩派候補を追い、Times of Indiaは民主党のイスラエルをめぐる内紛を見出しにした。日本ではNHKが「政権への評価」、産経がトランプ氏の「共産主義者」発言、日経が選挙後の国際秩序を見出しにした。\n\n## 前半 世界: ウクライナ、キーウ政府は「支援拠点への爆撃」、ロシア側は「地下室の動員兵」\n\n| 国・地域 | 見出し・焦点 |\n|---|---|\n| 🇬🇧 英国・BBC | ロシアの爆撃でウクライナの支援物資配布所の26人死亡とキーウ政府／最長の停戦後、ヘルソン州で戦闘再開 |\n| 🇷🇺 ロシア・TASS | キーウ近郊の地下施設のような建物はウクライナ各地にある　大統領府長官／動員兵が強制的に拘束されている家の近くで銃声 |\n| 🇷🇺 ロシア・TASS | ルガンスク人民共和国で通勤バスにウクライナの攻撃、1人死亡・8人負傷 |\n| 🇯🇵 日本・NHK（国際） | 【随時更新】ロシア ウクライナに軍事侵攻（11月2日の動き） |\n| 🇯🇵 朝日・毎日・産経・読売・日経 | 取得した国際面の見出しでは確認できず（読売・日経は警報アプリへのサイバー攻撃のみ） |\n\n- 11月2日、南部ザポリージャ州コミシュバハ村で、人道支援に使われていた学校に3000キロ級の航空爆弾が少なくとも9発落ち、ゼレンスキー大統領によると26人が死亡した。救助隊員2人と警察官4人を含む。最初の攻撃の後、人々が避難していた場所が再び攻撃された（BBC）。州は3日を服喪の日とした。\n- ゼレンスキー氏は、オレシュキの避難で「平和は可能だと示せる瞬間があった」が、ロシアは「正反対の信号」を送ったと述べた。BBCは、米国・ロシア・ウクライナの協議がアブダビで数日内に再開される見通しだが、大きな進展は期待されていないと書いた。\n- TASSは、キーウ郊外の一軒家の地下に、部隊を離れた兵士や動員された男性が拘束されていたとウクライナ報道を引いて伝えた。抗議する住民に治安部隊が催涙ガスを使い、銃声も聞かれた。大統領府のブダノフ長官は拘束者は40人でなく14人だとし、「こうした建物は多い」と述べた。同じ日に、BBCはロシアの加害、TASSはウクライナ側の強制動員を選び、互いに相手側の問題を照らした。日本の6媒体の見出しには、どちらも出てこなかった。\n\n## 前半 世界: 海外が見た日本 — 韓国で最多を更新する日本産ビールと、中国の専門家が語る「再軍事化」\n\n| 国・媒体 | 見出し・焦点 |\n|---|---|\n| 🇰🇷 韓国・Korea Times（聯合ニュース、7月5日） | 日本産ビールの輸入、2025年に初めて10万トン超 |\n| 🇨🇳 中国・CGTN（11月1日） | 日本のスパイドラマが再軍事化への懸念をあおると専門家が警告 |\n| 🇯🇵 産経（国際） | 日本産ビール、人気復活 韓国、不買運動乗り越え 年間輸入額最高を更新する勢い |\n| 🇯🇵 NHK（国際） | ソウルの飲酒運転死亡事故から1年 犠牲者の日本人女性を悼む |\n| 🇯🇵 朝日・毎日・読売・日経 | 取得した国際面の見出しでは確認できず |\n\n- 韓国食品医薬品安全処のデータでは、日本産ビールの輸入は2018年に8万6000トン超から、不買運動の2019年に約5万トン、2020〜21年は1万トン未満まで落ちた。2025年は前年比22％増の10万322トンで、EUを抜いて地域別で最大（シェア41.7％）になった（Korea Times）。産経は、2026年は年間輸入額でも過去最高を更新する勢いだと伝えた。\n- NHKは、ソウルで観光中の日本人親子が飲酒運転の車にはねられ母親が死亡した事故から1年となった2日、韓国人ピアニストらが事故現場近くで追悼の催しを開いたと伝えた。\n- CGTNは、ドラマ「VIVANT」をめぐり、中国国際問題研究院の蘇暁暉氏が高市首相の台湾海峡への関与をめぐる発言を挙げ、こうした物語が日本の安全保障政策の転換を正当化しうると論じたと伝えた。10月30日・11月2日の本番組で扱った外務省・国防省の批判から、専門家が「日本の再軍事化」へ論点を広げた形。\n\n## 前半 世界: 各国固有ニュース\n\n| 国・地域 | 固有ニュース |\n|---|---|\n| 🇺🇸 米国・NPR | 判事が司法省の「政治的武器化」を批判、ハンター・バイデン氏捜査をめぐる元FBI幹部への起訴を棄却 |\n| 🇬🇧 英国・BBC | 16歳未満のSNS禁止をめぐり、豪州の高等裁判所で違憲訴訟が始まる |\n| 🇫🇷 フランス・RFI | ユネスコ報告、記者への犯罪の10件に9件が処罰されず（11月2日は記者への犯罪不処罰をなくす国際デー） |\n| 🇨🇳 中国・CGTN | 中国、南極での活動規則を厳格化する案 |\n| 🇷🇺 ロシア・RT | 国連平和維持部隊のレバノン撤退で南部に「安全保障の空白」の恐れ |\n| 🇮🇳 インド・Times of India | インド海軍、ムンバイから3000キロ超の海上で海賊から漁船の乗組員20人を救出 |\n| 🌍 アラブ・Al Jazeera | 米国、南アフリカとルワンダの無関税の貿易優遇を停止へ。南ア側は年17億ドル分の輸出に影響 |\n\n## 後半 国内: 国際電話の契約見直し、「選択制」「希望制」「オプション化」「みなし契約の休止」\n\n| 媒体 | 見出し |\n|---|---|\n| 朝日 | 詐欺対策で国際電話を選択制に？ 総務省、固定回線の契約見直し議論 |\n| 毎日 | 国際電話の「みなし契約」休止検討 特殊詐欺での悪用激増で／WG設置し検討へ |\n| 産経 | 詐欺対策で国際電話利用サービスを希望制に 着信13億回超に急増 総務省が検討 |\n| 読売 | 固定電話の国際電話選択制を検討、特殊詐欺への対策…有識者「必要な人だけが利用する仕組みが必要」 |\n| 日経 | 固定電話での国際電話、オプション化議論 総務省が特殊詐欺防止へ |\n| NHK・東京・赤旗 | 取得した見出しでは確認できず |\n\n- 総務省は、固定電話の契約に国際電話の利用が自動的に含まれる「みなし契約」を見直し、必要な人だけが申し込む形にする検討を始めた。特殊詐欺で海外の番号からの着信が急増していることが理由。\n- 同じ検討を、朝日・読売は「選択制」、産経は「希望制」、日経は「オプション化」、毎日は「みなし契約の休止」と書いた。産経は「着信13億回超」という規模、読売は有識者の「必要な人だけが利用する仕組み」、毎日は作業部会（WG）の設置という手続きを前に出した。\n- 5紙がそろって扱ったのは当日の国内面で最多。一方で、ふだん国際電話を使う人の手続きの負担をどう抑えるかは、取得した見出しには出てこない。\n\n## 後半 国内: 沖縄政策協議会が13年ぶり、民間空港を使った日米演習への座り込み\n\n| 媒体 | 見出し |\n|---|---|\n| NHK | 「沖縄政策協議会」今週6日に開催へ 13年ぶり |\n| 毎日 | 「軍事利用の拡大許さぬ」 福岡の住民団体、日米共同演習を批判 |\n| NHK | 共産 志位議長「アジア政党国際会議」出席で訪韓 |\n| 朝日・東京・赤旗・産経・読売・日経 | 取得した見出しでは確認できず |\n\n- 政府は、沖縄の基地負担の軽減と振興を国と県が話し合う「沖縄政策協議会」を11月6日に開くと発表した。開催は2013年以来13年ぶり（NHK）。\n- 毎日は、福岡県築上町の航空自衛隊築城基地の正門前で、住民団体「平和といのちをみつめる会」が2日、450回目の座り込みをしたと伝えた。日米共同統合演習「キーン・ソード27」（10月19〜29日）では、米軍のF22が築城基地に飛来し、空自の戦闘機が北九州空港や大分空港などの民間空港を使った。渡辺ひろ子代表は「民間施設での訓練が広がれば、一般利用客も攻撃対象となる危険性が高まる」と訴えた。\n- 国の「協議の場」を伝えたNHKと、地域の「現場の不安」を伝えた毎日で、基地をめぐる入口が違った。NHKは志位議長が朝鮮半島の非核化と北東アジアの平和体制を呼びかけに訪韓することも伝えた。\n\n## 後半 国内: 継続特集 — 憲法公布80年の当日、「9条発議」「明治の日」と被爆マリア像の渡米\n\n| 媒体 | 見出し |\n|---|---|\n| 毎日 | 実際の改憲発議はいつに? 「本丸」9条が焦点 憲法公布80年 |\n| 毎日 | 「11月3日は明治の日」祝日改定の動き 歴史家が語る不気味さ |\n| 毎日 | ヒバクシャ:熱風・閃光知らずとも「やれることを」 子へ孫世代へ示す生き方 |\n| 朝日 | 長崎の被爆マリア像が16年ぶり渡米へ 核禁条約再検討会議に合わせ |\n| NHK・東京・赤旗・産経・読売・日経 | 取得した見出しでは確認できず（11月3日朝の時点） |\n\n- 日本国憲法は3日、1946年の公布から80年を迎えた。毎日によると、2月の衆院選で自民党が単独で3分の2超の議席を持つ中、高市首相は2027年2月の党大会を「憲法改正発議のめどが立った状態で迎えたい」としているが、参院は少数与党で、与党内でも言葉通りに受け取る動きは少ない。首相は9月、日本会議国会議員懇談会の会合に「『決断のための議論』を進めていく」とメッセージを寄せた。\n- 毎日は別の記事で、自民党保守派を中心に11月3日を「明治の日」と表記できるよう祝日法を改める動きを取り上げた。この日は明治天皇の誕生日で、1927〜45年は「明治節」だった。1948年の参院文化委員会では、山本勇造委員長が「戦争放棄を宣言した重大な日」として「文化の日」とした。中央大の宮間純一教授は「静かに、知らぬ間に、特定のイデオロギーを広く浸透させていく」危うさを指摘した。\n- 朝日は、長崎原爆で頭部だけが焼け残った浦上天主堂の「被爆マリア像」（高さ約30センチ）が、11月30日からニューヨークで開かれる核兵器禁止条約の第1回再検討会議に合わせて、16年ぶり2回目の渡米をすると伝えた。像は爆心地から約500メートルの旧天主堂跡で1945年10月に見つかった。公布80年の当日、毎日は改憲日程と祝日の名前、朝日は被爆の記憶を国外へ運ぶ動きから平和憲法を語った。\n\n## 後半 国内: 各紙独自ニュース\n\n| 媒体 | 独自ニュース |\n|---|---|\n| NHK | 「秋のレビュー」で中司行革相、消費税減税の財源の観点から基金の見直しが重要テーマ |\n| 朝日 | 京都府木津川市の小学校で給食費などの督促を怠り約5400万円不足、校長と元事務職員が約3700万円を私費で補塡／上関町の中間貯蔵施設、計画発表から3年以上着工見通し立たず |\n| 毎日 | 札幌市が初めて全10区で排雪費を試験的に負担。生活道路約3800キロのうち町内会と分担する排雪は約2600キロ |\n| 東京 | 「カマキリも漢字で書ける」日本生まれで日本語が流暢、でも国籍は…日系ブラジル人の悲喜こもごも |\n| 赤旗 | 滋賀県湖南市でPFASが国の指針の4倍、県が調査結果を発表 |\n| 産経 | 10月の国内新車販売3.4％減、軽自動車の不振で7カ月ぶりマイナス |\n| 読売 | 「防災庁」が4部門352人で発足、細野防災相が水や食料を「最低3日間できれば1週間分」備蓄するよう要請 |\n| 日経 | 日本は「50歳真ん中社会」、人口の過半が50代以上に |\n\n## まとめ\n\n- 冷凍庫へのサイバー攻撃は、被害国の数がBBC 7、France24 少なくとも8、NDTV 9と割れ、日本ではNHKだけが報じた。\n- イランをめぐって、NDTV・NHKは「攻撃を迫るネタニヤフ氏」、TASSは「合意を口にするトランプ氏」、NPRは「身構える湾岸」を選んだ。\n- 国内では国際電話の同じ検討を、5紙が「選択制」「希望制」「オプション化」「みなし契約の休止」と別々の言葉で書いた。\n\n## 参考ソース\n\n- BBC「Shop freezers in seven European countries hit by cyber-attack」 https://www.bbc.co.uk/news/articles/cq1kd1nee80eo\n- France24「EU says fridge attacks 'deliberate attempt to disrupt' bloc's food supply」 https://www.france24.com/en/eu-says-fridge-attacks-deliberate-attempt-to-disrupt-bloc-s-food-supply\n- NDTV「Cyberattack Disrupts Supermarket Fridges Across 9 European Countries」 https://www.ndtv.com/world-news/cyberattack-disrupts-supermarket-fridges-across-9-european-countries-12273675\n- NHK「ベルギーやスウェーデン スーパーにサイバー攻撃か 食品に被害」 https://news.web.nhk/newsweb/na/nd-20261103de69864\n- 読売新聞「ロシアとウクライナの緊急警報用アプリ、核攻撃警告の偽情報配信…ハッキング被害か」（取得JSON記載の見出し）\n- 日本経済新聞「ウクライナの空襲警報アプリにサイバー攻撃 核の偽通知も、空軍発表」（取得JSON記載の見出し）\n- NPR「Haley Stevens backs Mike Rogers. And, Gulf states brace for potential attack on Iran」 https://www.npr.org/2026/11/02/g-s1-151215/up-first-newsletter-michigan-senate-iran-war-supreme-court-colorado-catholic-church\n- NDTV「Netanyahu Pressing Trump To Attack Iran After Midterms: Report」 https://www.ndtv.com/world-news/iran-war-benjamin-netanyahu-pressing-trump-to-attack-iran-after-midterms-report-12273520\n- NDTV「Ahead Of Midterm Polls, Trump Says Iran Deal \"Could Happen\"」 https://www.ndtv.com/world-news/ahead-of-midterm-polls-trump-says-iran-deal-could-happen-12273753\n- TASS「Trump believes US, Iran can reach agreement」 https://tass.com/world/2212123\n- TASS「Qatari mediators heading for Iran to discuss deal with US」 https://tass.com/world/2212115\n- NHK「ネタニヤフ首相 トランプ大統領に選挙後イラン攻撃要求か 報道」 https://news.web.nhk/newsweb/na/nd-20261102de69449\n- NHK「イラン“ホルムズ海峡でタンカー炎上” 不安定な状況続く」 https://news.web.nhk/newsweb/na/nd-20261103de69867\n- 日本経済新聞「ルビオ米国務長官『イラン再攻撃は未決定』 対話の継続に軸足」（取得JSON記載の見出し）\n- NPR「AI chatbots are becoming political advisers. Their answers can mislead voters」 https://www.npr.org/2026/11/02/nx-s1-6025407/chatbots-midterms-voting-advice\n- RT「RT's guide to the US midterm elections: what's at stake and why presidents lose」 https://rt-english.com/news/648256-midterm-elections-guide-rt/\n- Al Jazeera「Mamdani's progressive allies vie for seats in Congress」 https://www.aljazeera.com/news/2026/11/2/mamdanis-progressive-allies-vie-for-seats-in-congress\n- Times of India「Blue wave meets red flag: On cusp of big win, Dems face internal strife over Israel」 https://timesofindia.indiatimes.com/world/us/blue-wave-meets-red-flag-on-cusp-of-big-win-democrats-face-internal-sabotage/articleshow/135464260.cms\n- NHK「アメリカ中間選挙 日本時間の今夜から投票開始 焦点は」 https://news.web.nhk/newsweb/na/nd-20261103de69868\n- 産経新聞「米中間選挙、トランプ氏が接戦州集会で最後の訴え 『共産主義者の米国乗っ取り許さない』」（取得JSON記載の見出し）\n- 日本経済新聞「国際秩序、米中間選挙後に始まる分水嶺の2年 民主主義の修正力試す」（取得JSON記載の見出し）\n- BBC「Russian bombing kills 26 people at Ukraine aid centre, Kyiv says」 https://www.bbc.co.uk/news/articles/cjy56dndlyz0o\n- BBC「Fighting returns to Kherson region after longest Ukraine war ceasefire」 https://www.bbc.co.uk/news/articles/ckg5jlyp66jzo\n- TASS「Many buildings like basement facility near Kiev exist across Ukraine — Zelensky's office」 https://tass.com/world/2212125\n- TASS「Shooting heard near house near Kiev where mobilized are forcibly held」 https://tass.com/emergencies/2212121\n- Korea Times「Japanese beer imports top 100,000 tons for 1st time in 2025 on rising demand」 https://www.koreatimes.co.kr/business/20260705/japanese-beer-imports-top-100000-tons-for-1st-time-in-2025-on-rising-demand\n- CGTN「Japanese spy drama fuels remilitarization concerns, experts warn」 https://news.cgtn.com/news/2026-11-01/Japanese-spy-drama-fuels-remilitarization-concerns-experts-warn-1RIsveCGfF6/p.html\n- 産経新聞「日本産ビール、人気復活 韓国、不買運動乗り越え 年間輸入額最高を更新する勢い」（取得JSON記載の見出し）\n- NHK「ソウルの飲酒運転死亡事故から1年 犠牲者の日本人女性を悼む」 https://news.web.nhk/newsweb/na/nd-20261103de69858\n- NPR「Judge accuses DOJ of 'weaponization,' tosses case against ex-FBI officials」 https://www.npr.org/2026/11/02/g-s1-151242/judge-tosses-case-fbi-officials-hunter-biden\n- BBC「Legal challenge to Australia's social media ban to start in High Court」 https://www.bbc.co.uk/news/articles/ck79py02p1jlo\n- RFI「Nine out of ten crimes against journalists go unpunished: Unesco report」 https://www.rfi.fr/en/international/20261102-nine-out-of-ten-crimes-against-journalists-go-unpunished-unesco-report\n- CGTN「China drafts stricter rules for Antarctic activities」 https://news.cgtn.com/news/2026-11-01/China-drafts-stricter-rules-for-Antarctic-activities-1RICy9p21gY/p.html\n- RT「UN peacekeepers' exit risks 'security vacuum' in Lebanon」 https://rt-english.com/news/648246-un-peacekeepers-lebanon-withdrawal-security/\n- Times of India「Navy rescues 20 crew members of fishing vessel from pirates over 3,000 km from Mumbai」 https://timesofindia.indiatimes.com/india/navy-rescues-20-crew-members-of-fishing-vessel-from-armed-pirates-over-3000km-from-mumbai-rajnath-praises-48-hr-op/articleshow/135473804.cms\n- Al Jazeera「US to suspend South Africa and Rwanda from duty-free trade access」 https://www.aljazeera.com/economy/2026/11/2/us-to-suspend-south-africa-and-rwanda-from-duty-free-trade-access\n- 朝日新聞「詐欺対策で国際電話を選択制に？ 総務省、固定回線の契約見直し議論」（取得JSON記載の見出し）\n- 毎日新聞「国際電話の『みなし契約』休止検討 特殊詐欺での悪用激増で」（取得JSON記載の見出し）\n- 産経新聞「詐欺対策で国際電話利用サービスを希望制に 着信13億回超に急増 総務省が検討」（取得JSON記載の見出し）\n- 読売新聞「固定電話の国際電話選択制を検討、特殊詐欺への対策…有識者『必要な人だけが利用する仕組みが必要』」（取得JSON記載の見出し）\n- 日本経済新聞「固定電話での国際電話、オプション化議論 総務省が特殊詐欺防止へ」（取得JSON記載の見出し）\n- NHK「『沖縄政策協議会』今週6日に開催へ 13年ぶり」 https://news.web.nhk/newsweb/na/nd-20261102de69762\n- 毎日新聞「『軍事利用の拡大許さぬ』 福岡の住民団体、日米共同演習を批判」 https://mainichi.jp/articles/20261102/k00/00m/310/174000c\n- NHK「共産 志位議長『アジア政党国際会議』出席で訪韓」 https://news.web.nhk/newsweb/na/nd-20261102de69694\n- 毎日新聞「実際の改憲発議はいつに? 『本丸』9条が焦点 憲法公布80年」 https://mainichi.jp/articles/20261102/k00/00m/010/201000c\n- 毎日新聞「『11月3日は明治の日』祝日改定の動き 歴史家が語る不気味さ」 https://mainichi.jp/articles/20261102/k00/00m/010/081000c\n- 毎日新聞「ヒバクシャ:熱風・閃光知らずとも『やれることを』 子へ孫世代へ示す生き方」 https://mainichi.jp/articles/20261030/k00/00m/040/364000c\n- 朝日新聞「長崎の被爆マリア像が16年ぶり渡米へ 核禁条約再検討会議に合わせ」 http://www.asahi.com/articles/ASVC22W09VC2TIPE00PM.html\n- 朝日新聞「小学校で給食費などの督促怠り5400万円不足 校長ら私費で補てん」 http://www.asahi.com/articles/ASVC244FYVC2OXIE046M.html\n- 朝日新聞「上関中間貯蔵、計画進まず 周辺自治体は反発『なぜ関電の後始末を』」 http://www.asahi.com/articles/ASVC22JSWVC2PLFA002M.html\n- 毎日新聞「札幌市、排雪費を試験的に負担 町内会と費用分担、維持困難に」 https://mainichi.jp/articles/20261102/k00/00m/310/055000c\n- NHK「中司行革相 秋レビュー“財源の観点で基金見直し重要テーマ”」（取得JSON記載の見出し）\n- 東京新聞「『カマキリも漢字で書ける』日本生まれで流暢な日本語、でも国籍は…日系ブラジル人たちの悲喜こもごも」（取得JSON記載の見出し）\n- しんぶん赤旗「PFAS 指針の4倍／滋賀・湖南 県が調査結果発表／党が対策要請」（取得JSON記載の見出し）\n- 産経新聞「10月の国内新車販売3.4％減 『軽』不振で7カ月ぶりマイナス 新車投入少なく」（取得JSON記載の見出し）\n- 読売新聞「『防災庁』発足…細野防災相が緊急要請、水や食料『最低3日間できれば1週間分』備蓄を」（取得JSON記載の見出し）\n- 日本経済新聞「日本は『50歳真ん中社会』 人口の過半が50代以上、変わる暮らし」（取得JSON記載の見出し）\n",
-        "timeline": {
-          "version": 1,
-          "source": "tts_voicevox",
-          "fps": 30,
-          "totalFrames": 27264,
-          "audioDurationSec": 908.790667,
-          "cues": [
-            {
-              "speaker": "A",
-              "text": "2026年11月3日、世界と日本のメディア比較なのだ。",
-              "section": "オープニング：2026年11月3日 — 世界と日本のメディア比較",
-              "startFrame": 18,
-              "endFrame": 192
-            },
-            {
-              "speaker": "B",
-              "text": "前半は、欧州のスーパーの冷凍庫を狙ったサイバー攻撃、米国の選挙後をにらむイランの「攻撃か合意か」、そして投票日を迎えた米中間選挙よ。",
-              "section": "オープニング：2026年11月3日 — 世界と日本のメディア比較",
-              "startFrame": 200,
-              "endFrame": 550
-            },
-            {
-              "speaker": "A",
-              "text": "後半は、国際電話の契約見直しを5紙が全部ちがう言葉で書いた話と、憲法公布80年の当日の紙面なのだ。",
-              "section": "オープニング：2026年11月3日 — 世界と日本のメディア比較",
-              "startFrame": 558,
-              "endFrame": 867
-            },
-            {
-              "speaker": "A",
-              "text": "11月2日、ベルギーやスウェーデンのスーパーで、冷凍庫の温度が勝手に上がったのだ。",
-              "section": "前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃",
-              "startFrame": 885,
-              "endFrame": 1111
-            },
-            {
-              "speaker": "B",
-              "text": "ベルギーとルクセンブルクのスーパー、デレーズだけで約40店。アイルランド、オランダ、エストニア、フィンランドの店も被害を受けたわ。",
-              "section": "前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃",
-              "startFrame": 1118,
-              "endFrame": 1409
-            },
-            {
-              "speaker": "A",
-              "text": "冷凍庫をどうやって温めたのだ？",
-              "section": "前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃",
-              "startFrame": 1417,
-              "endFrame": 1503
-            },
-            {
-              "speaker": "B",
-              "text": "設備を運用するベルギーのサブコベル社によると、冷却装置が霜取りモードに切り替えられたの。庫内が最高50度まで上がった店もあったと報じられているわ。",
-              "section": "前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃",
-              "startFrame": 1510,
-              "endFrame": 1835
-            },
-            {
-              "speaker": "A",
-              "text": "冷凍庫が温風機になったのだ。10月にはフランスの数百店が同じ手口でやられて、数百万ユーロ分の食品が捨てられたのだ。",
-              "section": "前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃",
-              "startFrame": 1843,
-              "endFrame": 2162
-            },
-            {
-              "speaker": "B",
-              "text": "ベルギーのある1店だけで、10万ユーロ分の商品を失ったわ。カルフールの15店、イケアのモンス店まで巻き込まれたの。",
-              "section": "前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃",
-              "startFrame": 2169,
-              "endFrame": 2433
-            },
-            {
-              "speaker": "A",
-              "text": "ソフトを直せば済むのだ？",
-              "section": "前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃",
-              "startFrame": 2440,
-              "endFrame": 2506
-            },
-            {
-              "speaker": "B",
-              "text": "サブコベルの社長は、ソフトの更新だけでなく、機械そのものの改修が要ると話したわ。攻撃した者はまだ分かっていないの。",
-              "section": "前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃",
-              "startFrame": 2513,
-              "endFrame": 2774
-            },
-            {
-              "speaker": "A",
-              "text": "被害の国の数は、英国のビービーシーが7カ国、インドのエヌディーティーヴィーが9カ国と、報道で割れたのだ。",
-              "section": "前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃",
-              "startFrame": 2781,
-              "endFrame": 3055
-            },
-            {
-              "speaker": "B",
-              "text": "フランス24は「少なくとも8カ国」で、イーユーが「食料供給を乱す意図的な試み」と非難した点を見出しにしたわ。",
-              "section": "前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃",
-              "startFrame": 3062,
-              "endFrame": 3366
-            },
-            {
-              "speaker": "A",
-              "text": "日本の6媒体では、エヌエイチケイだけがこの冷凍庫の件を伝えたのだ。",
-              "section": "前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃",
-              "startFrame": 3373,
-              "endFrame": 3557
-            },
-            {
-              "speaker": "B",
-              "text": "読売と日経は、別のサイバー攻撃を選んだの。ウクライナの警報アプリに、核攻撃の偽の通知が流れた件よ。",
-              "section": "前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃",
-              "startFrame": 3564,
-              "endFrame": 3826
-            },
-            {
-              "speaker": "A",
-              "text": "読売は「ロシアとウクライナ」の両方のアプリ、日経は「ウクライナ空軍の発表」が主語なのだ。冷凍庫も警報も、毎日使う道具が狙われたのだ。",
-              "section": "前半 世界: 欧州のスーパーで冷凍庫が「解凍」、被害国の数が割れたサイバー攻撃",
-              "startFrame": 3834,
-              "endFrame": 4242
-            },
-            {
-              "speaker": "B",
-              "text": "次はイランよ。週末の電話で、ネタニヤフ首相がトランプ大統領に、中間選挙の直後にイランを攻撃するよう強く求めたと、米メディアが報じたの。",
-              "section": "前半 世界: 米中間選挙の後、イランは「攻撃」か「合意」か — ネタニヤフ氏の要求とカタールの仲介",
-              "startFrame": 4260,
-              "endFrame": 4606
-            },
-            {
-              "speaker": "A",
-              "text": "一方でトランプ大統領は、ワシントンの演説で「彼らは合意を望んでいて、それは起こりうる」と言ったのだ。",
-              "section": "前半 世界: 米中間選挙の後、イランは「攻撃」か「合意」か — ネタニヤフ氏の要求とカタールの仲介",
-              "startFrame": 4614,
-              "endFrame": 4896
-            },
-            {
-              "speaker": "B",
-              "text": "各国は、攻撃と合意のどちらを見出しにしたのかしら。",
-              "section": "前半 世界: 米中間選挙の後、イランは「攻撃」か「合意」か — ネタニヤフ氏の要求とカタールの仲介",
-              "startFrame": 4903,
-              "endFrame": 5017
-            },
-            {
-              "speaker": "A",
-              "text": "インドのエヌディーティーヴィーは両方なのだ。ネタニヤフ氏の要求と、「原油価格が急落している」というトランプ氏の発言なのだ。",
-              "section": "前半 世界: 米中間選挙の後、イランは「攻撃」か「合意」か — ネタニヤフ氏の要求とカタールの仲介",
-              "startFrame": 5025,
-              "endFrame": 5327
-            },
-            {
-              "speaker": "B",
-              "text": "ロシアのタス通信は、合意の側を太く書いたわ。アラグチ外相は、ドーハとイスラマバードを通じた米国との協議が「非常に集中的」だと話したの。",
-              "section": "前半 世界: 米中間選挙の後、イランは「攻撃」か「合意」か — ネタニヤフ氏の要求とカタールの仲介",
-              "startFrame": 5335,
-              "endFrame": 5668
-            },
-            {
-              "speaker": "A",
-              "text": "タス通信は、モジタバ・ハメネイ最高指導者が政府に交渉を認めたことや、カタールの仲介者が8日間かけた合意案を持ってテヘランへ向かったことも伝えたのだ。",
-              "section": "前半 世界: 米中間選挙の後、イランは「攻撃」か「合意」か — ネタニヤフ氏の要求とカタールの仲介",
-              "startFrame": 5676,
-              "endFrame": 6070
-            },
-            {
-              "speaker": "B",
-              "text": "米国のエヌピーアールは、湾岸の国々の目線よ。米国の協力国が攻撃に身構えていて、カタールが72時間、戦闘を防ぐ交渉を主導してきたと書いたわ。",
-              "section": "前半 世界: 米中間選挙の後、イランは「攻撃」か「合意」か — ネタニヤフ氏の要求とカタールの仲介",
-              "startFrame": 6077,
-              "endFrame": 6454
-            },
-            {
-              "speaker": "A",
-              "text": "攻撃されたら、すぐ隣で戦争になる国々なのだ。",
-              "section": "前半 世界: 米中間選挙の後、イランは「攻撃」か「合意」か — ネタニヤフ氏の要求とカタールの仲介",
-              "startFrame": 6461,
-              "endFrame": 6596
-            },
-            {
-              "speaker": "B",
-              "text": "日本ではエヌエイチケイが、ネタニヤフ氏の要求と、ホルムズ海峡でタンカーが機雷に触れて燃えたというイラン側の主張を並べたわ。",
-              "section": "前半 世界: 米中間選挙の後、イランは「攻撃」か「合意」か — ネタニヤフ氏の要求とカタールの仲介",
-              "startFrame": 6603,
-              "endFrame": 6873
-            },
-            {
-              "speaker": "A",
-              "text": "日経は11月1日に、ルビオ国務長官の「再攻撃は未決定」を見出しにしていたのだ。",
-              "section": "前半 世界: 米中間選挙の後、イランは「攻撃」か「合意」か — ネタニヤフ氏の要求とカタールの仲介",
-              "startFrame": 6880,
-              "endFrame": 7139
-            },
-            {
-              "speaker": "B",
-              "text": "イスラエルは攻撃を迫り、ロシアは合意を伝え、湾岸は身構える。どの国の目線で切り取るかで、同じ週末の見え方がまるで違うわ。",
-              "section": "前半 世界: 米中間選挙の後、イランは「攻撃」か「合意」か — ネタニヤフ氏の要求とカタールの仲介",
-              "startFrame": 7146,
-              "endFrame": 7456
-            },
-            {
-              "speaker": "A",
-              "text": "その米中間選挙は、日本時間の今夜から投票なのだ。下院の435議席すべてと、上院の35議席が改選なのだ。",
-              "section": "前半 世界: 投票日の米中間選挙、ガソリン4.29ドルと「AIに投票先を聞く」有権者",
-              "startFrame": 7474,
-              "endFrame": 7817
-            },
-            {
-              "speaker": "B",
-              "text": "ロシアのアールティーは、選挙のガイド記事を出したわ。1934年以降の中間選挙23回のうち20回で、大統領の党が下院の議席を減らしたそうよ。",
-              "section": "前半 世界: 投票日の米中間選挙、ガソリン4.29ドルと「AIに投票先を聞く」有権者",
-              "startFrame": 7824,
-              "endFrame": 8183
-            },
-            {
-              "speaker": "A",
-              "text": "今回は何が重いのだ？",
-              "section": "前半 世界: 投票日の米中間選挙、ガソリン4.29ドルと「AIに投票先を聞く」有権者",
-              "startFrame": 8191,
-              "endFrame": 8259
-            },
-            {
-              "speaker": "B",
-              "text": "アールティーが挙げたのはガソリンね。イランとの戦争とホルムズ海峡の封鎖で、1ガロン4.29ドルと過去最高になったの。",
-              "section": "前半 世界: 投票日の米中間選挙、ガソリン4.29ドルと「AIに投票先を聞く」有権者",
-              "startFrame": 8267,
-              "endFrame": 8532
-            },
-            {
-              "speaker": "A",
-              "text": "エーピー通信の調査では、成人の65％が物価の上昇をトランプ氏の政策のせいだと答えたのだ。",
-              "section": "前半 世界: 投票日の米中間選挙、ガソリン4.29ドルと「AIに投票先を聞く」有権者",
-              "startFrame": 8540,
-              "endFrame": 8807
-            },
-            {
-              "speaker": "B",
-              "text": "米国のエヌピーアールは、もっと身近な切り口よ。有権者がエーアイのチャットボットに、投票の仕方や投票先まで聞いているの。",
-              "section": "前半 世界: 投票日の米中間選挙、ガソリン4.29ドルと「AIに投票先を聞く」有権者",
-              "startFrame": 8815,
-              "endFrame": 9094
-            },
-            {
-              "speaker": "A",
-              "text": "ちゃんと答えてくれるのだ？",
-              "section": "前半 世界: 投票日の米中間選挙、ガソリン4.29ドルと「AIに投票先を聞く」有権者",
-              "startFrame": 9102,
-              "endFrame": 9165
-            },
-            {
-              "speaker": "B",
-              "text": "主な7つのチャットボットを調べたら、投票手続きの答えの13.9％が古いか不正確だったわ。5.9％は、期限を逃すなど実際に有権者を迷わせかねない内容だったの。",
-              "section": "前半 世界: 投票日の米中間選挙、ガソリン4.29ドルと「AIに投票先を聞く」有権者",
-              "startFrame": 9172,
-              "endFrame": 9581
-            },
-            {
-              "speaker": "A",
-              "text": "アルジャジーラは、ニューヨークのマムダニ市長が推す3人の進歩派候補を追ったのだ。インドのタイムズ・オブ・インディアは、民主党のイスラエルをめぐる内紛なのだ。",
-              "section": "前半 世界: 投票日の米中間選挙、ガソリン4.29ドルと「AIに投票先を聞く」有権者",
-              "startFrame": 9588,
-              "endFrame": 9985
-            },
-            {
-              "speaker": "B",
-              "text": "日本ではエヌエイチケイが政権への評価、産経がトランプ氏の「共産主義者の乗っ取りは許さない」という訴え、日経が選挙後の国際秩序を見出しにしたわ。",
-              "section": "前半 世界: 投票日の米中間選挙、ガソリン4.29ドルと「AIに投票先を聞く」有権者",
-              "startFrame": 9992,
-              "endFrame": 10345
-            },
-            {
-              "speaker": "A",
-              "text": "ウクライナでは、双方のメディアが相手側の問題を照らした1日だったのだ。",
-              "section": "前半 世界: ウクライナ、キーウ政府は「支援拠点への爆撃」、ロシア側は「地下室の動員兵」",
-              "startFrame": 10363,
-              "endFrame": 10541
-            },
-            {
-              "speaker": "B",
-              "text": "英国のビービーシーは、南部ザポリージャ州の村で、支援物資を配っていた学校に3トン級の爆弾が少なくとも9発落ちたと伝えたわ。26人が亡くなったの。",
-              "section": "前半 世界: ウクライナ、キーウ政府は「支援拠点への爆撃」、ロシア側は「地下室の動員兵」",
-              "startFrame": 10549,
-              "endFrame": 10902
-            },
-            {
-              "speaker": "A",
-              "text": "最初の攻撃のあと、人々が避難していた場所がもう一度狙われたのだ。救助隊員や警察官も犠牲になったのだ。",
-              "section": "前半 世界: ウクライナ、キーウ政府は「支援拠点への爆撃」、ロシア側は「地下室の動員兵」",
-              "startFrame": 10909,
-              "endFrame": 11194
-            },
-            {
-              "speaker": "B",
-              "text": "ゼレンスキー大統領は、オレシュキの避難で平和は可能だと示せる瞬間があったのに、ロシアは正反対の信号を送ったと述べたわ。",
-              "section": "前半 世界: ウクライナ、キーウ政府は「支援拠点への爆撃」、ロシア側は「地下室の動員兵」",
-              "startFrame": 11201,
-              "endFrame": 11475
-            },
-            {
-              "speaker": "A",
-              "text": "ロシアのタス通信は、何を伝えたのだ？",
-              "section": "前半 世界: ウクライナ、キーウ政府は「支援拠点への爆撃」、ロシア側は「地下室の動員兵」",
-              "startFrame": 11483,
-              "endFrame": 11594
-            },
-            {
-              "speaker": "B",
-              "text": "キーウ郊外の一軒家の地下に、部隊を離れた兵士や動員された男性が閉じ込められていた件よ。抗議する住民に、治安部隊が催涙ガスを使ったの。",
-              "section": "前半 世界: ウクライナ、キーウ政府は「支援拠点への爆撃」、ロシア側は「地下室の動員兵」",
-              "startFrame": 11601,
-              "endFrame": 11939
-            },
-            {
-              "speaker": "A",
-              "text": "大統領府のブダノフ長官は、拘束は40人でなく14人だと言ったのだ。でも「こうした建物は多い」とも答えたのだ。",
-              "section": "前半 世界: ウクライナ、キーウ政府は「支援拠点への爆撃」、ロシア側は「地下室の動員兵」",
-              "startFrame": 11946,
-              "endFrame": 12270
-            },
-            {
-              "speaker": "B",
-              "text": "ビービーシーはロシアの加害、タス通信はウクライナ側の強制動員。日本の6媒体の見出しには、どちらも出てこなかったわ。",
-              "section": "前半 世界: ウクライナ、キーウ政府は「支援拠点への爆撃」、ロシア側は「地下室の動員兵」",
-              "startFrame": 12278,
-              "endFrame": 12552
-            },
-            {
-              "speaker": "A",
-              "text": "海外が見た日本は、まず韓国なのだ。日本のビールが、また売れているのだ。",
-              "section": "前半 世界: 海外が見た日本 — 韓国で最多を更新する日本産ビールと、中国の専門家が語る「再軍事化」",
-              "startFrame": 12570,
-              "endFrame": 12775
-            },
-            {
-              "speaker": "B",
-              "text": "韓国のコリア・タイムズによると、日本産ビールの輸入は不買運動の2019年に約5万トンへ落ち、2020年と21年は1万トンを切ったわ。",
-              "section": "前半 世界: 海外が見た日本 — 韓国で最多を更新する日本産ビールと、中国の専門家が語る「再軍事化」",
-              "startFrame": 12782,
-              "endFrame": 13133
-            },
-            {
-              "speaker": "A",
-              "text": "それが2025年には10万トンを超えて、イーユーを抜いて地域別で1位になったのだ。",
-              "section": "前半 世界: 海外が見た日本 — 韓国で最多を更新する日本産ビールと、中国の専門家が語る「再軍事化」",
-              "startFrame": 13140,
-              "endFrame": 13351
-            },
-            {
-              "speaker": "B",
-              "text": "産経は、今年は年間の輸入額でも過去最高を更新する勢いだと伝えたわ。6年で、不買の対象から輸入先の首位になったのね。",
-              "section": "前半 世界: 海外が見た日本 — 韓国で最多を更新する日本産ビールと、中国の専門家が語る「再軍事化」",
-              "startFrame": 13359,
-              "endFrame": 13665
-            },
-            {
-              "speaker": "A",
-              "text": "エヌエイチケイは、ソウルで日本人の母親が飲酒運転の車にはねられて亡くなった事故から1年の追悼を伝えたのだ。催しを企画したのは、韓国人のピアニストたちなのだ。",
-              "section": "前半 世界: 海外が見た日本 — 韓国で最多を更新する日本産ビールと、中国の専門家が語る「再軍事化」",
-              "startFrame": 13673,
-              "endFrame": 14098
-            },
-            {
-              "speaker": "B",
-              "text": "一方、中国のシージーティーエヌは、ドラマ「ヴィヴァン」の批判をさらに広げたわ。中国国際問題研究院の蘇暁暉氏が、高市首相の台湾海峡をめぐる発言を持ち出したの。",
-              "section": "前半 世界: 海外が見た日本 — 韓国で最多を更新する日本産ビールと、中国の専門家が語る「再軍事化」",
-              "startFrame": 14106,
-              "endFrame": 14511
-            },
-            {
-              "speaker": "A",
-              "text": "こうした物語が、日本の安全保障政策の転換を正当化しうる、という主張なのだ。外務省、国防省に続いて、今度は専門家が「再軍事化」まで話を広げたのだ。",
-              "section": "前半 世界: 海外が見た日本 — 韓国で最多を更新する日本産ビールと、中国の専門家が語る「再軍事化」",
-              "startFrame": 14518,
-              "endFrame": 14992
-            },
-            {
-              "speaker": "B",
-              "text": "各国の固有ニュースよ。米国のエヌピーアールは、判事が司法省の「政治的な武器化」を批判して、元エフビーアイ幹部への起訴を退けた件。",
-              "section": "前半 世界: 各国固有ニュース",
-              "startFrame": 15010,
-              "endFrame": 15338
-            },
-            {
-              "speaker": "A",
-              "text": "英国のビービーシーは、16歳未満のエスエヌエス禁止をめぐって、オーストラリアの高等裁判所で違憲訴訟が始まることなのだ。",
-              "section": "前半 世界: 各国固有ニュース",
-              "startFrame": 15345,
-              "endFrame": 15660
-            },
-            {
-              "speaker": "B",
-              "text": "フランスのアールエフアイは、記者への犯罪の10件に9件が処罰されていないというユネスコの報告よ。",
-              "section": "前半 世界: 各国固有ニュース",
-              "startFrame": 15667,
-              "endFrame": 15877
-            },
-            {
-              "speaker": "A",
-              "text": "中国のシージーティーエヌは、南極での活動の規則を厳しくする案なのだ。ロシアのアールティーは、国連部隊の撤退でレバノン南部に空白が生まれる恐れなのだ。",
-              "section": "前半 世界: 各国固有ニュース",
-              "startFrame": 15885,
-              "endFrame": 16273
-            },
-            {
-              "speaker": "B",
-              "text": "インドのタイムズ・オブ・インディアは、海軍がムンバイから3000キロ以上離れた海で、海賊から漁船の乗組員20人を救った話。",
-              "section": "前半 世界: 各国固有ニュース",
-              "startFrame": 16281,
-              "endFrame": 16590
-            },
-            {
-              "speaker": "A",
-              "text": "アルジャジーラは、米国が南アフリカとルワンダの無関税の優遇を止める話なのだ。南アフリカは、年間17億ドル分の輸出に響くのだ。",
-              "section": "前半 世界: 各国固有ニュース",
-              "startFrame": 16598,
-              "endFrame": 16956
-            },
-            {
-              "speaker": "B",
-              "text": "ここから国内紙の比較よ。総務省が、固定電話の国際電話を、必要な人だけが申し込む形に見直す検討を始めたの。",
-              "section": "後半 国内: 国際電話の契約見直し、「選択制」「希望制」「オプション化」「みなし契約の休止」",
-              "startFrame": 16974,
-              "endFrame": 17252
-            },
-            {
-              "speaker": "A",
-              "text": "今は、固定電話を契約すると国際電話も自動でついてくるのだ。特殊詐欺で、海外の番号からの着信が急に増えたのが理由なのだ。",
-              "section": "後半 国内: 国際電話の契約見直し、「選択制」「希望制」「オプション化」「みなし契約の休止」",
-              "startFrame": 17259,
-              "endFrame": 17600
-            },
-            {
-              "speaker": "B",
-              "text": "朝日と読売は「選択制」、産経は「希望制」、日経は「オプション化」と書いたわ。",
-              "section": "後半 国内: 国際電話の契約見直し、「選択制」「希望制」「オプション化」「みなし契約の休止」",
-              "startFrame": 17607,
-              "endFrame": 17831
-            },
-            {
-              "speaker": "A",
-              "text": "毎日だけは「みなし契約の休止」なのだ。言葉が4種類もあるのだ。",
-              "section": "後半 国内: 国際電話の契約見直し、「選択制」「希望制」「オプション化」「みなし契約の休止」",
-              "startFrame": 17839,
-              "endFrame": 18033
-            },
-            {
-              "speaker": "B",
-              "text": "前に出した中身も違うの。産経は「着信13億回超」という規模、読売は有識者の「必要な人だけが利用する仕組み」という声よ。",
-              "section": "後半 国内: 国際電話の契約見直し、「選択制」「希望制」「オプション化」「みなし契約の休止」",
-              "startFrame": 18040,
-              "endFrame": 18379
-            },
-            {
-              "speaker": "A",
-              "text": "毎日は、作業部会を置いて検討するという手続きを書いたのだ。5紙がそろったのは、今日の国内の話題でいちばん多いのだ。",
-              "section": "後半 国内: 国際電話の契約見直し、「選択制」「希望制」「オプション化」「みなし契約の休止」",
-              "startFrame": 18386,
-              "endFrame": 18687
-            },
-            {
-              "speaker": "B",
-              "text": "選択制は「自分で選ぶ」、休止は「止める」が先に立つわ。言葉の選び方で、読者が受け取る負担の重さが変わるのね。",
-              "section": "後半 国内: 国際電話の契約見直し、「選択制」「希望制」「オプション化」「みなし契約の休止」",
-              "startFrame": 18694,
-              "endFrame": 18981
-            },
-            {
-              "speaker": "A",
-              "text": "基地をめぐっては、エヌエイチケイと毎日が別の入口から伝えたのだ。",
-              "section": "後半 国内: 沖縄政策協議会が13年ぶり、民間空港を使った日米演習への座り込み",
-              "startFrame": 18999,
-              "endFrame": 19169
-            },
-            {
-              "speaker": "B",
-              "text": "エヌエイチケイは、沖縄の基地負担の軽減と振興を国と県が話し合う「沖縄政策協議会」が、11月6日に13年ぶりに開かれると伝えたわ。",
-              "section": "後半 国内: 沖縄政策協議会が13年ぶり、民間空港を使った日米演習への座り込み",
-              "startFrame": 19176,
-              "endFrame": 19536
-            },
-            {
-              "speaker": "A",
-              "text": "毎日は、福岡県の航空自衛隊築城基地の前での座り込みなのだ。毎月2日に続けて、この日で450回目なのだ。",
-              "section": "後半 国内: 沖縄政策協議会が13年ぶり、民間空港を使った日米演習への座り込み",
-              "startFrame": 19543,
-              "endFrame": 19869
-            },
-            {
-              "speaker": "B",
-              "text": "10月の日米共同統合演習「キーン・ソード」では、米軍のエフ22が築城基地に飛来して、空自の戦闘機が北九州空港や大分空港を使ったの。",
-              "section": "後半 国内: 沖縄政策協議会が13年ぶり、民間空港を使った日米演習への座り込み",
-              "startFrame": 19877,
-              "endFrame": 20257
-            },
-            {
-              "speaker": "A",
-              "text": "住民団体の代表は、民間施設での訓練が広がれば、空港を使う一般の人まで攻撃対象になる危険が高まると訴えたのだ。",
-              "section": "後半 国内: 沖縄政策協議会が13年ぶり、民間空港を使った日米演習への座り込み",
-              "startFrame": 20265,
-              "endFrame": 20600
-            },
-            {
-              "speaker": "B",
-              "text": "国が開く協議の場と、空港の利用者の不安。同じ基地の話でも、2社が見ていた場所は離れていたわ。",
-              "section": "後半 国内: 沖縄政策協議会が13年ぶり、民間空港を使った日米演習への座り込み",
-              "startFrame": 20607,
-              "endFrame": 20841
-            },
-            {
-              "speaker": "A",
-              "text": "継続特集なのだ。きょう11月3日、日本国憲法は公布から80年なのだ。",
-              "section": "後半 国内: 継続特集 — 憲法公布80年の当日、「9条発議」「明治の日」と被爆マリア像の渡米",
-              "startFrame": 20859,
-              "endFrame": 21089
-            },
-            {
-              "speaker": "B",
-              "text": "毎日は改憲の日程を追ったわ。高市首相は、来年2月の党大会を「改正発議のめどが立った状態で迎えたい」と言っているの。",
-              "section": "後半 国内: 継続特集 — 憲法公布80年の当日、「9条発議」「明治の日」と被爆マリア像の渡米",
-              "startFrame": 21096,
-              "endFrame": 21397
-            },
-            {
-              "speaker": "A",
-              "text": "自民党は衆院で3分の2を超えているのだ。でも参院は少数与党だから、与党内でも言葉通りに受け取る人は少ないそうなのだ。",
-              "section": "後半 国内: 継続特集 — 憲法公布80年の当日、「9条発議」「明治の日」と被爆マリア像の渡米",
-              "startFrame": 21405,
-              "endFrame": 21724
-            },
-            {
-              "speaker": "B",
-              "text": "毎日はもう1本、11月3日を「明治の日」と書けるよう祝日法を変える動きを取り上げたわ。",
-              "section": "後半 国内: 継続特集 — 憲法公布80年の当日、「9条発議」「明治の日」と被爆マリア像の渡米",
-              "startFrame": 21731,
-              "endFrame": 21964
-            },
-            {
-              "speaker": "A",
-              "text": "この日は明治天皇の誕生日で、戦前は「明治節」だったのだ。",
-              "section": "後半 国内: 継続特集 — 憲法公布80年の当日、「9条発議」「明治の日」と被爆マリア像の渡米",
-              "startFrame": 21971,
-              "endFrame": 22159
-            },
-            {
-              "speaker": "B",
-              "text": "1948年の参院の委員会では、「戦争放棄を宣言した重大な日」だから「文化の日」にしたの。中央大の宮間純一教授は、「静かに、知らぬ間に」特定の考えが広がる危うさを指摘したわ。",
-              "section": "後半 国内: 継続特集 — 憲法公布80年の当日、「9条発議」「明治の日」と被爆マリア像の渡米",
-              "startFrame": 22166,
-              "endFrame": 22663
-            },
-            {
-              "speaker": "A",
-              "text": "朝日は長崎なのだ。原爆で頭だけが焼け残った浦上天主堂の「被爆マリア像」が、16年ぶりに米国へ渡るのだ。",
-              "section": "後半 国内: 継続特集 — 憲法公布80年の当日、「9条発議」「明治の日」と被爆マリア像の渡米",
-              "startFrame": 22670,
-              "endFrame": 23002
-            },
-            {
-              "speaker": "B",
-              "text": "11月30日からニューヨークで開かれる、核兵器禁止条約の初めての再検討会議に合わせてよ。高さ30センチほどの木の頭部が、爆心地から約500メートルの焼け跡で見つかったの。",
-              "section": "後半 国内: 継続特集 — 憲法公布80年の当日、「9条発議」「明治の日」と被爆マリア像の渡米",
-              "startFrame": 23010,
-              "endFrame": 23427
-            },
-            {
-              "speaker": "A",
-              "text": "公布80年の当日、毎日は改憲の日程と祝日の名前から、朝日は被爆の記憶を国外へ運ぶ像から、平和憲法を語ったのだ。",
-              "section": "後半 国内: 継続特集 — 憲法公布80年の当日、「9条発議」「明治の日」と被爆マリア像の渡米",
-              "startFrame": 23434,
-              "endFrame": 23797
-            },
-            {
-              "speaker": "B",
-              "text": "各紙の独自ニュースよ。朝日は、京都府木津川市の小学校で給食費の督促が放置され、約5400万円が足りなくなった件。校長らが約3700万円を自腹で埋めていたの。",
-              "section": "後半 国内: 各紙独自ニュース",
-              "startFrame": 23815,
-              "endFrame": 24229
-            },
-            {
-              "speaker": "A",
-              "text": "毎日は、札幌市が初めて全10区で、生活道路の排雪の費用を試しに負担することなのだ。町内会の負担と担い手不足が限界なのだ。",
-              "section": "後半 国内: 各紙独自ニュース",
-              "startFrame": 24236,
-              "endFrame": 24598
-            },
-            {
-              "speaker": "B",
-              "text": "東京は、日本で生まれて日本語も流暢なのに国籍は違う、日系ブラジル人の悲喜こもごも。赤旗は、滋賀県湖南市でピーファスが国の指針の4倍だったという県の調査よ。",
-              "section": "後半 国内: 各紙独自ニュース",
-              "startFrame": 24606,
-              "endFrame": 24985
-            },
-            {
-              "speaker": "A",
-              "text": "産経は、10月の新車販売が3.4％減って、軽自動車の不振で7カ月ぶりのマイナスになったことなのだ。",
-              "section": "後半 国内: 各紙独自ニュース",
-              "startFrame": 24992,
-              "endFrame": 25292
-            },
-            {
-              "speaker": "B",
-              "text": "読売は、352人で発足した防災庁。細野防災相は、水や食料を最低3日分、できれば1週間分備えるよう呼びかけたわ。",
-              "section": "後半 国内: 各紙独自ニュース",
-              "startFrame": 25299,
-              "endFrame": 25627
-            },
-            {
-              "speaker": "A",
-              "text": "日経は、人口の半分以上が50代以上になった「50歳真ん中社会」なのだ。エヌエイチケイは、消費税減税の財源として国の基金を見直す話なのだ。",
-              "section": "後半 国内: 各紙独自ニュース",
-              "startFrame": 25634,
-              "endFrame": 26058
-            },
-            {
-              "speaker": "B",
-              "text": "今日の違いを3つ挙げるわ。冷凍庫へのサイバー攻撃は、被害国が7、少なくとも8、9と報道で割れ、日本ではエヌエイチケイだけが伝えたの。",
-              "section": "まとめ",
-              "startFrame": 26076,
-              "endFrame": 26417
-            },
-            {
-              "speaker": "A",
-              "text": "イランをめぐっては、攻撃を迫るネタニヤフ氏、合意を口にするトランプ氏、身構える湾岸と、国ごとに主役が違ったのだ。",
-              "section": "まとめ",
-              "startFrame": 26424,
-              "endFrame": 26738
-            },
-            {
-              "speaker": "B",
-              "text": "国内では国際電話の同じ検討を、5紙が「選択制」「希望制」「オプション化」「休止」と別々の言葉で書いたわ。",
-              "section": "まとめ",
-              "startFrame": 26746,
-              "endFrame": 27034
-            },
-            {
-              "speaker": "A",
-              "text": "世界と日本のメディア比較、今日はここまでなのだ。聞いてくれてありがとう、また明日なのだ。",
-              "section": "まとめ",
-              "startFrame": 27041,
-              "endFrame": 27264
-            }
-          ]
-        }
-      },
-      {
-        "mode": "spain",
-        "label": "スペインニュース",
-        "iaId": "news-pickup-2026-11-03-spain",
-        "audioUrl": "https://archive.org/download/news-pickup-2026-11-03-spain/spain_yukkuri.m4a",
-        "markdown": "<h1>スペイン文化・フラメンコ便り（2026年11月3日）</h1>\n<h2>オープニング：2026年11月3日 — スペイン文化・フラメンコ便り</h2>\n<ul>\n<li>今日のスペイン語は「ラ・ウニオン・アセ・ラ・フエルサ（La unión hace la fuerza）」。直訳は「団結は力をつくる」。日本語の「団結は力なり」にあたることわざで、家族や仲間で力を合わせる場面で使う。今日のパロ解説の舞台、鉱山の町ラ・ウニオン（La Unión）とも同じ言葉である。</li>\n<li>11月3日は日本の「文化の日」。今日の軸は「兄弟と仲間でつないだフラメンコ」。パコ・デ・ルシアの兄として最初のギター教師となり、カマロンの伴奏者でもあったラモン・デ・アルヘシラス。パコの兄で、2003年と2021年にラテン・グラミー賞を受けた歌い手ペペ・デ・ルシア。ラ・ウニオンの「カンテ・デ・ラス・ミナス」で2003年に舞踊の1位を取ったグラナダの踊り手ラ・モネタ。10月31日のフランシスコ・サンチェスに学んだセビリア県エレーラの製作家ペドロ・ムリエル。そして鉱山の町カルタヘナとラ・ウニオンの歌「カルタヘネーラ」。</li>\n</ul>\n<h2>スペイン国内ニュース</h2>\n<ul>\n<li><strong>ウルダ列車事故、政府が「社会の盾」</strong>: エル・パイス紙（11月2日）によると、サンチェス首相はバルセロナの討論会「ワールド・イン・プログレス」で、少なくとも69人が亡くなったトレド県ウルダの高速列車衝突事故について、11月3日（火）の閣議で被害者支援策を承認すると発表した。柱は4つで、(1) 強制加入の事故保険の補償額を倍にする助成、(2) 補償金の前払い、(3) 休業時の給付の拡充、(4) 被害者向けの総合窓口の設置。年初のアダムス（コルドバ県）の事故の後に出した支援策と同じ型である。首相は「高速鉄道への壊れた信頼を、一刻も早く、どんな代償を払っても取り戻す」と述べ、事故は「決して起きてはならなかった」と2度繰り返した。</li>\n<li><strong>アディフ総裁への圧力と世論調査</strong>: エル・パイス紙（11月2日）によると、線路を管理する国営企業アディフのルイス・ペドロ・マルコ・デ・ラ・ペーニャ総裁に、プエンテ運輸相の下院答弁を前に辞任を求める圧力が強まっている。アトーチャ駅の管制センターで手順の誤りがなかったかが調べられている。エル・ムンド紙がシグマ・ドスに依頼した事故後初の世論調査（11月1日）では、首相の社会労働党（PSOE）が今の議会で初めて得票率25%を割り、議席も100を下回る見込みになった。国民党（PP）は31.1%、ボックスは19.3%で、両党を合わせると196議席。総選挙は11月29日。アダムスとウルダの2つの事故の死者は合わせて115人にのぼる。</li>\n</ul>\n<h2>文化・芸能ニュース</h2>\n<ul>\n<li><strong>オビエド大聖堂、Netflix版『ラ・レヘンタ』の撮影を拒否</strong>: エル・パイス紙（11月2日）によると、19世紀の作家クラリンの小説『ラ・レヘンタ（裁判所長夫人）』をマル・コル監督が映画化するNetflix作品（制作エラスティカ・フィルムズ、主演エステル・エクスポシト、オリオル・プラ、ビト・サンス）に対し、オビエド大聖堂の聖堂参事会が堂内での撮影を断った。台本のうち約25ページを読んだうえでの判断で、首席司祭ベニト・ガジェゴは「大聖堂で特定の場面を撮るのはまったくふさわしくない」「小説の聖職者の描き方は教会への攻撃だ」と述べ、地元紙には「母親を攻撃しに来る人に、自分のバルコニーは貸せない」とたとえた。何日も大聖堂を閉めることや観光客の多さも理由に挙げた。同じ大聖堂では、1974年のゴンサロ・スアレス監督版と、1994年春に撮影されたフェルナンド・メンデス＝レイテ監督のテレビ版（翌1995年1月放送）が撮影されており、堂内で撮れない初の映像化になる。小説の出版から140年。10月30日・11月1日にお伝えしたとおり、同じ小説を題材にしたオペラで2024年の国民音楽賞を受けた作曲家マリサ・マンチャドは、ウルダの事故で亡くなっている。</li>\n<li><strong>エバ・バルタサル、フランスのメディシス賞外国小説部門</strong>: エル・ムンド紙（11月2日）によると、カタルーニャ語の作家エバ・バルタサルの『Ocàs i fascinació（衰えと魅惑）』の仏訳（訳者アニー・バッツ、ヴェルディエ社）が、11月2日にパリで2026年のメディシス賞外国小説部門に選ばれた。カタルーニャ語の原書を出したクラブ・エディトールは「この賞を受けた初めてのカタルーニャ語作品」としている。学歴がありながら不安定な仕事と住まいを失い、路上から裕福な家の清掃で生き延びる女性が、雇い主たちに執着していく短い物語である。</li>\n</ul>\n<h2>フラメンコニュース</h2>\n<ul>\n<li><strong>エステベスとパニョスの『Doncellas』、マドリードのスマ・フラメンカで喝采</strong>: フラメンコ情報誌グイア・フラマ（11月1日）によると、踊り手・振付家のラファエル・エステベスとバレリアーノ・パニョスの舞踊団による『Doncellas [juerga permanente]（乙女たち［終わらない宴］）』が、マドリード州の祭典スマ・フラメンカで上演された。ギター1本と9人の踊り手で、20世紀前半の名ギタリスト、ラモン・モントーヤを軸に黄金期の宴を描く。デジタル化した歴史的録音で、マヌエル・バジェホ、マヌエル・トーレ、ラ・ニーニャ・デ・ロス・ペイネス、アントニオ・チャコンの声をよみがえらせ、チャコンの場面では喉にいい飴を売る昔のラジオ広告のような遊びも入る。9脚の椅子で場面を組み替える。2026年2月24日にヘレス・フェスティバルで初演し、同祭の最優秀音楽演奏賞とヘレス・フラメンコ学講座賞を受けた。</li>\n<li><strong>スマ・フラメンカ閉幕、イスラエル・フェルナンデスに「ひとつまみ」が足りず</strong>: グイア・フラマ（11月2日）によると、10月17日のカンテ列伝のイスラエル・フェルナンデスが、テアトロス・デル・カナルの赤の間で祭典を締めくくった。前半はアントニオ・エル・レロヘロのギターでグラナイーナとメディア・グラナイーナ、ソレア、後半はディエゴ・デル・モラオのギターでシギリージャ、ソレア・ポル・ブレリア、ティエントス・タンゴ、ブレリア、ファンダンゴを歌った。評者は歌の質と様式の知識を認めつつ、「心を揺さぶる『ペリスコ（ひとつまみ）』が来なかった」と書いた。</li>\n<li><strong>11月16日は国際フラメンコの日、アンダルシア8県で催し</strong>: グイア・フラマ（11月2日）によると、ユネスコの無形文化遺産登録（2010年）を記念する11月16日に、アンダルシア州の8県すべてでリサイタル、フラッシュモブ、学校の催しが開かれる。ペーニャ（愛好会）の巡回公演がヘレス、アルヘシラス、メディナ・シドニア、トレブヘナ、サン・フェルナンドを回り、マラガ県アルチドナでは学校でカホンの合奏をする。17日にはパトリシア・ゲレーロが率いるアンダルシア・フラメンコ舞踊団が、古楽合奏団アカデミア・デル・ピアチェーレとカディスで『Origen』を上演する。マドリードの祭典が閉じた2週間後、発祥の地は小さな町のペーニャまで巻き込んで祝う。</li>\n</ul>\n<h2>フラメンコギタリスト列伝</h2>\n<ul>\n<li><strong>今日の一人</strong>: <strong>ラモン・デ・アルヘシラス（Ramón de Algeciras、本名ラモン・サンチェス・ゴメス）</strong>。1938年2月5日、カディス県アルヘシラス生まれ、2009年1月20日にマドリードで死去。父はギタリストのアントニオ・サンチェス・ペシーノ。5人きょうだいの長男で、弟に歌い手のペペ・デ・ルシアとギタリストのパコ・デ・ルシアがいる。伴奏ギター（トケ・パラ・カンテ）の名手として知られ、作品は140曲を超える。</li>\n<li><strong>生い立ちと師弟の系譜</strong>: アルヘシラスの愛好会ペーニャ・デル・カンテ・グランデが出す2024年の機関誌『Al-Yazirat』のラモン特集によると、父アントニオはセビリアの名ギタリスト、ニーニョ・リカルド（本名マヌエル・セラピ）の流儀に心酔し、自宅に歌い手を招く集まりを開いていた。ラモンは若いころ左官、大工、帳簿づけにも手を出したが、1953年に父の指導で芸の道に入った。作家フェリックス・グランデは1979年の『フラメンコの記憶』で「父の次に、パコ・デ・ルシアの最初のギター教師は兄ラモンだった」と書いている。</li>\n<li><strong>転機1（1955年、17歳でバルデラマ一座へ）</strong>: 同誌によると、1955年、魚の仲買人で愛好家のホセ・マリンの家で、まだニーニョ・リカルドが伴奏をしていた歌い手フアニート・バルデラマ（マリンの親友）が、父の願いを受けて17歳のラモンを一座に迎えた。巡業用のギターは、リカルドがマリンの資金援助で手配した、マドリードのエステソ家の工房のギターだった。その年の暮れにリカルドが一座を去ると、リカルドの直弟子だったマドリードのギタリスト、ホセ・マリア・パルド・ガルシアがラモンに技とファルセータを伝えた。一座の巡業は10年以上続いた。</li>\n<li><strong>転機2（伴奏者として）</strong>: 伴奏した歌い手は、アントニオ・マイレナ、ペペ・マルチェナ、ペペ・ピント、ラ・ニーニャ・デ・ロス・ペイネス、フォスフォリート、ペリコン・デ・カディス、チャト・デ・ラ・イスラ、そして1970年代のカマロン・デ・ラ・イスラまで及ぶ。リカルドからは「ラモンシート」と呼ばれ、マドリードでは夜の街へ連れ立つ仲だった。</li>\n<li><strong>転機3（パコとの二重奏とテアトロ・レアル）</strong>: 1960年代、弟パコと2本のギターのアルバムを何枚も録音した。1967年の『Dos guitarras flamencas en América Latina（ラテンアメリカの2本のフラメンコ・ギター）』では中南米の名曲をフラメンコの2本のギターに移した。1973年の『Fuente y caudal（泉と水量）』（「Entre dos aguas」を収録）にもギターでクレジットされている。1975年には兄弟で、マドリードの王立劇場テアトロ・レアルで演奏した初めてのフラメンコ・ギターの二人組になった。</li>\n<li><strong>代表作1（二重奏）</strong>: 公式配信の<a href=\"https://www.youtube.com/watch?v=fyoOEV_Z-UI\">『Cielito Lindo』</a>（1967年『Dos guitarras flamencas en América Latina』より、約2分半）。メキシコの有名な歌を2本のギターで弾く。片方が旋律を歌わせるあいだ、もう片方が和音とリズムで支え、役が入れ替わる。伴奏者として鍛えたラモンの、旋律を邪魔しない刻みに耳を澄ませたい。</li>\n<li><strong>代表作2（カマロンの伴奏）</strong>: 公式配信の<a href=\"https://www.youtube.com/watch?v=-peFV0WweSw\">『Rosa María (Tangos)』</a>（1976年、約2分）。配信のクレジットは歌カマロン、ギターはパコ・デ・ルシアとラモン・デ・アルヘシラスで、作詞作曲と制作は父アントニオ・サンチェス・ペシーノの名義。地元誌『Al-Yazirat』はこのタンゴをラモンの作品として挙げており、名義と伝承が分かれている。2本のギターがタンゴの4拍をどう分担し、カマロンの声の切れ目に短いファルセータを差し込むかを聴きたい。</li>\n<li><strong>代表作3（三兄弟の舞台）</strong>: アンダルシア放送アーカイブ公式の<a href=\"https://www.youtube.com/watch?v=IGHZMtTyIsQ\">『Paco de Lucía y sus hermanos Ramón de Algeciras y Pepe de Lucía por rumbas』</a>。1993年10月19日の番組『Fiebre del Sur』で、パコの六重奏団がルンバ「Caña de azúcar（サトウキビ）」を演奏する。歌はペペ、2本目のギターがラモンで、フルートとサックスのホルヘ・パルド、ベースのカルレス・ベナベント、打楽器のルベン・ダンタス、打楽器と踊りのマノロ・ソレールが並ぶ。パコの速いパッセージの下で、ラモンのギターがルンバの刻みを崩さず支えるところに注目したい。</li>\n<li><strong>六重奏団での役目</strong>: 1980年代初めに結成されたパコの六重奏団でラモンは2本目のギターを弾き、巡業の時間管理や事務まで引き受けた。遅刻した団員は叱られたという。地元のギタリスト、ホセ・カルロス・ゴメスの証言では、プエルト・バヌスの楽屋でマノロ・ブレネスがパコのギターを試していると、ラモンがそれを取り上げてパコに渡し、「マノロ、ギターを渡しな。こいつにファルセータを盗まれるぞ」と言った。</li>\n<li><strong>使用ギター</strong>: 1955年に一座へ入るとき、ニーニョ・リカルドが手配したマドリードのエステソ家の工房のギターを手にした。名工ドミンゴ・エステソ（9月23日の工房だより）の工房は、のちに甥のコンデ兄弟が受け継ぎ、パコが1970年代からほぼコンデ兄弟の楽器だけを弾いたことはよく知られている。ラモンが後年どの製作家の楽器を使ったかは、確かな資料が見つからなかった。</li>\n<li><strong>技法と比較</strong>: 同誌の評では、ラモンはニーニョ・リカルドの流儀を守りながら、技術の清潔さと際立ったリズム感、タンゴ、ブレリア、アレグリアスでの新しいリズムの型を持ち込んだ。弟パコが伴奏から独奏の頂点へ進んだのに対し、ラモンは生涯、歌を支える側にとどまった。歌い手フォスフォリートは「ラモンはパコを崇拝し、ギタリストとしての自分の道を犠牲にした。弟としては兄弟として愛し、ギタリストとしては神だった」と語っている。</li>\n<li><strong>晩年と評価</strong>: 1984年にはマドリード近郊ヘタフェの自宅で、オランダのギタリストの取材にニーニョ・リカルドの思い出を語った録音が残る。2004年に故郷アルヘシラスから功労の特別賞を受け、晩年はアルヘシラス近郊エル・リンコンシージョの家で多くの時間を過ごした。2024年、アルヘシラスの「パルマ・デ・プラタ」賞が没後の彼に贈られた。</li>\n<li><strong>今から聴くなら</strong>: まず『Cielito Lindo』で兄弟の二重奏を、次に『Rosa María』でカマロンの歌の後ろにいるギターを、最後に1993年のルンバで三兄弟が同じ舞台に立つ姿を見ると、「歌を支えるギター」がどう生まれたかが分かる。</li>\n</ul>\n<h2>フラメンコバイレ列伝</h2>\n<ul>\n<li><strong>今日の一人</strong>: <strong>フエンサンタ「ラ・モネタ」（Fuensanta \"La Moneta\"）</strong>。1984年、グラナダ生まれの踊り手。評者はその生まれついての「サクロモンテの気性」を書き、グラナダの伝統的な踊りを軸にする。テアトロ・レアルの紹介では、マリオ・マヤとフアナ・アマジャに学んだ。</li>\n<li><strong>転機</strong>: 2003年、ラ・ウニオンの「カンテ・デ・ラス・ミナス」の舞踊部門で1位を取った（今日のパロ解説の舞台である）。若いころは他人の舞踊団で踊り、ラファエル・エステベス（今日のフラメンコニュース）とも短く共演した。2010年10月8日、セビリア・ビエナルで自作『Bailar, vivir（踊ること、生きること）』を発表し、ピアノのディエゴ・アマドールとのタンゴ、サンブラ、タラントを踊った。のちに『Hasta el tuétano（骨の髄まで）』（2017年）、ビエナルのための『Granada solo tiene salida por las estrellas（グラナダの出口は星にしかない）』（2018年）を作った。</li>\n<li><strong>見どころ1</strong>: アンダルシア・フラメンコ放送公式の<a href=\"https://www.youtube.com/watch?v=ZR_qRGkaduE\">『Tientos y Tangos. Fuensanta La Moneta. 2017』</a>（番組『Foro Flamenco』、歌フアン・アンヘル・ティラード、ギター、ルイス・マリアーノ）。ゆっくりしたティエントの重いブラソから、速いタンゴへ移った瞬間にサパテアードの密度が一気に上がるところに注目したい。</li>\n<li><strong>見どころ2</strong>: エクスポフラメンコ公式の<a href=\"https://www.youtube.com/watch?v=6NGiKnSAmk8\">『Fuensanta La Moneta, en Maracena』</a>（2024年10月24日、グラナダ県マラセナ）。小さな劇場で、歌い手2人、ギター、打楽器だけを相手に踊る。動きをため、一歩で空気を変える間合いを見たい。</li>\n<li><strong>いま</strong>: グラナダで自分の舞踊学校を率いる。2025年10月にはテアトロ・レアルの「フラメンコ・レアル」で10月21日のギタリスト列伝のホセ・フェルミン・フェルナンデスと共演し、2027年6月23〜25日には同じ企画で10月29日のバイレ列伝のラ・ピニョーナと共演する予定。チケットは2026年11月16日に発売される。</li>\n</ul>\n<h2>フラメンコカンテ列伝</h2>\n<ul>\n<li><strong>今日の一人</strong>: <strong>ペペ・デ・ルシア（Pepe de Lucía、本名ホセ・サンチェス・ゴメス）</strong>。1945年9月25日、アルヘシラス生まれ。ラモンの弟で、パコの兄。歌い手、作曲家、プロデューサー。</li>\n<li><strong>歩み</strong>: 少年時代、パコと「ロス・チキートス・デ・アルヘシラス（アルヘシラスのちびっこたち）」を組み、1962年のヘレスの国際コンクールで成功を収めた。踊り手ホセ・グレコやアントニオ・ガデスの舞踊団で歌い、のちにパコの六重奏団の歌い手になった。カマロン、レメディオス・アマジャ、アスーカル・モレノ、アレハンドロ・サンスに歌詞を書いた。娘は歌手のマルー。</li>\n<li><strong>聴きどころ</strong>: ペペ・デ・ルシア公式の<a href=\"https://www.youtube.com/watch?v=YnSHgxsHivc\">『El Corazón De Mi Gente』</a>（ギター、ビセンテ・アミーゴ、2002年）。2003年のラテン・グラミー賞最優秀フラメンコ・アルバムの表題曲である。ビセンテの柔らかなファルセータの上で、ペペの声が言葉をはっきり置き、節回しを短く切り上げるところを聴きたい。</li>\n<li><strong>兄弟で聴く</strong>: アンダルシア・フラメンコ放送公式の<a href=\"https://www.youtube.com/watch?v=uGXQJZwpSwQ\">『Tangos. Paco y Pepe de Lucía. 1993』</a>（番組『Fiebre del Sur』）。ギターはパコとラモンで、ペペが歌う。ギタリスト列伝の三兄弟の映像と同じ番組の別の演奏である。</li>\n<li><strong>いま</strong>: 2021年にアンダルシア・メダル（芸術部門）を受け、同じ年に『Un nuevo universo（新しい宇宙）』で2度目のラテン・グラミー賞を受けた。インタビューでは「パコとカマロンのあいだで、越えられないコンクリートの壁2枚に挟まれていた」と語っている。</li>\n</ul>\n<h2>フラメンコギター工房だより</h2>\n<ul>\n<li><strong>今日の製作家</strong>: <strong>ペドロ・ムリエル（Pedro Muriel）</strong>。セビリア県エレーラに工房を構え、主にフラメンコ・ギターを作る。</li>\n<li><strong>系譜</strong>: ギター販売店ソレラ・フラメンカの紹介によると、10月31日の工房だよりで紹介したセビリア県エステパのフランシスコ・サンチェスの弟子。ヘルンディーノ・フェルナンデス、マヌエル・レジェス、フランシスコ・バルバ、サントス・エルナンデス、マルセロ・バルベロら名工の楽器が彼の手を通り、構造の知識を深めた。製作を始めたのは遅く、作った本数は少ない。</li>\n<li><strong>材の組み合わせ</strong>: 同店の販売記録では、表板がドイツ松、裏板と側板がシープレスという伝統的なフラメンコの組み合わせのほか、表板がセコイアで裏板と側板がシープレス（2023年、2026年）、表板がカナダ杉で裏板と側板がブラジリアン・ローズウッド（2020年、2022年）の楽器がある。どれも売約済みである。</li>\n<li><strong>弾き手と映像</strong>: ソレラ・フラメンカ公式の<a href=\"https://www.youtube.com/watch?v=hVbUpmWrbrM\">『Diego del Morao &amp; Moskito en Solera Flamenca. Taranta/Bulerías』</a>（2024年、約11分）。同店によると、ヘレスのディエゴ・デル・モラオ（9月25日・10月3日のギタリスト列伝）が約2年前に注文したムリエルのギターで、歌ホアキン「エル・ドゥエンデ」、踊りビオレタ・バリオ、手拍子と掛け声にホセ・コルドバ「モスキート」とディエゴ・アマジャが加わった。前半のタランタは今日のカルタヘネーラと同じF♯の響きで弾かれるので、開放弦の残響と低音の鳴りに注目したい。</li>\n</ul>\n<h2>フラメンコのパロ解説</h2>\n<ul>\n<li><strong>今日のパロ</strong>: <strong>カルタヘネーラ（Cartagenera）</strong>。ムルシア州のカルタヘナとラ・ウニオンの鉱山地帯で生まれた歌で、「カンテス・ミネロ・レバンティーノス（鉱山と東部の歌）」に属する。過去全回のパロ解説で未紹介。</li>\n<li><strong>起源と系統（諸説）</strong>: スペイン語版ウィキペディアは、18世紀の土地のファンダンゴがフラメンコ化したものと説明し、19世紀にアンダルシア、特にアルメリアからの鉱山労働者の移住とともに育ったとする。米カリフォルニア大学サンディエゴ校のサイトにあるフラメンコ解説（以下、UCSD解説）では、カルタヘナの歌い手アントニオ・ピニャーナが、麻底の靴の職人だった「エル・ロホ・エル・アルパルガテロ（赤毛の靴屋）」の仕事を1885年ごろとし、その息子アントニオ・グラウ・ダウセットが父の歌をピニャーナに伝えた。一方、ハエンやアルメリアの鉱夫が持ち込んだタラントとカルタヘナの「夜明けの歌」が混ざって生まれたとする説もある。決定的なフラメンコの形を定め、各地に広めたのはアントニオ・チャコンとされる。親戚はファンダンゴ、タランタ、ミネーラ、マラゲーニャ。</li>\n<li><strong>コンパス（拍子）</strong>: 決まった拍のない「カンテ・リブレ（自由リズム）」。英語版ウィキペディアによれば、鉱山の歌はもとは「アバンドラオ」と呼ばれる3拍子の踊りのリズムで歌われたが、同じ時代に拍を失った。祖先のファンダンゴの3拍子「1、2、<strong>3</strong>、1、2、<strong>3</strong>」と比べると、いまのカルタヘネーラでは歌い手が一節ごとに息の長さを決め、パルマは入らない。踊りには、同じ響きに拍をつけたタラント（9月17日・10月6日）が使われる。</li>\n<li><strong>調性とコード進行</strong>: ギターはタランタと同じF♯のフリジア旋法の形で弾くのが基本で、UCSD解説もF♯を土台に説明している。骨組みは<strong>Bm → A → G → F♯</strong>のアンダルシア終止で、F♯は開放弦を響かせた独特の和音になる。歌が入ると長調の側へ移り、英語版ウィキペディアによればチャコンの伴奏者ラモン・モントーヤ以後、鉱山の歌は<strong>D</strong>長調で歌い、節の終わりでF♯へ戻る形になった。UCSD解説は、カルタヘネーラの第1行が<strong>D7</strong>を強く鳴らし、歌い手がその7度の音<strong>C</strong>を長く伸ばすのが目印だと書く。高さは歌い手の声に合わせてカポタストで動かす。</li>\n<li><strong>レトラの形式とテーマ</strong>: ファンダンゴと同じ8音節の詩で、スペイン語版ウィキペディアによれば4行か5行。鉱山の労働そのものは歌わないとされる。たとえば「ロス・ピカロス・タルタネロス（いたずらな馬車引きたち）」は、タルタナと呼ばれる幌つき馬車の御者を歌った定番のレトラである。</li>\n<li><strong>聴きどころ</strong>: カンテでは、第1行の伸ばしと、節の途中で長調の明るさが差すところ。ギターでは、歌の前後にはさむF♯の響きのファルセータと、歌の下で和音を置くだけの控えめな伴奏の対比。ラ・ウニオンの「カンテ・デ・ラス・ミナス」のコンクールには、カルタヘネーラの部門がある。スペイン語版ウィキペディアの写真説明によれば、10月30日のカンテ列伝のミゲル・ポベダは1993年、同祭でカルタヘネーラ部門の賞を取った。</li>\n<li><strong>代表録音1（チャコンとモントーヤ）</strong>: 公式配信の<a href=\"https://www.youtube.com/watch?v=VNXYhOu5Krc\">『Si vas a San Antolín (Cartagenera)』</a>（ドン・アントニオ・チャコン、ギター、ラモン・モントーヤ、約3分20秒）。形を定めた人の録音として、高い声で節を長く伸ばし、節の終わりでギターのF♯へ着地するところを聴きたい。今日のフラメンコニュースの『Doncellas』が軸にした2人でもある。</li>\n<li><strong>代表録音2（2つの型の聴き比べ）</strong>: エンリケ・モレンテが1977年のアルバム『...Y al volver la vista atrás』で、9月22日・28日のギタリスト列伝のペペ・アビチュエラ（2026年8月に死去）のギターと録った2曲。<a href=\"https://www.youtube.com/watch?v=01o1NROfrGc\">『Los pícaros tartaneros (Cartagenera clásica)』</a>は古い型で約2分、<a href=\"https://www.youtube.com/watch?v=VrdC3UhEhQQ\">『Los aires son desabríos (Cartagenera de Chacón)』</a>はチャコンの型。チャコンの型のほうが旋律の上下が細かく、飾りが多いことに注目したい。</li>\n<li><strong>代表録音3（カマロンとビセンテ・アミーゴ）</strong>: アンダルシア放送アーカイブ公式の<a href=\"https://www.youtube.com/watch?v=xRdPS3OWIi8\">『Camarón de la Isla, con Vicente Amigo a la guitarra, cartagenera』</a>（1989年10月6日、番組『Puerta del Cante』）。説明によると、ビセンテがカマロンを伴奏したのはこの番組だけだった。同じ「ロス・ピカロス・タルタネロス」を、モレンテの録音と、声の張りと節の伸ばし方で比べたい。</li>\n<li><strong>似たパロとの聴き分け方</strong>: タランタとは伴奏の型が同じだが、UCSD解説はカルタヘネーラのほうが録音ごとの旋律のぶれが小さいと書く。第1行の<strong>D7</strong>と伸ばした<strong>C</strong>が聞こえたらカルタヘネーラの合図。マラゲーニャも同じファンダンゴの子孫だが、ギターはEの形（ポル・アリーバ）で弾かれるので、響きの低さで聴き分けられる。</li>\n</ul>\n<h2>まとめ</h2>\n<ul>\n<li>2026年11月3日、日本の文化の日に、「兄弟と仲間でつないだフラメンコ」をたどった。17歳でバルデラマの一座に入り、弟パコの最初の師となり、生涯歌を支えたラモン・デ・アルヘシラス。ラテン・グラミーを2度受けた弟ペペ・デ・ルシア。ラ・ウニオンで頭角を現したラ・モネタ。師フランシスコ・サンチェスの技を継ぐペドロ・ムリエル。そして鉱山の町の歌カルタヘネーラ。「ラ・ウニオン・アセ・ラ・フエルサ」のとおり、一人の天才の後ろには、支える家族と仲間がいた。</li>\n</ul>\n<h2>参考ソース</h2>\n<ul>\n<li>国内: El País「Sánchez anuncia ayudas específicas y el adelanto de las indemnizaciones para las víctimas del accidente de Urda」（2026年11月2日） https://elpais.com/internacional/2026-11-02/sanchez-debemos-recuperar-la-confianza-en-la-alta-velocidad-cuanto-antes-y-cueste-lo-que-cueste.html</li>\n<li>国内: El País「Máxima presión para el cese del presidente de Adif a horas de la comparecencia de Puente en el Congreso」（2026年11月2日） https://elpais.com/espana/2026-11-02/maxima-presion-para-el-cese-del-presidente-de-adif-a-horas-de-la-comparecencia-de-puente-en-el-congreso.html</li>\n<li>国内: El Mundo「El PSOE pierde 450.000 votos y cae por debajo de 100 escaños en la primera encuesta tras la tragedia de Urda」（2026年11月1日） https://www.elmundo.es/espana/encuestas/2026/11/01/6ae77446e4d4d8f3698b458a.html</li>\n<li>文化: El País「El cabildo de la Catedral de Oviedo rechaza por “inapropiado” que Netflix ruede en el templo ‘La Regenta’」（2026年11月2日） https://elpais.com/cultura/cine/2026-11-02/el-cabildo-de-la-catedral-de-oviedo-rechaza-que-netflix-ruede-en-el-templo-parte-de-la-regenta-con-ester-exposito-y-oriol-pla.html</li>\n<li>文化: El País「Marisa Manchado, el último viaje」（2026年10月31日） https://elpais.com/cultura/2026-10-31/marisa-manchado-el-ultimo-viaje.html</li>\n<li>文化: El Mundo「La escritora Eva Baltasar gana con Ocàs i facinació el reconocido premio Médicis Étranger en Francia」（2026年11月2日） https://www.elmundo.es/cultura/literatura/2026/11/02/6ae88a4de85ece8a528b457a.html</li>\n<li>フラメンコ: Guía Flama「Estevez &amp; Paños conquistan Suma Flamenca de Madrid con ‘Doncellas’」（2026年11月1日） https://www.guiaflama.com/noticias/estevez-panos-conquistan-suma-flamenca-de-madrid-con-doncellas-una-celebracion-del-flamenco-y-de-la-guitarra-de-ramon-montoya/</li>\n<li>フラメンコ: Guía Flama「Israel Fernández clausura la Suma Flamenca: mucho cante, pero faltó el pellizco」（2026年11月2日） https://www.guiaflama.com/noticias/israel-fernandez-clausura-la-suma-flamenca-mucho-cante-pero-falto-el-pellizco/</li>\n<li>フラメンコ: Guía Flama「Andalucía celebra el Día Internacional del Flamenco 2026」（2026年11月2日） https://www.guiaflama.com/noticias/andalucia-celebra-el-dia-internacional-del-flamenco-2026/</li>\n<li>ギター列伝: Revista de Flamenco Al-Yazirat 2024（ラモン・デ・アルヘシラス特集） https://loscaminosdelcante.com/wp-content/uploads/2024/11/revista-al-yazirat-2024-web-2.pdf</li>\n<li>ギター列伝: Wikipedia「Ramón de Algeciras」 https://es.wikipedia.org/wiki/Ram%C3%B3n_de_Algeciras</li>\n<li>ギター列伝: Wikipedia「Fuente y caudal」 https://en.wikipedia.org/wiki/Fuente_y_caudal</li>\n<li>ギター列伝: Wikipedia「Dos guitarras flamencas en América Latina」 https://en.wikipedia.org/wiki/Dos_guitarras_flamencas_en_Am%C3%A9rica_Latina</li>\n<li>ギター列伝: Wikipedia「Hermanos Conde」 https://en.wikipedia.org/wiki/Hermanos_Conde</li>\n<li>バイレ列伝: Teatro Real「La Moneta y La Piñona」 https://www.teatroreal.es/en/show/moneta-y-pinona</li>\n<li>バイレ列伝: DeFlamenco「XVI Bienal de Flamenco. Bailar, vivir. La Moneta」 https://deflamenco.com/revista/resenas-actuaciones/xvi-bienal-de-flamenco-bailar-vivir-la-moneta-an-capaula-manuel-de-paula1-1.html</li>\n<li>バイレ列伝: Vida Flamenca「Flamenco Real: La Moneta y José Fermín Fernández」 https://vidaflamenca.org/flamenco-real-pena-la-plateria-la-moneta-y-jose-fermin-fernandez-15-17-oct-2025/</li>\n<li>カンテ列伝: Wikipedia「Pepe de Lucía」 https://es.wikipedia.org/wiki/Pepe_de_Luc%C3%ADa</li>\n<li>カンテ列伝: Latin Grammy「Pepe de Lucía」 https://cms.latingrammy.com/en/artists/pepe-de-lucia-19863/</li>\n<li>カンテ列伝: ExpoFlamenco「Pepe de Lucía takes home the Latin Grammy for Un nuevo universo」 https://expoflamenco.com/archivo/en/international/pepe-de-lucia-takes-home-the-latin-grammy-for-un-nuevo-universo/</li>\n<li>工房だより: Solera Flamenca「Pedro Muriel guitars」 https://www.flamencoguitarsforsale.net/en/pedro-muriel-guitars</li>\n<li>工房だより: Solera Flamenca「Diego del Morao &amp; Moskito in Solera Flamenca. Taranta/Bulerias (Guitar Pedro Muriel)」 https://www.flamencoguitarsforsale.net/en/diego-del-morao-moskito-in-solera-flamenca-taranta-bulerias-guitar-pedro-muriel/</li>\n<li>パロ解説: Wikipedia「Cartagenera」 https://es.wikipedia.org/wiki/Cartagenera</li>\n<li>パロ解説: Wikipedia「Cartageneras」 https://en.wikipedia.org/wiki/Cartageneras</li>\n<li>パロ解説: UCSD flamenco pages「Mineras / Cartageneras」 https://pages.ucsd.edu/~moore/flamenco/mineras-cartegeneras.htm</li>\n<li>パロ解説: Wikipedia「Tarantas」 https://en.wikipedia.org/wiki/Tarantas</li>\n</ul>",
-        "title": "パコ・デ・ルシアを支えた兄たち ラモン・デ・アルヘシラス、ペペ・デ・ルシア、ラ・モネタ、カルタヘネーラ【2026/11/03】",
-        "markdownSource": "# スペイン文化・フラメンコ便り（2026年11月3日）\n\n## オープニング：2026年11月3日 — スペイン文化・フラメンコ便り\n\n- 今日のスペイン語は「ラ・ウニオン・アセ・ラ・フエルサ（La unión hace la fuerza）」。直訳は「団結は力をつくる」。日本語の「団結は力なり」にあたることわざで、家族や仲間で力を合わせる場面で使う。今日のパロ解説の舞台、鉱山の町ラ・ウニオン（La Unión）とも同じ言葉である。\n- 11月3日は日本の「文化の日」。今日の軸は「兄弟と仲間でつないだフラメンコ」。パコ・デ・ルシアの兄として最初のギター教師となり、カマロンの伴奏者でもあったラモン・デ・アルヘシラス。パコの兄で、2003年と2021年にラテン・グラミー賞を受けた歌い手ペペ・デ・ルシア。ラ・ウニオンの「カンテ・デ・ラス・ミナス」で2003年に舞踊の1位を取ったグラナダの踊り手ラ・モネタ。10月31日のフランシスコ・サンチェスに学んだセビリア県エレーラの製作家ペドロ・ムリエル。そして鉱山の町カルタヘナとラ・ウニオンの歌「カルタヘネーラ」。\n\n## スペイン国内ニュース\n\n- **ウルダ列車事故、政府が「社会の盾」**: エル・パイス紙（11月2日）によると、サンチェス首相はバルセロナの討論会「ワールド・イン・プログレス」で、少なくとも69人が亡くなったトレド県ウルダの高速列車衝突事故について、11月3日（火）の閣議で被害者支援策を承認すると発表した。柱は4つで、(1) 強制加入の事故保険の補償額を倍にする助成、(2) 補償金の前払い、(3) 休業時の給付の拡充、(4) 被害者向けの総合窓口の設置。年初のアダムス（コルドバ県）の事故の後に出した支援策と同じ型である。首相は「高速鉄道への壊れた信頼を、一刻も早く、どんな代償を払っても取り戻す」と述べ、事故は「決して起きてはならなかった」と2度繰り返した。\n- **アディフ総裁への圧力と世論調査**: エル・パイス紙（11月2日）によると、線路を管理する国営企業アディフのルイス・ペドロ・マルコ・デ・ラ・ペーニャ総裁に、プエンテ運輸相の下院答弁を前に辞任を求める圧力が強まっている。アトーチャ駅の管制センターで手順の誤りがなかったかが調べられている。エル・ムンド紙がシグマ・ドスに依頼した事故後初の世論調査（11月1日）では、首相の社会労働党（PSOE）が今の議会で初めて得票率25%を割り、議席も100を下回る見込みになった。国民党（PP）は31.1%、ボックスは19.3%で、両党を合わせると196議席。総選挙は11月29日。アダムスとウルダの2つの事故の死者は合わせて115人にのぼる。\n\n## 文化・芸能ニュース\n\n- **オビエド大聖堂、Netflix版『ラ・レヘンタ』の撮影を拒否**: エル・パイス紙（11月2日）によると、19世紀の作家クラリンの小説『ラ・レヘンタ（裁判所長夫人）』をマル・コル監督が映画化するNetflix作品（制作エラスティカ・フィルムズ、主演エステル・エクスポシト、オリオル・プラ、ビト・サンス）に対し、オビエド大聖堂の聖堂参事会が堂内での撮影を断った。台本のうち約25ページを読んだうえでの判断で、首席司祭ベニト・ガジェゴは「大聖堂で特定の場面を撮るのはまったくふさわしくない」「小説の聖職者の描き方は教会への攻撃だ」と述べ、地元紙には「母親を攻撃しに来る人に、自分のバルコニーは貸せない」とたとえた。何日も大聖堂を閉めることや観光客の多さも理由に挙げた。同じ大聖堂では、1974年のゴンサロ・スアレス監督版と、1994年春に撮影されたフェルナンド・メンデス＝レイテ監督のテレビ版（翌1995年1月放送）が撮影されており、堂内で撮れない初の映像化になる。小説の出版から140年。10月30日・11月1日にお伝えしたとおり、同じ小説を題材にしたオペラで2024年の国民音楽賞を受けた作曲家マリサ・マンチャドは、ウルダの事故で亡くなっている。\n- **エバ・バルタサル、フランスのメディシス賞外国小説部門**: エル・ムンド紙（11月2日）によると、カタルーニャ語の作家エバ・バルタサルの『Ocàs i fascinació（衰えと魅惑）』の仏訳（訳者アニー・バッツ、ヴェルディエ社）が、11月2日にパリで2026年のメディシス賞外国小説部門に選ばれた。カタルーニャ語の原書を出したクラブ・エディトールは「この賞を受けた初めてのカタルーニャ語作品」としている。学歴がありながら不安定な仕事と住まいを失い、路上から裕福な家の清掃で生き延びる女性が、雇い主たちに執着していく短い物語である。\n\n## フラメンコニュース\n\n- **エステベスとパニョスの『Doncellas』、マドリードのスマ・フラメンカで喝采**: フラメンコ情報誌グイア・フラマ（11月1日）によると、踊り手・振付家のラファエル・エステベスとバレリアーノ・パニョスの舞踊団による『Doncellas [juerga permanente]（乙女たち［終わらない宴］）』が、マドリード州の祭典スマ・フラメンカで上演された。ギター1本と9人の踊り手で、20世紀前半の名ギタリスト、ラモン・モントーヤを軸に黄金期の宴を描く。デジタル化した歴史的録音で、マヌエル・バジェホ、マヌエル・トーレ、ラ・ニーニャ・デ・ロス・ペイネス、アントニオ・チャコンの声をよみがえらせ、チャコンの場面では喉にいい飴を売る昔のラジオ広告のような遊びも入る。9脚の椅子で場面を組み替える。2026年2月24日にヘレス・フェスティバルで初演し、同祭の最優秀音楽演奏賞とヘレス・フラメンコ学講座賞を受けた。\n- **スマ・フラメンカ閉幕、イスラエル・フェルナンデスに「ひとつまみ」が足りず**: グイア・フラマ（11月2日）によると、10月17日のカンテ列伝のイスラエル・フェルナンデスが、テアトロス・デル・カナルの赤の間で祭典を締めくくった。前半はアントニオ・エル・レロヘロのギターでグラナイーナとメディア・グラナイーナ、ソレア、後半はディエゴ・デル・モラオのギターでシギリージャ、ソレア・ポル・ブレリア、ティエントス・タンゴ、ブレリア、ファンダンゴを歌った。評者は歌の質と様式の知識を認めつつ、「心を揺さぶる『ペリスコ（ひとつまみ）』が来なかった」と書いた。\n- **11月16日は国際フラメンコの日、アンダルシア8県で催し**: グイア・フラマ（11月2日）によると、ユネスコの無形文化遺産登録（2010年）を記念する11月16日に、アンダルシア州の8県すべてでリサイタル、フラッシュモブ、学校の催しが開かれる。ペーニャ（愛好会）の巡回公演がヘレス、アルヘシラス、メディナ・シドニア、トレブヘナ、サン・フェルナンドを回り、マラガ県アルチドナでは学校でカホンの合奏をする。17日にはパトリシア・ゲレーロが率いるアンダルシア・フラメンコ舞踊団が、古楽合奏団アカデミア・デル・ピアチェーレとカディスで『Origen』を上演する。マドリードの祭典が閉じた2週間後、発祥の地は小さな町のペーニャまで巻き込んで祝う。\n\n## フラメンコギタリスト列伝\n\n- **今日の一人**: **ラモン・デ・アルヘシラス（Ramón de Algeciras、本名ラモン・サンチェス・ゴメス）**。1938年2月5日、カディス県アルヘシラス生まれ、2009年1月20日にマドリードで死去。父はギタリストのアントニオ・サンチェス・ペシーノ。5人きょうだいの長男で、弟に歌い手のペペ・デ・ルシアとギタリストのパコ・デ・ルシアがいる。伴奏ギター（トケ・パラ・カンテ）の名手として知られ、作品は140曲を超える。\n- **生い立ちと師弟の系譜**: アルヘシラスの愛好会ペーニャ・デル・カンテ・グランデが出す2024年の機関誌『Al-Yazirat』のラモン特集によると、父アントニオはセビリアの名ギタリスト、ニーニョ・リカルド（本名マヌエル・セラピ）の流儀に心酔し、自宅に歌い手を招く集まりを開いていた。ラモンは若いころ左官、大工、帳簿づけにも手を出したが、1953年に父の指導で芸の道に入った。作家フェリックス・グランデは1979年の『フラメンコの記憶』で「父の次に、パコ・デ・ルシアの最初のギター教師は兄ラモンだった」と書いている。\n- **転機1（1955年、17歳でバルデラマ一座へ）**: 同誌によると、1955年、魚の仲買人で愛好家のホセ・マリンの家で、まだニーニョ・リカルドが伴奏をしていた歌い手フアニート・バルデラマ（マリンの親友）が、父の願いを受けて17歳のラモンを一座に迎えた。巡業用のギターは、リカルドがマリンの資金援助で手配した、マドリードのエステソ家の工房のギターだった。その年の暮れにリカルドが一座を去ると、リカルドの直弟子だったマドリードのギタリスト、ホセ・マリア・パルド・ガルシアがラモンに技とファルセータを伝えた。一座の巡業は10年以上続いた。\n- **転機2（伴奏者として）**: 伴奏した歌い手は、アントニオ・マイレナ、ペペ・マルチェナ、ペペ・ピント、ラ・ニーニャ・デ・ロス・ペイネス、フォスフォリート、ペリコン・デ・カディス、チャト・デ・ラ・イスラ、そして1970年代のカマロン・デ・ラ・イスラまで及ぶ。リカルドからは「ラモンシート」と呼ばれ、マドリードでは夜の街へ連れ立つ仲だった。\n- **転機3（パコとの二重奏とテアトロ・レアル）**: 1960年代、弟パコと2本のギターのアルバムを何枚も録音した。1967年の『Dos guitarras flamencas en América Latina（ラテンアメリカの2本のフラメンコ・ギター）』では中南米の名曲をフラメンコの2本のギターに移した。1973年の『Fuente y caudal（泉と水量）』（「Entre dos aguas」を収録）にもギターでクレジットされている。1975年には兄弟で、マドリードの王立劇場テアトロ・レアルで演奏した初めてのフラメンコ・ギターの二人組になった。\n- **代表作1（二重奏）**: 公式配信の[『Cielito Lindo』](https://www.youtube.com/watch?v=fyoOEV_Z-UI)（1967年『Dos guitarras flamencas en América Latina』より、約2分半）。メキシコの有名な歌を2本のギターで弾く。片方が旋律を歌わせるあいだ、もう片方が和音とリズムで支え、役が入れ替わる。伴奏者として鍛えたラモンの、旋律を邪魔しない刻みに耳を澄ませたい。\n- **代表作2（カマロンの伴奏）**: 公式配信の[『Rosa María (Tangos)』](https://www.youtube.com/watch?v=-peFV0WweSw)（1976年、約2分）。配信のクレジットは歌カマロン、ギターはパコ・デ・ルシアとラモン・デ・アルヘシラスで、作詞作曲と制作は父アントニオ・サンチェス・ペシーノの名義。地元誌『Al-Yazirat』はこのタンゴをラモンの作品として挙げており、名義と伝承が分かれている。2本のギターがタンゴの4拍をどう分担し、カマロンの声の切れ目に短いファルセータを差し込むかを聴きたい。\n- **代表作3（三兄弟の舞台）**: アンダルシア放送アーカイブ公式の[『Paco de Lucía y sus hermanos Ramón de Algeciras y Pepe de Lucía por rumbas』](https://www.youtube.com/watch?v=IGHZMtTyIsQ)。1993年10月19日の番組『Fiebre del Sur』で、パコの六重奏団がルンバ「Caña de azúcar（サトウキビ）」を演奏する。歌はペペ、2本目のギターがラモンで、フルートとサックスのホルヘ・パルド、ベースのカルレス・ベナベント、打楽器のルベン・ダンタス、打楽器と踊りのマノロ・ソレールが並ぶ。パコの速いパッセージの下で、ラモンのギターがルンバの刻みを崩さず支えるところに注目したい。\n- **六重奏団での役目**: 1980年代初めに結成されたパコの六重奏団でラモンは2本目のギターを弾き、巡業の時間管理や事務まで引き受けた。遅刻した団員は叱られたという。地元のギタリスト、ホセ・カルロス・ゴメスの証言では、プエルト・バヌスの楽屋でマノロ・ブレネスがパコのギターを試していると、ラモンがそれを取り上げてパコに渡し、「マノロ、ギターを渡しな。こいつにファルセータを盗まれるぞ」と言った。\n- **使用ギター**: 1955年に一座へ入るとき、ニーニョ・リカルドが手配したマドリードのエステソ家の工房のギターを手にした。名工ドミンゴ・エステソ（9月23日の工房だより）の工房は、のちに甥のコンデ兄弟が受け継ぎ、パコが1970年代からほぼコンデ兄弟の楽器だけを弾いたことはよく知られている。ラモンが後年どの製作家の楽器を使ったかは、確かな資料が見つからなかった。\n- **技法と比較**: 同誌の評では、ラモンはニーニョ・リカルドの流儀を守りながら、技術の清潔さと際立ったリズム感、タンゴ、ブレリア、アレグリアスでの新しいリズムの型を持ち込んだ。弟パコが伴奏から独奏の頂点へ進んだのに対し、ラモンは生涯、歌を支える側にとどまった。歌い手フォスフォリートは「ラモンはパコを崇拝し、ギタリストとしての自分の道を犠牲にした。弟としては兄弟として愛し、ギタリストとしては神だった」と語っている。\n- **晩年と評価**: 1984年にはマドリード近郊ヘタフェの自宅で、オランダのギタリストの取材にニーニョ・リカルドの思い出を語った録音が残る。2004年に故郷アルヘシラスから功労の特別賞を受け、晩年はアルヘシラス近郊エル・リンコンシージョの家で多くの時間を過ごした。2024年、アルヘシラスの「パルマ・デ・プラタ」賞が没後の彼に贈られた。\n- **今から聴くなら**: まず『Cielito Lindo』で兄弟の二重奏を、次に『Rosa María』でカマロンの歌の後ろにいるギターを、最後に1993年のルンバで三兄弟が同じ舞台に立つ姿を見ると、「歌を支えるギター」がどう生まれたかが分かる。\n\n## フラメンコバイレ列伝\n\n- **今日の一人**: **フエンサンタ「ラ・モネタ」（Fuensanta \"La Moneta\"）**。1984年、グラナダ生まれの踊り手。評者はその生まれついての「サクロモンテの気性」を書き、グラナダの伝統的な踊りを軸にする。テアトロ・レアルの紹介では、マリオ・マヤとフアナ・アマジャに学んだ。\n- **転機**: 2003年、ラ・ウニオンの「カンテ・デ・ラス・ミナス」の舞踊部門で1位を取った（今日のパロ解説の舞台である）。若いころは他人の舞踊団で踊り、ラファエル・エステベス（今日のフラメンコニュース）とも短く共演した。2010年10月8日、セビリア・ビエナルで自作『Bailar, vivir（踊ること、生きること）』を発表し、ピアノのディエゴ・アマドールとのタンゴ、サンブラ、タラントを踊った。のちに『Hasta el tuétano（骨の髄まで）』（2017年）、ビエナルのための『Granada solo tiene salida por las estrellas（グラナダの出口は星にしかない）』（2018年）を作った。\n- **見どころ1**: アンダルシア・フラメンコ放送公式の[『Tientos y Tangos. Fuensanta La Moneta. 2017』](https://www.youtube.com/watch?v=ZR_qRGkaduE)（番組『Foro Flamenco』、歌フアン・アンヘル・ティラード、ギター、ルイス・マリアーノ）。ゆっくりしたティエントの重いブラソから、速いタンゴへ移った瞬間にサパテアードの密度が一気に上がるところに注目したい。\n- **見どころ2**: エクスポフラメンコ公式の[『Fuensanta La Moneta, en Maracena』](https://www.youtube.com/watch?v=6NGiKnSAmk8)（2024年10月24日、グラナダ県マラセナ）。小さな劇場で、歌い手2人、ギター、打楽器だけを相手に踊る。動きをため、一歩で空気を変える間合いを見たい。\n- **いま**: グラナダで自分の舞踊学校を率いる。2025年10月にはテアトロ・レアルの「フラメンコ・レアル」で10月21日のギタリスト列伝のホセ・フェルミン・フェルナンデスと共演し、2027年6月23〜25日には同じ企画で10月29日のバイレ列伝のラ・ピニョーナと共演する予定。チケットは2026年11月16日に発売される。\n\n## フラメンコカンテ列伝\n\n- **今日の一人**: **ペペ・デ・ルシア（Pepe de Lucía、本名ホセ・サンチェス・ゴメス）**。1945年9月25日、アルヘシラス生まれ。ラモンの弟で、パコの兄。歌い手、作曲家、プロデューサー。\n- **歩み**: 少年時代、パコと「ロス・チキートス・デ・アルヘシラス（アルヘシラスのちびっこたち）」を組み、1962年のヘレスの国際コンクールで成功を収めた。踊り手ホセ・グレコやアントニオ・ガデスの舞踊団で歌い、のちにパコの六重奏団の歌い手になった。カマロン、レメディオス・アマジャ、アスーカル・モレノ、アレハンドロ・サンスに歌詞を書いた。娘は歌手のマルー。\n- **聴きどころ**: ペペ・デ・ルシア公式の[『El Corazón De Mi Gente』](https://www.youtube.com/watch?v=YnSHgxsHivc)（ギター、ビセンテ・アミーゴ、2002年）。2003年のラテン・グラミー賞最優秀フラメンコ・アルバムの表題曲である。ビセンテの柔らかなファルセータの上で、ペペの声が言葉をはっきり置き、節回しを短く切り上げるところを聴きたい。\n- **兄弟で聴く**: アンダルシア・フラメンコ放送公式の[『Tangos. Paco y Pepe de Lucía. 1993』](https://www.youtube.com/watch?v=uGXQJZwpSwQ)（番組『Fiebre del Sur』）。ギターはパコとラモンで、ペペが歌う。ギタリスト列伝の三兄弟の映像と同じ番組の別の演奏である。\n- **いま**: 2021年にアンダルシア・メダル（芸術部門）を受け、同じ年に『Un nuevo universo（新しい宇宙）』で2度目のラテン・グラミー賞を受けた。インタビューでは「パコとカマロンのあいだで、越えられないコンクリートの壁2枚に挟まれていた」と語っている。\n\n## フラメンコギター工房だより\n\n- **今日の製作家**: **ペドロ・ムリエル（Pedro Muriel）**。セビリア県エレーラに工房を構え、主にフラメンコ・ギターを作る。\n- **系譜**: ギター販売店ソレラ・フラメンカの紹介によると、10月31日の工房だよりで紹介したセビリア県エステパのフランシスコ・サンチェスの弟子。ヘルンディーノ・フェルナンデス、マヌエル・レジェス、フランシスコ・バルバ、サントス・エルナンデス、マルセロ・バルベロら名工の楽器が彼の手を通り、構造の知識を深めた。製作を始めたのは遅く、作った本数は少ない。\n- **材の組み合わせ**: 同店の販売記録では、表板がドイツ松、裏板と側板がシープレスという伝統的なフラメンコの組み合わせのほか、表板がセコイアで裏板と側板がシープレス（2023年、2026年）、表板がカナダ杉で裏板と側板がブラジリアン・ローズウッド（2020年、2022年）の楽器がある。どれも売約済みである。\n- **弾き手と映像**: ソレラ・フラメンカ公式の[『Diego del Morao & Moskito en Solera Flamenca. Taranta/Bulerías』](https://www.youtube.com/watch?v=hVbUpmWrbrM)（2024年、約11分）。同店によると、ヘレスのディエゴ・デル・モラオ（9月25日・10月3日のギタリスト列伝）が約2年前に注文したムリエルのギターで、歌ホアキン「エル・ドゥエンデ」、踊りビオレタ・バリオ、手拍子と掛け声にホセ・コルドバ「モスキート」とディエゴ・アマジャが加わった。前半のタランタは今日のカルタヘネーラと同じF♯の響きで弾かれるので、開放弦の残響と低音の鳴りに注目したい。\n\n## フラメンコのパロ解説\n\n- **今日のパロ**: **カルタヘネーラ（Cartagenera）**。ムルシア州のカルタヘナとラ・ウニオンの鉱山地帯で生まれた歌で、「カンテス・ミネロ・レバンティーノス（鉱山と東部の歌）」に属する。過去全回のパロ解説で未紹介。\n- **起源と系統（諸説）**: スペイン語版ウィキペディアは、18世紀の土地のファンダンゴがフラメンコ化したものと説明し、19世紀にアンダルシア、特にアルメリアからの鉱山労働者の移住とともに育ったとする。米カリフォルニア大学サンディエゴ校のサイトにあるフラメンコ解説（以下、UCSD解説）では、カルタヘナの歌い手アントニオ・ピニャーナが、麻底の靴の職人だった「エル・ロホ・エル・アルパルガテロ（赤毛の靴屋）」の仕事を1885年ごろとし、その息子アントニオ・グラウ・ダウセットが父の歌をピニャーナに伝えた。一方、ハエンやアルメリアの鉱夫が持ち込んだタラントとカルタヘナの「夜明けの歌」が混ざって生まれたとする説もある。決定的なフラメンコの形を定め、各地に広めたのはアントニオ・チャコンとされる。親戚はファンダンゴ、タランタ、ミネーラ、マラゲーニャ。\n- **コンパス（拍子）**: 決まった拍のない「カンテ・リブレ（自由リズム）」。英語版ウィキペディアによれば、鉱山の歌はもとは「アバンドラオ」と呼ばれる3拍子の踊りのリズムで歌われたが、同じ時代に拍を失った。祖先のファンダンゴの3拍子「1、2、**3**、1、2、**3**」と比べると、いまのカルタヘネーラでは歌い手が一節ごとに息の長さを決め、パルマは入らない。踊りには、同じ響きに拍をつけたタラント（9月17日・10月6日）が使われる。\n- **調性とコード進行**: ギターはタランタと同じF♯のフリジア旋法の形で弾くのが基本で、UCSD解説もF♯を土台に説明している。骨組みは**Bm → A → G → F♯**のアンダルシア終止で、F♯は開放弦を響かせた独特の和音になる。歌が入ると長調の側へ移り、英語版ウィキペディアによればチャコンの伴奏者ラモン・モントーヤ以後、鉱山の歌は**D**長調で歌い、節の終わりでF♯へ戻る形になった。UCSD解説は、カルタヘネーラの第1行が**D7**を強く鳴らし、歌い手がその7度の音**C**を長く伸ばすのが目印だと書く。高さは歌い手の声に合わせてカポタストで動かす。\n- **レトラの形式とテーマ**: ファンダンゴと同じ8音節の詩で、スペイン語版ウィキペディアによれば4行か5行。鉱山の労働そのものは歌わないとされる。たとえば「ロス・ピカロス・タルタネロス（いたずらな馬車引きたち）」は、タルタナと呼ばれる幌つき馬車の御者を歌った定番のレトラである。\n- **聴きどころ**: カンテでは、第1行の伸ばしと、節の途中で長調の明るさが差すところ。ギターでは、歌の前後にはさむF♯の響きのファルセータと、歌の下で和音を置くだけの控えめな伴奏の対比。ラ・ウニオンの「カンテ・デ・ラス・ミナス」のコンクールには、カルタヘネーラの部門がある。スペイン語版ウィキペディアの写真説明によれば、10月30日のカンテ列伝のミゲル・ポベダは1993年、同祭でカルタヘネーラ部門の賞を取った。\n- **代表録音1（チャコンとモントーヤ）**: 公式配信の[『Si vas a San Antolín (Cartagenera)』](https://www.youtube.com/watch?v=VNXYhOu5Krc)（ドン・アントニオ・チャコン、ギター、ラモン・モントーヤ、約3分20秒）。形を定めた人の録音として、高い声で節を長く伸ばし、節の終わりでギターのF♯へ着地するところを聴きたい。今日のフラメンコニュースの『Doncellas』が軸にした2人でもある。\n- **代表録音2（2つの型の聴き比べ）**: エンリケ・モレンテが1977年のアルバム『...Y al volver la vista atrás』で、9月22日・28日のギタリスト列伝のペペ・アビチュエラ（2026年8月に死去）のギターと録った2曲。[『Los pícaros tartaneros (Cartagenera clásica)』](https://www.youtube.com/watch?v=01o1NROfrGc)は古い型で約2分、[『Los aires son desabríos (Cartagenera de Chacón)』](https://www.youtube.com/watch?v=VrdC3UhEhQQ)はチャコンの型。チャコンの型のほうが旋律の上下が細かく、飾りが多いことに注目したい。\n- **代表録音3（カマロンとビセンテ・アミーゴ）**: アンダルシア放送アーカイブ公式の[『Camarón de la Isla, con Vicente Amigo a la guitarra, cartagenera』](https://www.youtube.com/watch?v=xRdPS3OWIi8)（1989年10月6日、番組『Puerta del Cante』）。説明によると、ビセンテがカマロンを伴奏したのはこの番組だけだった。同じ「ロス・ピカロス・タルタネロス」を、モレンテの録音と、声の張りと節の伸ばし方で比べたい。\n- **似たパロとの聴き分け方**: タランタとは伴奏の型が同じだが、UCSD解説はカルタヘネーラのほうが録音ごとの旋律のぶれが小さいと書く。第1行の**D7**と伸ばした**C**が聞こえたらカルタヘネーラの合図。マラゲーニャも同じファンダンゴの子孫だが、ギターはEの形（ポル・アリーバ）で弾かれるので、響きの低さで聴き分けられる。\n\n## まとめ\n\n- 2026年11月3日、日本の文化の日に、「兄弟と仲間でつないだフラメンコ」をたどった。17歳でバルデラマの一座に入り、弟パコの最初の師となり、生涯歌を支えたラモン・デ・アルヘシラス。ラテン・グラミーを2度受けた弟ペペ・デ・ルシア。ラ・ウニオンで頭角を現したラ・モネタ。師フランシスコ・サンチェスの技を継ぐペドロ・ムリエル。そして鉱山の町の歌カルタヘネーラ。「ラ・ウニオン・アセ・ラ・フエルサ」のとおり、一人の天才の後ろには、支える家族と仲間がいた。\n\n## 参考ソース\n\n- 国内: El País「Sánchez anuncia ayudas específicas y el adelanto de las indemnizaciones para las víctimas del accidente de Urda」（2026年11月2日） https://elpais.com/internacional/2026-11-02/sanchez-debemos-recuperar-la-confianza-en-la-alta-velocidad-cuanto-antes-y-cueste-lo-que-cueste.html\n- 国内: El País「Máxima presión para el cese del presidente de Adif a horas de la comparecencia de Puente en el Congreso」（2026年11月2日） https://elpais.com/espana/2026-11-02/maxima-presion-para-el-cese-del-presidente-de-adif-a-horas-de-la-comparecencia-de-puente-en-el-congreso.html\n- 国内: El Mundo「El PSOE pierde 450.000 votos y cae por debajo de 100 escaños en la primera encuesta tras la tragedia de Urda」（2026年11月1日） https://www.elmundo.es/espana/encuestas/2026/11/01/6ae77446e4d4d8f3698b458a.html\n- 文化: El País「El cabildo de la Catedral de Oviedo rechaza por “inapropiado” que Netflix ruede en el templo ‘La Regenta’」（2026年11月2日） https://elpais.com/cultura/cine/2026-11-02/el-cabildo-de-la-catedral-de-oviedo-rechaza-que-netflix-ruede-en-el-templo-parte-de-la-regenta-con-ester-exposito-y-oriol-pla.html\n- 文化: El País「Marisa Manchado, el último viaje」（2026年10月31日） https://elpais.com/cultura/2026-10-31/marisa-manchado-el-ultimo-viaje.html\n- 文化: El Mundo「La escritora Eva Baltasar gana con Ocàs i facinació el reconocido premio Médicis Étranger en Francia」（2026年11月2日） https://www.elmundo.es/cultura/literatura/2026/11/02/6ae88a4de85ece8a528b457a.html\n- フラメンコ: Guía Flama「Estevez & Paños conquistan Suma Flamenca de Madrid con ‘Doncellas’」（2026年11月1日） https://www.guiaflama.com/noticias/estevez-panos-conquistan-suma-flamenca-de-madrid-con-doncellas-una-celebracion-del-flamenco-y-de-la-guitarra-de-ramon-montoya/\n- フラメンコ: Guía Flama「Israel Fernández clausura la Suma Flamenca: mucho cante, pero faltó el pellizco」（2026年11月2日） https://www.guiaflama.com/noticias/israel-fernandez-clausura-la-suma-flamenca-mucho-cante-pero-falto-el-pellizco/\n- フラメンコ: Guía Flama「Andalucía celebra el Día Internacional del Flamenco 2026」（2026年11月2日） https://www.guiaflama.com/noticias/andalucia-celebra-el-dia-internacional-del-flamenco-2026/\n- ギター列伝: Revista de Flamenco Al-Yazirat 2024（ラモン・デ・アルヘシラス特集） https://loscaminosdelcante.com/wp-content/uploads/2024/11/revista-al-yazirat-2024-web-2.pdf\n- ギター列伝: Wikipedia「Ramón de Algeciras」 https://es.wikipedia.org/wiki/Ram%C3%B3n_de_Algeciras\n- ギター列伝: Wikipedia「Fuente y caudal」 https://en.wikipedia.org/wiki/Fuente_y_caudal\n- ギター列伝: Wikipedia「Dos guitarras flamencas en América Latina」 https://en.wikipedia.org/wiki/Dos_guitarras_flamencas_en_Am%C3%A9rica_Latina\n- ギター列伝: Wikipedia「Hermanos Conde」 https://en.wikipedia.org/wiki/Hermanos_Conde\n- バイレ列伝: Teatro Real「La Moneta y La Piñona」 https://www.teatroreal.es/en/show/moneta-y-pinona\n- バイレ列伝: DeFlamenco「XVI Bienal de Flamenco. Bailar, vivir. La Moneta」 https://deflamenco.com/revista/resenas-actuaciones/xvi-bienal-de-flamenco-bailar-vivir-la-moneta-an-capaula-manuel-de-paula1-1.html\n- バイレ列伝: Vida Flamenca「Flamenco Real: La Moneta y José Fermín Fernández」 https://vidaflamenca.org/flamenco-real-pena-la-plateria-la-moneta-y-jose-fermin-fernandez-15-17-oct-2025/\n- カンテ列伝: Wikipedia「Pepe de Lucía」 https://es.wikipedia.org/wiki/Pepe_de_Luc%C3%ADa\n- カンテ列伝: Latin Grammy「Pepe de Lucía」 https://cms.latingrammy.com/en/artists/pepe-de-lucia-19863/\n- カンテ列伝: ExpoFlamenco「Pepe de Lucía takes home the Latin Grammy for Un nuevo universo」 https://expoflamenco.com/archivo/en/international/pepe-de-lucia-takes-home-the-latin-grammy-for-un-nuevo-universo/\n- 工房だより: Solera Flamenca「Pedro Muriel guitars」 https://www.flamencoguitarsforsale.net/en/pedro-muriel-guitars\n- 工房だより: Solera Flamenca「Diego del Morao & Moskito in Solera Flamenca. Taranta/Bulerias (Guitar Pedro Muriel)」 https://www.flamencoguitarsforsale.net/en/diego-del-morao-moskito-in-solera-flamenca-taranta-bulerias-guitar-pedro-muriel/\n- パロ解説: Wikipedia「Cartagenera」 https://es.wikipedia.org/wiki/Cartagenera\n- パロ解説: Wikipedia「Cartageneras」 https://en.wikipedia.org/wiki/Cartageneras\n- パロ解説: UCSD flamenco pages「Mineras / Cartageneras」 https://pages.ucsd.edu/~moore/flamenco/mineras-cartegeneras.htm\n- パロ解説: Wikipedia「Tarantas」 https://en.wikipedia.org/wiki/Tarantas\n",
-        "timeline": {
-          "version": 1,
-          "source": "tts_voicevox",
-          "fps": 30,
-          "totalFrames": 35409,
-          "audioDurationSec": 1180.307333,
-          "cues": [
-            {
-              "speaker": "A",
-              "text": "ラ・ウニオン・アセ・ラ・フエルサ！ 2026年11月3日、スペイン文化・フラメンコ便りなのだ。",
-              "section": "オープニング：2026年11月3日 — スペイン文化・フラメンコ便り",
-              "startFrame": 18,
-              "endFrame": 356
-            },
-            {
-              "speaker": "B",
-              "text": "四国めたんよ。直訳は「団結は力をつくる」。家族や仲間で力を合わせるときのことわざで、日本語の「団結は力なり」ね。",
-              "section": "オープニング：2026年11月3日 — スペイン文化・フラメンコ便り",
-              "startFrame": 364,
-              "endFrame": 683
-            },
-            {
-              "speaker": "A",
-              "text": "ラ・ウニオンって、町の名前にもなかったのだ？",
-              "section": "オープニング：2026年11月3日 — スペイン文化・フラメンコ便り",
-              "startFrame": 691,
-              "endFrame": 820
-            },
-            {
-              "speaker": "B",
-              "text": "ええ。今日のパロ、カルタヘネーラが生まれた鉱山の町ラ・ウニオンと同じ言葉なの。日本は今日、文化の日ね。",
-              "section": "オープニング：2026年11月3日 — スペイン文化・フラメンコ便り",
-              "startFrame": 827,
-              "endFrame": 1097
-            },
-            {
-              "speaker": "A",
-              "text": "今日の主役は、パコ・デ・ルシアのお兄さんたちなのだ！",
-              "section": "オープニング：2026年11月3日 — スペイン文化・フラメンコ便り",
-              "startFrame": 1105,
-              "endFrame": 1268
-            },
-            {
-              "speaker": "B",
-              "text": "ギターは長男ラモン・デ・アルヘシラス、歌はペペ・デ・ルシア。踊りはラ・ウニオンで1位を取ったラ・モネタよ。",
-              "section": "オープニング：2026年11月3日 — スペイン文化・フラメンコ便り",
-              "startFrame": 1275,
-              "endFrame": 1578
-            },
-            {
-              "speaker": "A",
-              "text": "69人が亡くなったウルダの列車事故には、国の支援策が出るのだ？",
-              "section": "スペイン国内ニュース",
-              "startFrame": 1596,
-              "endFrame": 1778
-            },
-            {
-              "speaker": "B",
-              "text": "サンチェス首相が、今日11月3日の閣議で承認すると発表したわ。事故保険の補償額を倍にする助成、補償金の前払い、休業時の給付の拡充、被害者向けの総合窓口の4本柱よ。",
-              "section": "スペイン国内ニュース",
-              "startFrame": 1786,
-              "endFrame": 2236
-            },
-            {
-              "speaker": "A",
-              "text": "首相は、どんな言葉を使ったのだ？",
-              "section": "スペイン国内ニュース",
-              "startFrame": 2243,
-              "endFrame": 2337
-            },
-            {
-              "speaker": "B",
-              "text": "「壊れた信頼を、どんな代償を払っても取り戻す」。一方で、線路を管理するアディフの総裁には、辞任を求める圧力が強まっているわ。",
-              "section": "スペイン国内ニュース",
-              "startFrame": 2345,
-              "endFrame": 2654
-            },
-            {
-              "speaker": "A",
-              "text": "11月29日の総選挙への影響は出ているのだ？",
-              "section": "スペイン国内ニュース",
-              "startFrame": 2661,
-              "endFrame": 2803
-            },
-            {
-              "speaker": "B",
-              "text": "エル・ムンド紙の事故後初の調査で、首相の社会労働党が、今の議会で初めて25%を割ったの。年初のアダムスの事故と合わせて死者は115人、その重さが数字に出ているわね。",
-              "section": "スペイン国内ニュース",
-              "startFrame": 2810,
-              "endFrame": 3235
-            },
-            {
-              "speaker": "A",
-              "text": "オビエドの大聖堂が、ネットフリックスの撮影を断ったのだ？",
-              "section": "文化・芸能ニュース",
-              "startFrame": 3253,
-              "endFrame": 3411
-            },
-            {
-              "speaker": "B",
-              "text": "19世紀の小説『ラ・レヘンタ』の映画化よ。聖堂の参事会員と裁判所長夫人をめぐる物語で、大聖堂の首席司祭は「教会への攻撃だ」と言ったわ。",
-              "section": "文化・芸能ニュース",
-              "startFrame": 3419,
-              "endFrame": 3829
-            },
-            {
-              "speaker": "B",
-              "text": "しかも「母親を攻撃しに来る人に、自分のバルコニーは貸せない」とたとえたの。台本の約25ページを読んだうえでの判断だそうよ。",
-              "section": "文化・芸能ニュース",
-              "startFrame": 3837,
-              "endFrame": 4133
-            },
-            {
-              "speaker": "A",
-              "text": "前の映画化のときは、どうだったのだ？",
-              "section": "文化・芸能ニュース",
-              "startFrame": 4140,
-              "endFrame": 4240
-            },
-            {
-              "speaker": "B",
-              "text": "1974年版も、1994年に撮ったテレビ版も、この大聖堂で撮影したの。堂内で撮れない初めての映像化になるわ。",
-              "section": "文化・芸能ニュース",
-              "startFrame": 4247,
-              "endFrame": 4565
-            },
-            {
-              "speaker": "A",
-              "text": "同じ小説で賞を取った作曲家が、あの事故で亡くなっていたのだな。",
-              "section": "文化・芸能ニュース",
-              "startFrame": 4573,
-              "endFrame": 4733
-            },
-            {
-              "speaker": "B",
-              "text": "ええ、マリサ・マンチャドね。140年前の小説が、今年は悲しい形でも話題になってしまったわ。",
-              "section": "文化・芸能ニュース",
-              "startFrame": 4741,
-              "endFrame": 4991
-            },
-            {
-              "speaker": "A",
-              "text": "フランスでは、カタルーニャの作家が賞を取ったのだ！",
-              "section": "文化・芸能ニュース",
-              "startFrame": 4998,
-              "endFrame": 5117
-            },
-            {
-              "speaker": "B",
-              "text": "エバ・バルタサルが、メディシス賞の外国小説部門よ。仕事と住まいを失った女性が、雇い主の家に執着していく物語で、出版社は「カタルーニャ語の作品で初めて」と言っているわ。",
-              "section": "文化・芸能ニュース",
-              "startFrame": 5125,
-              "endFrame": 5561
-            },
-            {
-              "speaker": "A",
-              "text": "マドリードのスマ・フラメンカで、変わった舞台が喝采を浴びたのだ？",
-              "section": "フラメンコニュース",
-              "startFrame": 5579,
-              "endFrame": 5748
-            },
-            {
-              "speaker": "B",
-              "text": "エステベスとパニョスの『ドンセージャス』よ。ギター1本と9人の踊り手で、名ギタリストのラモン・モントーヤを軸に、昔の宴を描くの。",
-              "section": "フラメンコニュース",
-              "startFrame": 5756,
-              "endFrame": 6083
-            },
-            {
-              "speaker": "A",
-              "text": "昔の歌い手も、舞台に出てくるのだ？",
-              "section": "フラメンコニュース",
-              "startFrame": 6090,
-              "endFrame": 6194
-            },
-            {
-              "speaker": "B",
-              "text": "デジタル化した古い録音で、ニーニャ・デ・ロス・ペイネスやアントニオ・チャコンの声がよみがえるの。チャコンの場面では、喉の飴を売る昔のラジオ広告のような遊びもあるわ。",
-              "section": "フラメンコニュース",
-              "startFrame": 6201,
-              "endFrame": 6554
-            },
-            {
-              "speaker": "A",
-              "text": "チャコンとモントーヤは、今日のパロ解説にも出てくるのだな。",
-              "section": "フラメンコニュース",
-              "startFrame": 6561,
-              "endFrame": 6698
-            },
-            {
-              "speaker": "B",
-              "text": "そうなの。閉幕はイスラエル・フェルナンデスで、ギターはアントニオ・エル・レロヘロとディエゴ・デル・モラオよ。",
-              "section": "フラメンコニュース",
-              "startFrame": 6706,
-              "endFrame": 6978
-            },
-            {
-              "speaker": "A",
-              "text": "評判はどうだったのだ？",
-              "section": "フラメンコニュース",
-              "startFrame": 6985,
-              "endFrame": 7048
-            },
-            {
-              "speaker": "B",
-              "text": "評者は歌の質を認めつつ、「心を揺さぶるペリスコ、つまりひとつまみが来なかった」と書いたわ。",
-              "section": "フラメンコニュース",
-              "startFrame": 7055,
-              "endFrame": 7265
-            },
-            {
-              "speaker": "A",
-              "text": "厳しいのだ。アンダルシアでも、何か大きな催しがあるのだ？",
-              "section": "フラメンコニュース",
-              "startFrame": 7272,
-              "endFrame": 7434
-            },
-            {
-              "speaker": "B",
-              "text": "11月16日の国際フラメンコの日に、8県すべてで催しがあるの。ペーニャの公演は、アルヘシラスやメディナ・シドニアのような町も回るわ。",
-              "section": "フラメンコニュース",
-              "startFrame": 7442,
-              "endFrame": 7772
-            },
-            {
-              "speaker": "A",
-              "text": "首都の祭典が終わった2週間後に、発祥の地が小さな町ごと祝うのだな。",
-              "section": "フラメンコニュース",
-              "startFrame": 7780,
-              "endFrame": 7966
-            },
-            {
-              "speaker": "A",
-              "text": "ギタリスト列伝は、ラモン・デ・アルヘシラスなのだ！",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 7984,
-              "endFrame": 8136
-            },
-            {
-              "speaker": "B",
-              "text": "本名ラモン・サンチェス・ゴメス。1938年2月5日、カディス県アルヘシラス生まれで、2009年にマドリードで亡くなったわ。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 8144,
-              "endFrame": 8465
-            },
-            {
-              "speaker": "A",
-              "text": "パコ・デ・ルシアの、お兄さんなのだな。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 8472,
-              "endFrame": 8602
-            },
-            {
-              "speaker": "B",
-              "text": "5人きょうだいの長男よ。父アントニオもギタリストで、セビリアの名手ニーニョ・リカルドの弾き方に心酔し、歌い手を家に招いて集まりを開いていたの。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 8609,
-              "endFrame": 8943
-            },
-            {
-              "speaker": "B",
-              "text": "ラモンは若いころ左官や大工もやってみたけれど、1953年に父の指導で芸の道に入ったわ。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 8951,
-              "endFrame": 9177
-            },
-            {
-              "speaker": "A",
-              "text": "パコには、誰がギターを教えたのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 9185,
-              "endFrame": 9282
-            },
-            {
-              "speaker": "B",
-              "text": "作家フェリックス・グランデは1979年に「父の次に、パコの最初のギター教師は兄ラモンだった」と書いているわ。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 9290,
-              "endFrame": 9580
-            },
-            {
-              "speaker": "A",
-              "text": "最初の大きな転機は、いつなのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 9587,
-              "endFrame": 9686
-            },
-            {
-              "speaker": "B",
-              "text": "1955年、17歳のときよ。魚の仲買人ホセ・マリンの家で、マリンの親友の歌手フアニート・バルデラマが、父の願いを受けてラモンを一座に迎えたの。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 9693,
-              "endFrame": 10076
-            },
-            {
-              "speaker": "A",
-              "text": "巡業に持っていくギターは、どうしたのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 10084,
-              "endFrame": 10187
-            },
-            {
-              "speaker": "B",
-              "text": "ニーニョ・リカルドが、マリンのお金の援助で、マドリードのエステソ家の工房のギターを手配してくれたの。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 10195,
-              "endFrame": 10410
-            },
-            {
-              "speaker": "A",
-              "text": "9月23日の工房だよりの、ドミンゴ・エステソなのだ！",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 10417,
-              "endFrame": 10577
-            },
-            {
-              "speaker": "B",
-              "text": "そうよ。その工房はのちに甥のコンデ兄弟が継いで、パコは1970年代からほぼコンデ兄弟の楽器だけを弾いたの。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 10585,
-              "endFrame": 10853
-            },
-            {
-              "speaker": "A",
-              "text": "リカルドとは、一座でずっと一緒だったのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 10861,
-              "endFrame": 10969
-            },
-            {
-              "speaker": "B",
-              "text": "その年の暮れにリカルドは一座を去ったの。代わりに、リカルドの直弟子だったマドリードのホセ・マリア・パルドが、技とファルセータを伝えたそうよ。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 10977,
-              "endFrame": 11296
-            },
-            {
-              "speaker": "B",
-              "text": "リカルドはラモンを「ラモンシート」と呼んで、マドリードでは夜の街へ連れ立つ仲だったわ。バルデラマとの巡業は10年以上続いたの。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 11303,
-              "endFrame": 11589
-            },
-            {
-              "speaker": "A",
-              "text": "ほかにも、たくさんの歌い手を支えたのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 11597,
-              "endFrame": 11705
-            },
-            {
-              "speaker": "B",
-              "text": "アントニオ・マイレナ、ペペ・ピント、ラ・ニーニャ・デ・ロス・ペイネス、フォスフォリート。1970年代には、カマロン・デ・ラ・イスラよ。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 11713,
-              "endFrame": 12146
-            },
-            {
-              "speaker": "A",
-              "text": "パコとは、一緒にアルバムを作ったのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 12153,
-              "endFrame": 12259
-            },
-            {
-              "speaker": "B",
-              "text": "1960年代に、2本のギターのアルバムを何枚も録音したわ。1967年の『ラテンアメリカの2本のフラメンコ・ギター』では、中南米の名曲を二重奏にしたの。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 12267,
-              "endFrame": 12702
-            },
-            {
-              "speaker": "A",
-              "text": "その中の一曲を、聴いてみたいのだ。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 12710,
-              "endFrame": 12804
-            },
-            {
-              "speaker": "B",
-              "text": "公式配信の『シエリト・リンド』よ。片方が旋律を歌わせるあいだ、もう片方が和音とリズムで支えて、役が入れ替わるの。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 12812,
-              "endFrame": 13131
-            },
-            {
-              "speaker": "A",
-              "text": "カマロンとの録音も、残っているのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 13139,
-              "endFrame": 13241
-            },
-            {
-              "speaker": "B",
-              "text": "1976年の『ロサ・マリア』、タンゴよ。配信のクレジットでは、ギターはパコとラモンの二人なの。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 13249,
-              "endFrame": 13508
-            },
-            {
-              "speaker": "A",
-              "text": "この曲は、誰が作ったのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 13515,
-              "endFrame": 13600
-            },
-            {
-              "speaker": "B",
-              "text": "クレジットは父アントニオの名義だけど、地元誌はラモンの作として挙げているの。名義と伝承が分かれている曲ね。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 13608,
-              "endFrame": 13849
-            },
-            {
-              "speaker": "A",
-              "text": "聴くときは、どこに注目すればいいのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 13857,
-              "endFrame": 13961
-            },
-            {
-              "speaker": "B",
-              "text": "2本のギターがタンゴの4拍を分け合って、カマロンの声の切れ目に短いファルセータを差し込むところよ。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 13968,
-              "endFrame": 14175
-            },
-            {
-              "speaker": "A",
-              "text": "パコの代表作『エントレ・ドス・アグアス』にも、ラモンは関わっているのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 14183,
-              "endFrame": 14407
-            },
-            {
-              "speaker": "B",
-              "text": "1973年のアルバム『泉と水量』に、ギターでクレジットされているわ。1975年には兄弟で王立劇場に立った、初めてのフラメンコ・ギターの二人組になったの。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 14414,
-              "endFrame": 14855
-            },
-            {
-              "speaker": "A",
-              "text": "三兄弟がそろった映像はあるのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 14862,
-              "endFrame": 14957
-            },
-            {
-              "speaker": "B",
-              "text": "アンダルシア放送の公式アーカイブに、1993年10月19日のルンバがあるわ。パコの六重奏団で、歌がペペ、2本目のギターがラモンよ。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 14964,
-              "endFrame": 15316
-            },
-            {
-              "speaker": "A",
-              "text": "どこを見ればいいのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 15323,
-              "endFrame": 15378
-            },
-            {
-              "speaker": "B",
-              "text": "パコの速いフレーズの下で、ラモンがルンバの刻みを一度も崩さないところね。ホルヘ・パルドのフルートが加わっても、土台は揺れないの。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 15385,
-              "endFrame": 15673
-            },
-            {
-              "speaker": "A",
-              "text": "六重奏団では、ギター以外の仕事もしたのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 15681,
-              "endFrame": 15807
-            },
-            {
-              "speaker": "B",
-              "text": "巡業の時間管理から事務まで引き受けて、遅刻した団員はきっちり叱られたそうよ。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 15815,
-              "endFrame": 15990
-            },
-            {
-              "speaker": "A",
-              "text": "楽屋でも、弟のことを気にかけていたのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 15998,
-              "endFrame": 16115
-            },
-            {
-              "speaker": "B",
-              "text": "プエルト・バヌスの楽屋で、別のギタリストがパコのギターを試していたの。ラモンはそれを取り上げて、パコに渡したそうよ。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 16122,
-              "endFrame": 16389
-            },
-            {
-              "speaker": "A",
-              "text": "なんて言ったのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 16396,
-              "endFrame": 16441
-            },
-            {
-              "speaker": "B",
-              "text": "「マノロ、ギターを渡しな。こいつにファルセータを盗まれるぞ」。冗談めかして、弟の指を温めさせたのね。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 16449,
-              "endFrame": 16686
-            },
-            {
-              "speaker": "A",
-              "text": "弾き方には、どんな特徴があったのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 16694,
-              "endFrame": 16794
-            },
-            {
-              "speaker": "B",
-              "text": "リカルドの流儀を守りつつ、技術の清潔さと鋭いリズム感、タンゴやブレリアやアレグリアスに新しいリズムの型を持ち込んだと評されているわ。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 16802,
-              "endFrame": 17097
-            },
-            {
-              "speaker": "B",
-              "text": "パコは伴奏から独奏の頂点へ進んだけど、ラモンは生涯、歌を支える側にいたの。歌い手フォスフォリートは、その理由をこう語ったわ。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 17105,
-              "endFrame": 17407
-            },
-            {
-              "speaker": "B",
-              "text": "「ラモンはパコを崇拝し、ギタリストとしての道を犠牲にした。ギタリストとしては、パコは彼の神だった」。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 17415,
-              "endFrame": 17633
-            },
-            {
-              "speaker": "A",
-              "text": "晩年は、どう過ごしたのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 17641,
-              "endFrame": 17721
-            },
-            {
-              "speaker": "B",
-              "text": "1984年には、ニーニョ・リカルドの思い出を語った取材の録音が残っているわ。2004年に故郷から功労の特別賞を受けたの。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 17728,
-              "endFrame": 18036
-            },
-            {
-              "speaker": "B",
-              "text": "2024年には、アルヘシラスのパルマ・デ・プラタ賞が、亡くなった彼に贈られたわ。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 18044,
-              "endFrame": 18255
-            },
-            {
-              "speaker": "A",
-              "text": "今から聴くなら、どこから入ればいいのだ？",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 18262,
-              "endFrame": 18366
-            },
-            {
-              "speaker": "B",
-              "text": "まず『シエリト・リンド』で二重奏を、次に『ロサ・マリア』でカマロンの後ろのギターを。最後に1993年のルンバで、三兄弟が同じ舞台に立つ姿を見てほしいの。",
-              "section": "フラメンコギタリスト列伝",
-              "startFrame": 18373,
-              "endFrame": 18816
-            },
-            {
-              "speaker": "A",
-              "text": "バイレ列伝は、ラ・モネタなのだ！",
-              "section": "フラメンコバイレ列伝",
-              "startFrame": 18834,
-              "endFrame": 18933
-            },
-            {
-              "speaker": "B",
-              "text": "本名フエンサンタ。1984年、グラナダ生まれの踊り手よ。マリオ・マヤとフアナ・アマジャに学んだの。",
-              "section": "フラメンコバイレ列伝",
-              "startFrame": 18940,
-              "endFrame": 19207
-            },
-            {
-              "speaker": "A",
-              "text": "ラ・ウニオンで1位を取ったのは、いつなのだ？",
-              "section": "フラメンコバイレ列伝",
-              "startFrame": 19214,
-              "endFrame": 19339
-            },
-            {
-              "speaker": "B",
-              "text": "2003年よ。カンテ・デ・ラス・ミナスの舞踊部門で、今日のパロの故郷ね。若いころは他人の舞踊団で踊り、エステベスとも短く共演したの。",
-              "section": "フラメンコバイレ列伝",
-              "startFrame": 19347,
-              "endFrame": 19711
-            },
-            {
-              "speaker": "A",
-              "text": "自分の作品も作っているのだ？",
-              "section": "フラメンコバイレ列伝",
-              "startFrame": 19718,
-              "endFrame": 19800
-            },
-            {
-              "speaker": "B",
-              "text": "2010年のセビリア・ビエナルで、自作『踊ること、生きること』を発表したわ。ピアノのディエゴ・アマドールとタンゴを踊ったの。",
-              "section": "フラメンコバイレ列伝",
-              "startFrame": 19808,
-              "endFrame": 20104
-            },
-            {
-              "speaker": "A",
-              "text": "映像では、どこを見ればいいのだ？",
-              "section": "フラメンコバイレ列伝",
-              "startFrame": 20111,
-              "endFrame": 20201
-            },
-            {
-              "speaker": "B",
-              "text": "アンダルシア・フラメンコ放送公式の、2017年の『ティエントス・イ・タンゴス』よ。重いティエントから速いタンゴへ移った瞬間に、サパテアードの密度が跳ね上がるの。",
-              "section": "フラメンコバイレ列伝",
-              "startFrame": 20208,
-              "endFrame": 20648
-            },
-            {
-              "speaker": "A",
-              "text": "最近の舞台も見られるのだ？",
-              "section": "フラメンコバイレ列伝",
-              "startFrame": 20655,
-              "endFrame": 20731
-            },
-            {
-              "speaker": "B",
-              "text": "エクスポフラメンコ公式に、2024年10月のグラナダ県マラセナの公演があるわ。動きをため、一歩で空気を変える間合いを見て。",
-              "section": "フラメンコバイレ列伝",
-              "startFrame": 20738,
-              "endFrame": 21029
-            },
-            {
-              "speaker": "B",
-              "text": "2027年6月には王立劇場の企画で、10月29日のバイレ列伝のラ・ピニョーナと共演するの。チケットは11月16日発売よ。",
-              "section": "フラメンコバイレ列伝",
-              "startFrame": 21037,
-              "endFrame": 21377
-            },
-            {
-              "speaker": "A",
-              "text": "カンテ列伝は、ペペ・デ・ルシアなのだ！ ラモンの弟なのだな。",
-              "section": "フラメンコカンテ列伝",
-              "startFrame": 21395,
-              "endFrame": 21592
-            },
-            {
-              "speaker": "B",
-              "text": "本名ホセ・サンチェス・ゴメス。1945年9月25日、アルヘシラス生まれで、パコの兄にあたるわ。",
-              "section": "フラメンコカンテ列伝",
-              "startFrame": 21600,
-              "endFrame": 21876
-            },
-            {
-              "speaker": "A",
-              "text": "子どものころから、パコと組んでいたのだ？",
-              "section": "フラメンコカンテ列伝",
-              "startFrame": 21884,
-              "endFrame": 21983
-            },
-            {
-              "speaker": "B",
-              "text": "「アルヘシラスのちびっこたち」という二人組で、1962年のヘレスの国際コンクールで成功したの。のちにパコの六重奏団の歌い手になったわ。",
-              "section": "フラメンコカンテ列伝",
-              "startFrame": 21991,
-              "endFrame": 22317
-            },
-            {
-              "speaker": "A",
-              "text": "歌詞も書いているのだ？",
-              "section": "フラメンコカンテ列伝",
-              "startFrame": 22324,
-              "endFrame": 22381
-            },
-            {
-              "speaker": "B",
-              "text": "カマロンやアレハンドロ・サンスにも書いているわ。娘は歌手のマルーよ。",
-              "section": "フラメンコカンテ列伝",
-              "startFrame": 22388,
-              "endFrame": 22536
-            },
-            {
-              "speaker": "A",
-              "text": "代表作は、どこを聴けばいいのだ？",
-              "section": "フラメンコカンテ列伝",
-              "startFrame": 22544,
-              "endFrame": 22639
-            },
-            {
-              "speaker": "B",
-              "text": "本人公式の『エル・コラソン・デ・ミ・ヘンテ』よ。2003年のラテン・グラミー賞を受けたアルバムの表題曲で、ギターはビセンテ・アミーゴなの。",
-              "section": "フラメンコカンテ列伝",
-              "startFrame": 22647,
-              "endFrame": 23051
-            },
-            {
-              "speaker": "B",
-              "text": "ビセンテの柔らかなファルセータの上で、ペペが言葉をはっきり置き、節を短く切り上げるところを聴いて。",
-              "section": "フラメンコカンテ列伝",
-              "startFrame": 23058,
-              "endFrame": 23278
-            },
-            {
-              "speaker": "A",
-              "text": "兄弟三人の演奏もあるのだ？",
-              "section": "フラメンコカンテ列伝",
-              "startFrame": 23286,
-              "endFrame": 23369
-            },
-            {
-              "speaker": "B",
-              "text": "1993年の同じ番組のタンゴでは、ギターがパコとラモン、歌がペペよ。2021年には2度目のラテン・グラミー賞と、アンダルシア・メダルを受けたわ。",
-              "section": "フラメンコカンテ列伝",
-              "startFrame": 23377,
-              "endFrame": 23758
-            },
-            {
-              "speaker": "B",
-              "text": "本人は「パコとカマロンのあいだで、越えられないコンクリートの壁2枚に挟まれていた」と語っているの。",
-              "section": "フラメンコカンテ列伝",
-              "startFrame": 23766,
-              "endFrame": 23981
-            },
-            {
-              "speaker": "A",
-              "text": "工房だよりは、10月31日の製作家につながるのだ？",
-              "section": "フラメンコギター工房だより",
-              "startFrame": 23999,
-              "endFrame": 24161
-            },
-            {
-              "speaker": "B",
-              "text": "セビリア県エレーラのペドロ・ムリエルよ。エステパのフランシスコ・サンチェスの弟子なの。",
-              "section": "フラメンコギター工房だより",
-              "startFrame": 24169,
-              "endFrame": 24357
-            },
-            {
-              "speaker": "A",
-              "text": "どんな経験を積んだ人なのだ？",
-              "section": "フラメンコギター工房だより",
-              "startFrame": 24365,
-              "endFrame": 24443
-            },
-            {
-              "speaker": "B",
-              "text": "ヘルンディーノ・フェルナンデスやサントス・エルナンデス、マルセロ・バルベロら名工の楽器が、彼の手を通ったそうよ。製作を始めたのは遅く、本数も少ないの。",
-              "section": "フラメンコギター工房だより",
-              "startFrame": 24450,
-              "endFrame": 24816
-            },
-            {
-              "speaker": "A",
-              "text": "材料には、こだわりがあるのだ？",
-              "section": "フラメンコギター工房だより",
-              "startFrame": 24824,
-              "endFrame": 24912
-            },
-            {
-              "speaker": "B",
-              "text": "表板がドイツ松、裏板と側板がシープレスの伝統の組み合わせのほか、表板がセコイアのものもあるわ。",
-              "section": "フラメンコギター工房だより",
-              "startFrame": 24919,
-              "endFrame": 25148
-            },
-            {
-              "speaker": "A",
-              "text": "誰かが弾いているのだ？",
-              "section": "フラメンコギター工房だより",
-              "startFrame": 25156,
-              "endFrame": 25215
-            },
-            {
-              "speaker": "B",
-              "text": "販売店によると、ヘレスのディエゴ・デル・モラオが2年ほど前に注文したの。2024年の店の公式映像で、タランタとブレリアを弾いているわ。",
-              "section": "フラメンコギター工房だより",
-              "startFrame": 25223,
-              "endFrame": 25557
-            },
-            {
-              "speaker": "B",
-              "text": "前半のタランタは、今日のカルタヘネーラと同じエフシャープの響きよ。開放弦の残り方と、低音の鳴りに注目して。",
-              "section": "フラメンコギター工房だより",
-              "startFrame": 25564,
-              "endFrame": 25826
-            },
-            {
-              "speaker": "A",
-              "text": "パロ解説は、カルタヘネーラなのだ！ カルタヘナの歌なのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 25844,
-              "endFrame": 25996
-            },
-            {
-              "speaker": "B",
-              "text": "ムルシア州のカルタヘナとラ・ウニオンの鉱山地帯で生まれた歌よ。「鉱山と東部の歌」の仲間で、この番組では初登場ね。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 26004,
-              "endFrame": 26282
-            },
-            {
-              "speaker": "A",
-              "text": "鉱山の歌だから、元はアンダルシアと関係ないのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 26290,
-              "endFrame": 26428
-            },
-            {
-              "speaker": "B",
-              "text": "19世紀、アルメリアなどアンダルシアから鉱山へ働きに来た人たちとともに育ったの。土地の古いファンダンゴがフラメンコになった、という説明が一般的よ。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 26435,
-              "endFrame": 26769
-            },
-            {
-              "speaker": "A",
-              "text": "作った人は、分かっているのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 26776,
-              "endFrame": 26864
-            },
-            {
-              "speaker": "B",
-              "text": "「エル・ロホ・エル・アルパルガテロ」、赤毛の靴屋という名の歌い手よ。麻底の靴の職人で、1885年ごろにこの鉱山地帯の歌を作ったと伝わるの。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 26871,
-              "endFrame": 27249
-            },
-            {
-              "speaker": "A",
-              "text": "その歌は、どうやって今に残ったのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 27257,
-              "endFrame": 27357
-            },
-            {
-              "speaker": "B",
-              "text": "息子のアントニオ・グラウが父の歌を、カルタヘナの歌い手アントニオ・ピニャーナに教えたの。ピニャーナがそれを掘り起こしたわ。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 27365,
-              "endFrame": 27631
-            },
-            {
-              "speaker": "A",
-              "text": "別の説もあるのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 27639,
-              "endFrame": 27696
-            },
-            {
-              "speaker": "B",
-              "text": "ハエンやアルメリアの鉱夫が持ち込んだ歌と、カルタヘナの夜明けの歌が混ざった、という説もあるわ。形を定めて各地に広めたのは、アントニオ・チャコンとされるの。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 27703,
-              "endFrame": 28049
-            },
-            {
-              "speaker": "A",
-              "text": "コンパスを数えてみたいのだ！",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 28056,
-              "endFrame": 28125
-            },
-            {
-              "speaker": "B",
-              "text": "実は、決まった拍のない自由リズムなの。歌い手が、一節ごとに息の長さを決めるわ。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 28132,
-              "endFrame": 28327
-            },
-            {
-              "speaker": "A",
-              "text": "数えられないのだ……。昔からそうだったのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 28335,
-              "endFrame": 28443
-            },
-            {
-              "speaker": "B",
-              "text": "もとは3拍子の踊りのリズムで歌われていたそうよ。祖先のファンダンゴなら「イチ、ニ、サン、イチ、ニ、サン」と、サンを強く数えるの。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 28451,
-              "endFrame": 28852
-            },
-            {
-              "speaker": "A",
-              "text": "イチ、ニ、サン！ それが消えたのだな。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 28860,
-              "endFrame": 28993
-            },
-            {
-              "speaker": "B",
-              "text": "ええ。だから手拍子は入らないの。踊りには、同じ響きに拍をつけたタラントが使われるわ。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 29001,
-              "endFrame": 29212
-            },
-            {
-              "speaker": "A",
-              "text": "コード進行は、どうなっているのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 29219,
-              "endFrame": 29311
-            },
-            {
-              "speaker": "B",
-              "text": "ギターはタランタと同じエフシャープの形よ。ビーマイナー、エー、ジー、エフシャープと下りるアンダルシア終止が骨組みね。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 29319,
-              "endFrame": 29609
-            },
-            {
-              "speaker": "A",
-              "text": "歌が入っても、そのままなのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 29617,
-              "endFrame": 29702
-            },
-            {
-              "speaker": "B",
-              "text": "歌が入ると長調のディーのほうへ明るく移って、節の終わりでエフシャープへ戻るの。これはチャコンの伴奏者ラモン・モントーヤ以後に定まった形とされるわ。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 29709,
-              "endFrame": 30030
-            },
-            {
-              "speaker": "A",
-              "text": "カルタヘネーラだけの目印はあるのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 30037,
-              "endFrame": 30131
-            },
-            {
-              "speaker": "B",
-              "text": "第1行でギターがディーセブンを強く鳴らし、歌い手がシーの音を長く伸ばすの。宙に浮いたような響きが、その合図ね。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 30138,
-              "endFrame": 30393
-            },
-            {
-              "speaker": "A",
-              "text": "歌詞は、どんな形なのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 30400,
-              "endFrame": 30476
-            },
-            {
-              "speaker": "B",
-              "text": "ファンダンゴと同じ8音節の詩で、4行か5行よ。鉱山の労働そのものは歌わないとされるの。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 30484,
-              "endFrame": 30695
-            },
-            {
-              "speaker": "B",
-              "text": "定番の「ロス・ピカロス・タルタネロス」は、いたずらな馬車引きたち。タルタナという幌つき馬車の御者を歌っているの。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 30703,
-              "endFrame": 30979
-            },
-            {
-              "speaker": "A",
-              "text": "古い録音は聴けるのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 30987,
-              "endFrame": 31053
-            },
-            {
-              "speaker": "B",
-              "text": "公式配信で、チャコンとモントーヤの『シ・バス・ア・サン・アントリン』が聴けるわ。高い声で節を長く伸ばし、最後にギターのエフシャープへ着地するところを聴いて。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 31061,
-              "endFrame": 31504
-            },
-            {
-              "speaker": "A",
-              "text": "今日のフラメンコニュースの、『ドンセージャス』の二人なのだな！",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 31512,
-              "endFrame": 31654
-            },
-            {
-              "speaker": "B",
-              "text": "ええ。次はエンリケ・モレンテの1977年の2曲よ。ギターは、8月に亡くなったペペ・アビチュエラなの。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 31662,
-              "endFrame": 31944
-            },
-            {
-              "speaker": "B",
-              "text": "「古い型」の『ロス・ピカロス・タルタネロス』と、「チャコンの型」の『ロス・アイレス・ソン・デサブリオス』よ。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 31952,
-              "endFrame": 32294
-            },
-            {
-              "speaker": "A",
-              "text": "聴き比べると、何が違うのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 32302,
-              "endFrame": 32393
-            },
-            {
-              "speaker": "B",
-              "text": "チャコンの型のほうが、旋律の上がり下がりが細かくて飾りが多いの。同じ人が歌うから、型の違いがよく分かるわ。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 32401,
-              "endFrame": 32650
-            },
-            {
-              "speaker": "A",
-              "text": "カマロンも歌っているのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 32657,
-              "endFrame": 32723
-            },
-            {
-              "speaker": "B",
-              "text": "アンダルシア放送の公式アーカイブに、1989年10月6日の映像があるわ。ギターはビセンテ・アミーゴで、二人がこの組み合わせで共演したのは、この番組だけだったそうよ。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 32730,
-              "endFrame": 33151
-            },
-            {
-              "speaker": "B",
-              "text": "歌は同じ『ロス・ピカロス・タルタネロス』。モレンテの録音と、声の張りや節の伸ばし方を比べてみて。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 33158,
-              "endFrame": 33407
-            },
-            {
-              "speaker": "A",
-              "text": "タランタとは、どう聴き分ければいいのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 33414,
-              "endFrame": 33513
-            },
-            {
-              "speaker": "B",
-              "text": "伴奏は同じだけど、カルタヘネーラは録音ごとの旋律のぶれが小さいの。ディーセブンと伸ばしたシーが聞こえたら、カルタヘネーラよ。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 33520,
-              "endFrame": 33793
-            },
-            {
-              "speaker": "A",
-              "text": "マラゲーニャとは、どうなのだ？",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 33801,
-              "endFrame": 33877
-            },
-            {
-              "speaker": "B",
-              "text": "同じファンダンゴの子孫だけど、マラゲーニャはイーの形で弾くの。響きの高さが一段違うわ。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 33884,
-              "endFrame": 34083
-            },
-            {
-              "speaker": "B",
-              "text": "ラ・ウニオンの祭典には、今もカルタヘネーラの部門があるの。10月30日のミゲル・ポベダは、1993年にその部門で賞を取っているわ。",
-              "section": "フラメンコのパロ解説",
-              "startFrame": 34091,
-              "endFrame": 34444
-            },
-            {
-              "speaker": "A",
-              "text": "今日は、兄弟と仲間でつないだフラメンコだったのだ。弟の指を温めさせたラモンの話が、心に残ったのだ。",
-              "section": "まとめ",
-              "startFrame": 34462,
-              "endFrame": 34741
-            },
-            {
-              "speaker": "B",
-              "text": "ラ・ウニオンで1位を取ったラ・モネタ、師の技を継ぐムリエル、鉱山の町の歌カルタヘネーラもあったわね。",
-              "section": "まとめ",
-              "startFrame": 34748,
-              "endFrame": 34988
-            },
-            {
-              "speaker": "B",
-              "text": "今日のお別れは、サルードス・ア・ラ・ファミリア。「ご家族によろしく」という、温かい別れの言葉よ。",
-              "section": "まとめ",
-              "startFrame": 34996,
-              "endFrame": 35203
-            },
-            {
-              "speaker": "A",
-              "text": "サルードス・ア・ラ・ファミリア！ 今日も最後まで聞いてくださって、ありがとうございましたなのだ！",
-              "section": "まとめ",
-              "startFrame": 35210,
-              "endFrame": 35409
             }
           ]
         }
